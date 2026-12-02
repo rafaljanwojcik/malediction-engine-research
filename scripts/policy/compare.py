@@ -22,12 +22,13 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 import subprocess
 import sys
 import time
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(os.path.abspath(__file__)).parent
 ROOT = HERE.parent.parent
 BOT_MATCH = ROOT / "scripts" / "bot_match.py"
 

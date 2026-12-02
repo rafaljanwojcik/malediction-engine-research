@@ -71,6 +71,7 @@ import argparse
 import gzip
 import json
 import math
+import os
 import pickle
 import random
 import subprocess
@@ -82,7 +83,7 @@ from pathlib import Path
 import lightgbm as lgb
 import numpy as np
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(os.path.abspath(__file__)).parent
 sys.path.insert(0, str(HERE))
 import study5  # noqa: E402
 import study6  # noqa: E402

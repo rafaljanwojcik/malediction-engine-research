@@ -8,9 +8,10 @@ cards carrying each tag (copies counted) and the cards of each type.
 """
 
 import json
+import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(os.path.abspath(__file__)).parents[2]
 TAGS_JSON = ROOT / "data" / "card_effect_tags.json"
 
 

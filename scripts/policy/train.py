@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 import subprocess
 import sys
 import time
@@ -34,7 +35,7 @@ import lightgbm as lgb
 import numpy as np
 import pandas as pd
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(os.path.abspath(__file__)).parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import build_table  # noqa: E402

@@ -8,6 +8,7 @@ Lean by construction (MEM_LIMIT resident, checked after every game and stage): p
 candidate's recorded features and kind) and appended as float32 blocks (globals) and float16 blocks (the unit
 sets, study5_nn.unit_rows, 24 x 20 per row) with int16 card ids; the blocks are joined once at the end. The
 Seeker one-hots and the deck profiles (study6.extra_block) join at fit time. Training draws float32 minibatches
+import os
 from the float16 store. Candidate sets (Q, the separation test, the pilots) are built only at prediction time,
 game by game, and never kept.
 
@@ -30,7 +31,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(os.path.abspath(__file__)).parent
 sys.path.insert(0, str(HERE))
 import build_table  # noqa: E402
 import study5  # noqa: E402

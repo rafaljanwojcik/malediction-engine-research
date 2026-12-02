@@ -6,6 +6,7 @@ Why: the mechanical kind of an answer (move / attack / charge / spell / skill / 
 pilots did not transfer into good play. The response variable should be what the unit was trying to do.
 
 UNIT OF LABELLING: the ACTIVATION (owner's ruling): one unit's activation = the ordered answers of its menus,
+import os
 from its `uact` row to the next `uact` (any unit) or round end. Each recorded menu of the activation carries
 the activation's label (for learning, menu rows inherit it). Why the activation: a menu's meaning is defined
 by what follows (move then shoot = kite; cast Valorous Command then charge = boosted charge), and the second
@@ -113,7 +114,7 @@ import lightgbm as lgb
 import numpy as np
 import pandas as pd
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(os.path.abspath(__file__)).parent
 ROOT = HERE.parents[1]
 AGENT = HERE.parent / "cache" / "agent_games_full"
 GAMES = AGENT / "games"

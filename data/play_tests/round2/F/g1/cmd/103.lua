@@ -1,0 +1,1 @@
+pick(1) send('decline') p(ans()) p(try({{10.5,4.8},{10.6,5.0}}))

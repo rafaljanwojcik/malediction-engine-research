@@ -1,0 +1,1 @@
+p(State.players.player1.echo) pick(1) go()

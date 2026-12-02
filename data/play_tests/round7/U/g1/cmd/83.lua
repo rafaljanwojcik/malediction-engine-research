@@ -1,0 +1,1 @@
+mv(-7,-3) go() atk('cabra_mauler_8') go()

@@ -1,0 +1,1 @@
+send({destination={9.2,1.1,9.8}}) go() show() p(C.ser({Movement.is_within and Movement.is_within('deployed_fleshripper_6','husk_1',1)}))

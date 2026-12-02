@@ -1,0 +1,1 @@
+pick(10) C.buf={} go() C.buf={} pl('Boots of Celerity for deployed_dead-at-arms_7') go() show()

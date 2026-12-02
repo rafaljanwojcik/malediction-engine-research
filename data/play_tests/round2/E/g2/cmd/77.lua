@@ -1,0 +1,1 @@
+pl('Cabra') pl('done') send({position={-5.7,1.1,4.7},staged_idx=1}) go()

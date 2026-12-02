@@ -1,0 +1,1 @@
+for _,n in ipairs({'Londriel, Spellwarden','Ark of Lamentation',"Warden's Lancer",'Rites of Healing','Akhenzan Shieldmage','Conclave Artillerist','Rewrite Destiny','Gateway Guardian','Griza, Lingering Wound','Ihreniv'}) do card(n) end

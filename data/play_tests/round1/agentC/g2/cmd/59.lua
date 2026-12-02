@@ -1,0 +1,1 @@
+for i=#C.log-3,#C.log do p(C.log[i]) end p(State.units.deployed_spellbound_gargoyle_7.health)

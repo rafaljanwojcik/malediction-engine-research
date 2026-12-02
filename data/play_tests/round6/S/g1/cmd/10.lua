@@ -1,0 +1,1 @@
+map() for _,n in ipairs({"Concealing","Obscuring","Boosting"}) do sk(n) end p(C.ser(State.terrain_pieces and State.terrain_pieces[1],-1))

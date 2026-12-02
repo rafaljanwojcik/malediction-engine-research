@@ -1,0 +1,1 @@
+pick(2) C.buf={} act_('battlecaster') C.buf={} local uid=State.current_activation.unit_id for k=0,15 do local a=k*math.pi/8 local x,z=-1.8+1.6*math.cos(a), 11.1+1.6*math.sin(a) local r=Movement.validate_move(uid,{x,1.1,z}) p(string.format('%.2f %.2f',x,z), r.valid and ('ok '..r.path_inches) or r.reason) end

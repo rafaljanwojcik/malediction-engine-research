@@ -1,0 +1,1 @@
+card('Consume Carcass') card('Liastrum Discharge') show()

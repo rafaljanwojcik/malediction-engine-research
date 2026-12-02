@@ -1,0 +1,1 @@
+card("Deadeye Archer") card("Stitched Corpse") for _,n in ipairs({"Steady Aim","Rot","Reach"}) do sk(n) end

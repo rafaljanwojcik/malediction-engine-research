@@ -1,0 +1,1 @@
+send({card_name='Disciple of Anush-Vah'})

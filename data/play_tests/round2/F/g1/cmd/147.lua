@@ -1,0 +1,1 @@
+atk('warfront_commander_18') p(ans())

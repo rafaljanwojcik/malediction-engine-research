@@ -1,0 +1,1 @@
+shot('londriel','twinblades_skirmisher_4') shot('londriel','cabra_mauler_14') shot('londriel','auric') shot('londriel','astaris')

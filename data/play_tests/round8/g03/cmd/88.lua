@@ -1,0 +1,1 @@
+send({target_id='deployed_conclave_scholar_4'}) go() ans() try({{6.5,-12.5},{7,-12}})

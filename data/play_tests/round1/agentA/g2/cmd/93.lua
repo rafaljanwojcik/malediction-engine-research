@@ -1,0 +1,1 @@
+pick(1) send({targets={'deployed_auric_evenhand_1','deployed_truestone_exemplar_10'}}) show()

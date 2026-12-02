@@ -1,0 +1,1 @@
+atk('primal_totem_15') go()

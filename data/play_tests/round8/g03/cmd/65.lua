@@ -1,0 +1,1 @@
+chg('devourer') go() ans()

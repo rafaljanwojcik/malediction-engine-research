@@ -1,0 +1,1 @@
+local _,u=U('vorendal,_the_dreadheart_3') p(u.health) send({action='spell', card_name='Forced March'})

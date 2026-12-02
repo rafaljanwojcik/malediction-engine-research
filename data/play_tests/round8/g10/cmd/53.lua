@@ -1,0 +1,1 @@
+card('Relentless Surge') card('Cabra Mauler') sk('Knockback') sk('Wild Strike') sk('Regeneration')

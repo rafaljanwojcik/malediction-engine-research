@@ -1,0 +1,1 @@
+p(C.ser(State.units['deployed_deadeye_archer_8'] and State.units['deployed_deadeye_archer_8'].position), State.units['deployed_deadeye_archer_8'] and State.units['deployed_deadeye_archer_8'].health)

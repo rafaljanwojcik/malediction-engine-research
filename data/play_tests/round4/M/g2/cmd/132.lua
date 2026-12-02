@@ -1,0 +1,1 @@
+p(C.ser(State.players.player2.legacy)) for k,v in pairs(CARD_DB) do if v.card_type=='legacy' and v.skills then for _,s in ipairs(v.skills) do if s.name=='Relentless Surge' then card(k) for _,s2 in ipairs(v.skills) do sk(s2.name) end end end end end

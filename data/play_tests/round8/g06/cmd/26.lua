@@ -1,0 +1,1 @@
+p(dist('husk_4','deployed_duskwood_prowler_7')) for k,v in pairs(State.husks) do p(k) for a,b in pairs(v) do p(a,tostring(b)) end break end

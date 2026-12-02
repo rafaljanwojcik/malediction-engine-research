@@ -1,0 +1,1 @@
+mv(-5.2,-1.8) atk('dead-at-arms_13') p(ans())

@@ -1,0 +1,1 @@
+send({target_id='deployed_bloodfrenzy_berserker_12'}) go()

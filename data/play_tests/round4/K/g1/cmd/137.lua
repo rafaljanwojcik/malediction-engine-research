@@ -1,0 +1,1 @@
+mv(4,-8.5) send({action='skill', skill_name='Battle Cry'}) ans()

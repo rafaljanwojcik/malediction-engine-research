@@ -1,0 +1,1 @@
+p(Movement.base_radius_of(State.units['deployed_rogarth,_the_breaker_13']), Movement.base_radius_of(State.units['deployed_cabra_mauler_14'])) p(dist('rogarth,_the_breaker_13','cabra_mauler_14'), dist('rogarth,_the_breaker_13','auric_evenhand_4'))

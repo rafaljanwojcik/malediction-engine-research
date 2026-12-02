@@ -1,0 +1,1 @@
+act_('muq') go() dec() go() C.buf={} atk('priest_3') go()

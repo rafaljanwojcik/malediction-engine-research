@@ -1,0 +1,1 @@
+pick(1) atk('bahig\039udjin_6')

@@ -1,0 +1,1 @@
+p(State.players.player2.mastery) atk('fleshripper_9') fin() go()

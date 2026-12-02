@@ -1,0 +1,1 @@
+sk('Spell Strike') sk('Pinpoint') sk('Riposte') sk('Protection') sk('Empower Spell') sk('Spell Immunity') sk('Resistance') sk([[Death's Whisper]]) sk('Energy Drain') sk('Death Throes') sk('Essence Binder') sk('Regeneration') sk('Battle Cry') sk('Heal') sk('Clumsy')

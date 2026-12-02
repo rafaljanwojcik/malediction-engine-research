@@ -1,0 +1,1 @@
+for _,pt in ipairs({{-4,-3},{-3,-4},{-4.5,-2},{-2,-3}}) do shot('conclave','twinblades_skirmisher_5',pt[1],pt[2]) shot('conclave','twinblades_skirmisher_4',pt[1],pt[2]) end

@@ -1,0 +1,1 @@
+local uid='deployed_auric_evenhand_1' local n=0 for a=0,71 do local ang=a*math.pi/36 for _,d in ipairs({2.7,2.5,2.3}) do local x,z=d*math.cos(ang),d*math.sin(ang) local ok,r=pcall(Movement.validate_move,uid,{x,1.1,z}) if ok and r and r.valid then n=n+1 if n<12 then p(string.format('(%.2f,%.2f) d=%.1f path=%.1f',x,z,d,r.path_inches)) end end end end p('n',n)

@@ -1,0 +1,1 @@
+p(Combat.validate_attack_geometry(U("deadeye_archer_5"),U("knight_of_astaris_8"),"ranged").valid, Combat.validate_attack_geometry(U("deadeye_archer_5"),U("knight_of_astaris_9"),"ranged").valid) scan("deadeye_archer_5","knight_of_astaris_9","ranged",7,0,4,0.5)

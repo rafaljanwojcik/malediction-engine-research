@@ -1,0 +1,1 @@
+act_('deadeye_archer_16') C.buf={} atk('uncaged_experiment_17') go() local _,u=U('uncaged_experiment_17') p('U17', u and u.health) ans()

@@ -1,0 +1,1 @@
+turn('disciple',{{-10.6,-12.4}}) go() show()

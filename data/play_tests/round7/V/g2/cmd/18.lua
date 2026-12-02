@@ -1,0 +1,1 @@
+local uid=State.current_activation.unit_id for _,q in ipairs({{-10.2,9.2},{-10.3,8.4},{-11,10.3},{-12,10.8},{-10.1,9.8}}) do local u=State.units[uid] local sv=u.stats.spd u.stats.spd=8 local ok,r=pcall(Movement.validate_move,uid,{q[1],1.1,q[2]}) p(q[1],q[2],C.ser(r)) end

@@ -1,0 +1,1 @@
+mv(12.0,-11.8) for k,v in pairs(Endgame or {}) do if type(v)=='function' and k:find('claim') then p(k) end end

@@ -1,0 +1,1 @@
+local u=State.units['deployed_soulwhisperer_19'] for k,v in pairs(u) do p(k, type(v)=='table' and C.ser(v) or tostring(v)) end

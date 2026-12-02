@@ -1,0 +1,1 @@
+mv(1.2,-12.6) p(Movement.rim_distance_position('deployed_twinblades_skirmisher_6',{x=2,y=1,z=-14},0.5)) fin() act_('auric') try({{-2.5,-5.5},{-3,-5}})

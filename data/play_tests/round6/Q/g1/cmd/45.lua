@@ -1,0 +1,1 @@
+C.buf={} mv(-13.9,-5.6) C.buf={} pl("Pray") fin() go()

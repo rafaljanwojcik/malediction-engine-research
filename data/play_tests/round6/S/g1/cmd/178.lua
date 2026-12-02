@@ -1,0 +1,1 @@
+atk("crossbow") p(State.units["deployed_citadel_crossbowman_13"] and State.units["deployed_citadel_crossbowman_13"].health)

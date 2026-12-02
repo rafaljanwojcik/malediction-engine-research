@@ -1,0 +1,1 @@
+card('Writhing Pain') pick(1) go() show()

@@ -1,0 +1,1 @@
+atk('stitched_corpse_2') atk('stitched_corpse_2') ans()

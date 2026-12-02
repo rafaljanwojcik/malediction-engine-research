@@ -1,0 +1,1 @@
+for _,a in ipairs({'deployed_duskwood_prowler_4','deployed_vorendal,_the_dreadheart_3'}) do local ok,r=pcall(Movement.validate_charge, a,'deployed_nariev,_master_of_the_grotesque_8') p(a, ok, C.ser(r)) end local ok,r=pcall(Movement.validate_charge,'deployed_paxos_gorehorn_6','deployed_duskwood_prowler_11') p('paxos->prowler11 now',ok,C.ser(r))

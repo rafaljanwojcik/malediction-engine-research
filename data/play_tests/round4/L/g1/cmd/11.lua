@@ -1,0 +1,1 @@
+send({card_name='Astaris Battlemaster'}) C.buf={} send({card_name='Cabra Mauler'}) C.buf={} send({card_name='Primal Totem'})

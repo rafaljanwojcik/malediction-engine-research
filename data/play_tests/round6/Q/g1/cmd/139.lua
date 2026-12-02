@@ -1,0 +1,1 @@
+act_("armored_revenant_17") C.buf={} send({action="charge", destination={-2.85,1.1,6.4}}) ans()

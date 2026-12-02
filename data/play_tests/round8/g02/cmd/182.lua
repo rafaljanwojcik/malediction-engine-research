@@ -1,0 +1,1 @@
+fin() pl('activate deployed_warfront_commander_9') show()

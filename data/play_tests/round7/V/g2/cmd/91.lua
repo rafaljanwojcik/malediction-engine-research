@@ -1,0 +1,1 @@
+p(Movement.base_radius_of('deployed_herald_of_salvation_10')) send({action='charge', destination={-7.6,1.1,9.66}}) go()

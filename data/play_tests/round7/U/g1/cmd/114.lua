@@ -1,0 +1,1 @@
+send({position={-6.1,1.1,-6.5}, staged_idx=1}) go()

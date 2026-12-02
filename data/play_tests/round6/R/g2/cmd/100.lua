@@ -1,0 +1,1 @@
+card('Adrenaline Rush') pick(1) go() show()

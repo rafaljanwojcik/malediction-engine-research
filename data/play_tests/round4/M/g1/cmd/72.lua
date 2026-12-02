@@ -1,0 +1,1 @@
+card('Trample Through') for i=#C.log-30,#C.log do local s=C.log[i] if s and (s:find('Trample') or s:find('damage') or s:find('Paxos')) then p(s) end end

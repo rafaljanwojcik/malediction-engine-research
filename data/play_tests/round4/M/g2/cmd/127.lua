@@ -1,0 +1,1 @@
+reachable('muq') local ok,r=pcall(Movement.validate_charge,"deployed_muq'tovor,_bodybreaker_19",'deployed_valcarist_priest_3') p(C.ser(r)) local ok2,a,b=pcall(Movement.charge_door_landing,"deployed_muq'tovor,_bodybreaker_19",'deployed_valcarist_priest_3') p(C.ser(a),C.ser(b))

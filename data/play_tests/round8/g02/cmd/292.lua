@@ -1,0 +1,1 @@
+local pts={} for x=5,9.5,0.6 do for z=5,10,0.6 do pts[#pts+1]={x,z} end end try(pts)

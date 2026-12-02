@@ -1,0 +1,1 @@
+for _,a in ipairs({"deployed_deadeye_archer_5","deployed_deadeye_archer_10"}) do for _,t in ipairs({"deployed_citadel_crossbowman_13","deployed_knight_of_astaris_17","deployed_sigrith_andravos_7","deployed_herald_of_salvation_15","deployed_warfront_commander_14"}) do p(a,t,Combat.validate_attack_geometry(a,t,"ranged").valid) end end

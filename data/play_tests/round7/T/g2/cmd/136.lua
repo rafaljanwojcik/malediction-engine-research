@@ -1,0 +1,1 @@
+act_('shieldmage_15') send({action='skill', skill_name='Spell Recall'})

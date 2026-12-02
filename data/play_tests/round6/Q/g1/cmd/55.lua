@@ -1,0 +1,1 @@
+p(State.players.player1.echo) hold("knight_of_astaris_7") go()

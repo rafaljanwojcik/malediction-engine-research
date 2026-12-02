@@ -1,0 +1,1 @@
+show() card('Arcane Sentinel') p(C.ser(State.players.player1.hand))

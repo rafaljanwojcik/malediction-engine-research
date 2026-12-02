@@ -1,0 +1,1 @@
+send({card_name="Nariev, Master of the Grotesque"}) send({card_name="Woe-Caster Shaman"}) send({card_name="Uncaged Experiment"}) send({card_name="Uncaged Experiment"}) show()

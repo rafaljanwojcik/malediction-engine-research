@@ -1,0 +1,1 @@
+card('Vengeance and Retribution') sk('Ranged Expert') sk('Range') sk('Berserk')

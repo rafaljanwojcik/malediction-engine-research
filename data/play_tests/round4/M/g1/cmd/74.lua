@@ -1,0 +1,1 @@
+local ok,r=pcall(Combat.validate_charge, 'deployed_duskwood_prowler_4','deployed_nariev,_master_of_the_grotesque_8') p(ok, C.ser(r))

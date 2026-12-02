@@ -1,0 +1,1 @@
+wh('action_select_spell_target') go()

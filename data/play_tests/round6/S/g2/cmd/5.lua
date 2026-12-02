@@ -1,0 +1,1 @@
+for _,n in ipairs({"Warding Insight","Ark's Vision","Riposte","Spell Strike"}) do sk(n) end for _,n in ipairs({"Veilpiercer","Spelleater Mask","Vengeance and Retribution","Helm of Wrath"}) do card(n) end

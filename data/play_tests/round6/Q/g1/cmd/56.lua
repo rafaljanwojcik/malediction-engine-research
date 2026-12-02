@@ -1,0 +1,1 @@
+p(dist("fleshripper","armored_revenant_11"), dist("fleshripper","knight_of_astaris_10"), dist("fleshripper","sigrith")) act_("warfront") C.buf={} try({{-10.8,-1.5},{-10.5,-1.0},{-11,-0.8}})

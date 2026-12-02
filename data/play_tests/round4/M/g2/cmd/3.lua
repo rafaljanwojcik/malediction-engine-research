@@ -1,0 +1,1 @@
+for _,n in ipairs({'Berserk','Cleave','Devastate','Wild Strike','Inspire','Pray','Rally','Aura of Fortitude','Heal','Smite'}) do sk(n) end

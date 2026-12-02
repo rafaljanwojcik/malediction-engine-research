@@ -1,0 +1,1 @@
+send({action='spell', card_name='Ravenous Swarm'}) go() send({target_id='deployed_tragedy_of_greed_8'}) go()

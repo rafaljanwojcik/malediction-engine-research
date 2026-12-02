@@ -1,0 +1,1 @@
+card('Londriel, Spellwarden') card('Auric Evenhand') local P=State.players for k,v in pairs(P) do p(k, v.legacy, v.seeker) end p(ser(Config and Config.TERRAIN_DB and 1)) for _,n in ipairs({'Boosting','Arcane'}) do card(n) end

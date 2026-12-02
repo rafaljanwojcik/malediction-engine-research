@@ -1,0 +1,1 @@
+p(dist('vorendal',{-11.3,1,-1.2}), dist('vorendal',{-8,1,-6}), dist('vorendal',{-7,1,-3}), dist('archer',{-7,1,-3})) act_('wronged') try({{-11.3,-1.2},{-11.8,-1.6}})

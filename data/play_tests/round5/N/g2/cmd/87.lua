@@ -1,0 +1,1 @@
+act_('raider_11') local uid=State.current_activation.unit_id local t=State.units['deployed_dead-at-arms_1'] for _,q in ipairs({{-6,8.6},{-5.9,10.6},{-6.2,9.8},{-5.5,8.0}}) do local r=Movement.validate_move(uid,{q[1],1.1,q[2]}) local dx,dz=q[1]-t.position[1],q[2]-t.position[3] p(q[1],q[2],r.valid,r.reason,r.path_inches,math.sqrt(dx*dx+dz*dz)) end

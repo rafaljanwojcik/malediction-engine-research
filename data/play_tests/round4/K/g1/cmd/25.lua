@@ -1,0 +1,1 @@
+pick(1) go() card('Valcarist Priest') card('Herald of Salvation')

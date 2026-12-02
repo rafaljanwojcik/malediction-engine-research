@@ -1,0 +1,1 @@
+fin() pl('warden\039s_lancer_4') send({action='spell', card_name='Rites of Healing'})

@@ -1,0 +1,1 @@
+card('Thundersteps') card('Storm\'s Eye') card('Bloodfrenzy Berserker') card('Primal Totem') card('Hunter\'s Sense') card('Winged Sandals') card('Consume Carcass') card('Adrenaline Rush') card('Countess Morrida Umberland') card('Soul-Stitcher')

@@ -1,0 +1,1 @@
+act_('gor') C.buf={} atk('scholar') C.buf={} p(U('scholar') and 'alive' or 'dead') ans()

@@ -1,0 +1,1 @@
+act_('archer') C.buf={} dec() mv(-11,10.5) C.buf={} atk('morrida') C.buf={} show()

@@ -1,0 +1,1 @@
+mv(-0.5,-2.3) C.buf={} local uid='deployed_auric_evenhand_1' local n=0 for a=0,71 do local ang=a*math.pi/36 for _,d in ipairs({2.7,2.5}) do local x,z=d*math.cos(ang),d*math.sin(ang) local ok,r=pcall(Movement.validate_move,uid,{x,1.1,z}) if ok and r and r.valid then n=n+1 if n<6 then p(string.format('(%.2f,%.2f)',x,z)) end end end end p('n',n) ans()

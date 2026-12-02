@@ -1,0 +1,1 @@
+send({distract=false}) C.auto['damage_absorb']=true C.auto['distract']=true go() p(ans()) show()

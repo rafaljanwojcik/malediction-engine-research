@@ -1,0 +1,1 @@
+card('Paxos Gorehorn') card('Woe-Caster Shaman') card('Goredrinker Axe') sk('Frenzied') sk('Witchcraft') act_('cabra_mauler_11') ans()

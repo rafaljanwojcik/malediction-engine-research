@@ -1,0 +1,1 @@
+pick(2) go() act_("gorehorn") local r={} for x=0,10,1 do for z=0,12,1 do local q=Movement.validate_move(U("gorehorn"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%d,%d)",x,z) end end end p(table.concat(r," "))

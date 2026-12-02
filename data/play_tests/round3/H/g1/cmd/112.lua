@@ -1,0 +1,1 @@
+p(sk('Counterattack')) p(sk('Feral Gauntlets')) p(sk('Martyr\'s Blessing')) p(sk('Cleave')) p(sk('Smite'))

@@ -1,0 +1,1 @@
+for _,u in ipairs({'deployed_vorendal,_the_dreadheart_3','deployed_uncaged_experiment_16','deployed_uncaged_experiment_10'}) do p(u, C.ser({Endgame.can_claim_relic(u,'husk_5')})) end

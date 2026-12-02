@@ -1,0 +1,1 @@
+p(U('tarok_beast_2').damage, U('tarok_beast_2').hp) map()

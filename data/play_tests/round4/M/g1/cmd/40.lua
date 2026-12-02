@@ -1,0 +1,1 @@
+card('Corpse Explosion') card('Sestinar, the Silent') pick(1) go()

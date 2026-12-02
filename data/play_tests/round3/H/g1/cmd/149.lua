@@ -1,0 +1,1 @@
+send('Shield of Andravos') go()

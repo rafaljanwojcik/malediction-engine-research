@@ -1,0 +1,1 @@
+card([[Griza, Lingering Wound]]) card('Barrow Defiler') card('Tragedy of the Wronged') card('Revalis Penitent') card('Disgraced Kinship') card('Brighthold Custodian') card('Deadly Bargain') card('Tear of Gold') sk('Spirit Master') sk('Draining Presence') sk('Distract')

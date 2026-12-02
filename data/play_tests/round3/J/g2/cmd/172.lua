@@ -1,0 +1,1 @@
+send({target_id='deployed_twinblades_skirmisher_5'}) fin() go()

@@ -1,0 +1,1 @@
+for _,n in ipairs({'Londriel','Ingor','Resonant Guard','Conclave Artillerist','Valcarist Priest','Rites of Healing','Warden\'s Lancer'}) do card(n) end sk('Chaotic Impulse') for k,v in pairs(CARD_DB) do if k:find('Londriel') or k:find('Ingor') then p(k) end end

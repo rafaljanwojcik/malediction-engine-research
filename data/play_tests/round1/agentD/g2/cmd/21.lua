@@ -1,0 +1,1 @@
+card('Rippling Potential') card('Rebounding Throw') pick(2) go() show() ans()

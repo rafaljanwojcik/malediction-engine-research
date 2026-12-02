@@ -1,0 +1,1 @@
+send({position={12.904,1.1,-12.904}, staged_idx=1}) send({position={12.4,1.1,-10.9}, staged_idx=1}) ans()

@@ -1,0 +1,1 @@
+pick(1) fin() act_('knight_of_astaris_6') try({{-9,-9},{-8.5,-8.5},{-8,-9.5}})

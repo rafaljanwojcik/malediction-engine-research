@@ -1,0 +1,1 @@
+pick(1) C.buf={} go() C.buf={} atk('woe') go() local _,u=U('woe-caster_shaman_20') p('S',u and u.health)

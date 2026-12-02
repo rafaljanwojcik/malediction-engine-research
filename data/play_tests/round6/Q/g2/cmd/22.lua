@@ -1,0 +1,1 @@
+card("Truestone Exemplar") show()

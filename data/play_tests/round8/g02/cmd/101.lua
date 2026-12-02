@@ -1,0 +1,1 @@
+p(card('Barrow Defiler')) p(sk('Necrophage')) p(sk('Undertaker'))  try({{8.0,9.2},{7.6,7.9},{8.2,6.4},{7.4,6.9},{8.8,9.7}})

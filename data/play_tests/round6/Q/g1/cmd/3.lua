@@ -1,0 +1,1 @@
+for _,n in ipairs({"Aura of Fortitude","Heal","Smite","Curse","Necromancy","Battle Cry","Inspire","Protection","Shield Wall","Pray"}) do sk(n) end

@@ -1,0 +1,1 @@
+for _,q in ipairs({{-3.0,10.6},{-2.8,9.5},{-3.0,8.3},{-4.2,7.2},{-3.3,11.0},{-2.6,9.0}}) do local r=Movement.validate_move('deployed_duskwood_prowler_22',{q[1],1.1,q[2]}) p(q[1],q[2],tostring(r.valid),tostring(r.reason),tostring(r.path_inches)) end

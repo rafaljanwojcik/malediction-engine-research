@@ -1,0 +1,1 @@
+for k,v in pairs(Config) do if type(k)=='string' and (k:lower():find('deploy') or k:lower():find('corner')) then p(k, type(v)=='table' and 'tbl' or v) end end for k,v in pairs(State) do if type(k)=='string' and (k:lower():find('deploy') or k:lower():find('zone')) then p('State.'..k, type(v)=='table' and 'tbl' or v) end end

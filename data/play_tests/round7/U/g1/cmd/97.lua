@@ -1,0 +1,1 @@
+act_("warden's_lancer_3") atk('cabra_mauler_8') go()

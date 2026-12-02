@@ -1,0 +1,1 @@
+card('Seal of the Nexi') card('Goredrinker Axe') sk('Call Spellbound') sk('Swap Spellbound')

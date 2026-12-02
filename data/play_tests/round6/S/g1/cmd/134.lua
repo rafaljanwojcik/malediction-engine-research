@@ -1,0 +1,1 @@
+p(State.units["deployed_knight_of_astaris_9"].health) for i=#C.log-14,#C.log do p(C.log[i]) end

@@ -1,0 +1,1 @@
+sk('Arcane') p(State.players.player2.seeker_card, State.players.player2.legacy_card, State.players.player1.seeker_card, State.players.player1.legacy_card) for _,n in ipairs({"Spellbound Bahig'udjin",'Akhenzan Shieldmage','Spellbound Gargoyle','Liastrum Stride','Momentum Weaver'}) do card(n) end

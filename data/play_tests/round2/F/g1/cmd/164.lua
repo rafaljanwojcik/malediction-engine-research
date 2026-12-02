@@ -1,0 +1,1 @@
+pick(1) send('decline') atk('herald_of_salvation_22') p(ans())

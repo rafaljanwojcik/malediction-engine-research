@@ -1,0 +1,1 @@
+act_('cursehost_boar_10')

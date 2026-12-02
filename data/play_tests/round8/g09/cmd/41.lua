@@ -1,0 +1,1 @@
+for _,q in ipairs({{-1.6,-4.8},{-2.0,-5.9},{-3.0,-6.4},{-4.8,-3.0},{-5.0,-5.0},{-2.4,-2.9},{-1.4,-3.9},{-4.6,-2.4}}) do p(q[1],q[2]) los(q,'polinore',true,0.89) los(q,'weaver',true,0.89) los(q,'kar',false,0.89) los(q,'nariev',false,0.89) end

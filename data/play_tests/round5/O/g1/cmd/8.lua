@@ -1,0 +1,1 @@
+p(C.ser(State.deployment_zones or State.players.player1.zone)) for k,v in pairs(State) do if tostring(k):find('zone') or tostring(k):find('corner') then p(k,C.ser(v)) end end pick(1) go() show() map()

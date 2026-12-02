@@ -1,0 +1,1 @@
+pick(1) go() local uid='deployed_disciple_of_anush-vah_7' for _,q in ipairs({{-4.0,1.4},{-3.6,2.4},{-4.6,2.3},{-3.2,1.8},{-4.3,0.6}}) do local ok,r=pcall(Movement.validate_move,uid,{q[1],1.1,q[2]}) local d=math.sqrt((q[1]-1.775)^2+(q[2]-6.52)^2)-0.591-1.182 p(q[1],q[2], r and r.valid, d, pcall(Movement.has_los_to_base, {q[1],1.1,q[2]}, 'deployed_kar-mamok_8', uid)) end

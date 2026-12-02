@@ -1,0 +1,1 @@
+act_('priest') atk('tarok_beast_2') go() ans()

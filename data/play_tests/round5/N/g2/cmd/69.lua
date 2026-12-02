@@ -1,0 +1,1 @@
+send({target_id='deployed_boneclaw_raider_5'}) go() for _,id in ipairs({'deployed_dead-at-arms_1','deployed_dead-at-arms_2'}) do local u=State.units[id] p(id, u and u.health, u and C.ser(u.position), u and u.exhausted) end

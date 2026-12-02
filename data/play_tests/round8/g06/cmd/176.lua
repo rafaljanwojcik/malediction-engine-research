@@ -1,0 +1,1 @@
+local h=State.husks.husk_5 p(h.position[1], h.position[3]) p(dist('husk_5','deployed_herald_of_salvation_10'))

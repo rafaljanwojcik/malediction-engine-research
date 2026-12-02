@@ -1,0 +1,1 @@
+act_('sigrith') send({action='charge', target_id='deployed_tarok_beast_1', destination={12.56,1.1,1.29}}) go()

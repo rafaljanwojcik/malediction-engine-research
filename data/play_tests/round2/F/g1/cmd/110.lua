@@ -1,0 +1,1 @@
+send([[Muq'Tovor, Bodybreaker]]) go() p(ans())

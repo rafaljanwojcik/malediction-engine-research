@@ -1,0 +1,1 @@
+act_('polinore') send({action='spell', card_name='Liastrum Stride'})

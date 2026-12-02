@@ -1,0 +1,1 @@
+p(Movement.rim_distance_position(U('prowler_7'), {x=14,y=1,z=2}))

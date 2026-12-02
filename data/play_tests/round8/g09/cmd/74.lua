@@ -1,0 +1,1 @@
+card('Trample Through') card('Choice of Brutality') card('Mind Harvest') card('Woe-Caster Shaman') sk('Witchcraft') sk('Recoil')

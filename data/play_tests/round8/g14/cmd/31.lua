@@ -1,0 +1,1 @@
+card('Spirit Shaman') card('Cursehost Boar') card('Ravenous Swarm') sk('Frenzied') sk('Spirit Master') sk('Swarm') sk('Berserk')

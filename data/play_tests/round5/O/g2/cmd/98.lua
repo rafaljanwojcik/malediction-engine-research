@@ -1,0 +1,1 @@
+send({position={-7.5,1.1,2.0},staged_idx=1}) C.buf={} send({position={-6.18,1.1,4.142},staged_idx=1}) go() for id,u in pairs(State.units) do if id:find('shieldmage') or id:find('artillerist') then p(id,C.ser(u.position)) end end

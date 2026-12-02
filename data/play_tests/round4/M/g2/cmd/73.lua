@@ -1,0 +1,1 @@
+p(mv(4.0,7.75)) C.buf={} atk('revenant') go()

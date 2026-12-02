@@ -1,0 +1,1 @@
+act_('greed') ans()

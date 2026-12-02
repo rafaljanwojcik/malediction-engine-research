@@ -1,0 +1,1 @@
+for _,n in ipairs({'Griza, Lingering Wound','Ihreniv','Brighthold Custodian','Deadly Bargain','Dilemma of Fate','Disgraced Kinship','Echo of Sarstan','Epher, the Setting Sun','Pact of Demise','Revalis Penitent','Rush of Salvation','Somber Surrender','Tear of Gold','Tragedy of Greed','Tragedy of the Wronged','Umberland Lantern'}) do card(n) end

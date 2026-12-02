@@ -1,0 +1,1 @@
+pick(1) try({{12.3,-1.2}}) send({action='move', destination={12.3,1.1,-1.2}}) fin() go() show()

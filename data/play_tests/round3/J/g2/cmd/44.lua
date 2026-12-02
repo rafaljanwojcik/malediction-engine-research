@@ -1,0 +1,1 @@
+card('Truestone Exemplar') card('Rebounding Throw') card('Boots of Celerity') card('Tragedy of the Wronged') sk('Draining Presence')

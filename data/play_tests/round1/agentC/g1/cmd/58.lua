@@ -1,0 +1,1 @@
+pick(1) go() card('Neutralizing Ward') show()

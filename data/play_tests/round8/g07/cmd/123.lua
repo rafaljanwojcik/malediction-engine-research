@@ -1,0 +1,1 @@
+local u=U('akhenzan') local h=State.husks and State.husks['husk_1'] p(u) p(Movement.rim_distance_position(u,{x=9,y=1.1,z=-12},0))

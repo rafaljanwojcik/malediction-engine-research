@@ -1,0 +1,1 @@
+card('Everlasting Heart') card('Fang of the Damned') card('Trapjaw Chain') card([[Vengeance and Retribution]])

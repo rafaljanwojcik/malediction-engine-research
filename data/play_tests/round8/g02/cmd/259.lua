@@ -1,0 +1,1 @@
+atk('tragedy_of_the_wronged') go()

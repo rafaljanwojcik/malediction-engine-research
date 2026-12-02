@@ -1,0 +1,1 @@
+local r={} for x=9,14,0.5 do for z=1,5,0.5 do local q=Movement.validate_move(U("shaman"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.1f,%.1f)%.1f",x,z,dist({x,0,z},"husk_3")) end end end p(table.concat(r," "))

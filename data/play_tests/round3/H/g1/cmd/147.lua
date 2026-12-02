@@ -1,0 +1,1 @@
+fin() hold('knight_of_astaris_6') go() show()

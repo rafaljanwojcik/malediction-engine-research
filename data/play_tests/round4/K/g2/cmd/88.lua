@@ -1,0 +1,1 @@
+hold('fleshripper_6') go() show()

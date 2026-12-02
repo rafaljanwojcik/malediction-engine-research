@@ -1,0 +1,1 @@
+local c={{-4.0,2.2},{-3.9,2.4},{-4.1,2.1},{-3.9,2.6}} p(try(c)) for _,pt in ipairs(c) do shot('conclave','twinblades_skirmisher_5',pt[1],pt[2]) p(dist(pt and {pt[1],1,pt[2]}, 'truestone_exemplar_9')) end

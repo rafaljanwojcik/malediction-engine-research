@@ -1,0 +1,1 @@
+card('Farsight Ambusher') send({card_name='Spellbound Gargoyle'}) send({card_name='Spellbound Bahig\'udjin'}) pick(1) ans()

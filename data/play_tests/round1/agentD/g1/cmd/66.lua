@@ -1,0 +1,1 @@
+act_('dead-at-arms_9') C.buf={} dec() try({{9.6,-8.0},{9.2,-7.8}}) mv(9.6,-8.0) C.buf={} ans()

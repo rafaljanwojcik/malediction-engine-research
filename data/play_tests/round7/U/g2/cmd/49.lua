@@ -1,0 +1,1 @@
+local g=State.units[U('tragedy_of_greed_3')] local pt={-7.05,-3.95} local r=Movement.has_los_to_base({pt[1],1.1,pt[2]}, g.position, 0.591, {}, {ignore_units=true}) p(r.clear, dist({pt[1],1,pt[2]},'tragedy_of_greed_3'), dist({pt[1],1,pt[2]},'cursehost_boar_7')) send({position={-7.05,1.1,-3.95}, staged_idx=1}) go()

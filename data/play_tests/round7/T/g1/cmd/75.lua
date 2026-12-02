@@ -1,0 +1,1 @@
+fin() go() p(C.ser(U('knight_of_astaris_9') and select(2,U('knight_of_astaris_9')).position))

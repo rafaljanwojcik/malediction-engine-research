@@ -1,0 +1,1 @@
+local u=State.units['deployed_herald_of_salvation_10'] p(u.health, u.damage, u.hp, u.current_health)

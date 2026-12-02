@@ -1,0 +1,1 @@
+pick(2) go() show() card('Kar-Mamok') card('Uncaged Experiment') card('Arcane Sentinel') sk('Single Minded') sk('Overwatch') sk('Man-at-Arms') sk('Reforge') sk('Hit and Run') sk('Onslaught')

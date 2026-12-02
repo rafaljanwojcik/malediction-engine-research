@@ -1,0 +1,1 @@
+local k=State.units["deployed_knight_of_astaris_9"] local s=State.units["deployed_sigrith_andravos_7"] p(k.health, C.ser(k.position), C.ser(s.position), dist("knight_of_astaris_9","sigrith_andravos_7"), s.stats.rng) p(C.ser(State.players.player1.hand))

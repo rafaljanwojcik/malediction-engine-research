@@ -1,0 +1,1 @@
+pick(2) go() p(ans()) card('Tragedy of Greed') card('Rush of Salvation') sk('Jinx')

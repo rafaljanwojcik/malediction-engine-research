@@ -1,0 +1,1 @@
+act_("griza") C.buf={} send({action="skill", skill_name="Spirit Master"}) ans()

@@ -1,0 +1,1 @@
+mv(-8.3,6.6) C.buf={} atk('reckless') go() for i=#C.log-14,#C.log do p(C.log[i]) end

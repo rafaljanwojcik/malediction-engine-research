@@ -1,0 +1,1 @@
+card('Trial of Stone') send({absorb=true}) go()

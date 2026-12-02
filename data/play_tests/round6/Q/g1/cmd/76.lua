@@ -1,0 +1,1 @@
+show() local d=State.players.player2.discard or State.discard and State.discard.player2 p(type(d)) if d then for i,c in ipairs(d) do p(i, type(c)=="table" and (c.name or c.card_name) or c) end end

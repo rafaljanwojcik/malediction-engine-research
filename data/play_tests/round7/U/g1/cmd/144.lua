@@ -1,0 +1,1 @@
+show() p(dist('virtahn_battlecaster_16','cabra_mauler_14'), dist('virtahn_battlecaster_16','primal_totem_15'))

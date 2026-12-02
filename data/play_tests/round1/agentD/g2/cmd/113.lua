@@ -1,0 +1,1 @@
+act_('nariev') C.buf={} dec() ans()

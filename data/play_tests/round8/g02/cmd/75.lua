@@ -1,0 +1,1 @@
+pl('activate deployed_citadel') try({{8.6,-3.8},{8.9,-4.5},{8.5,-5.2}})

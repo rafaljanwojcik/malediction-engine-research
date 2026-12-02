@@ -1,0 +1,1 @@
+send({card_name="Arcane Sentinel"}) pick(1)

@@ -1,0 +1,1 @@
+try({{-13.0,1.1},{-13.2,0.8},{-13.0,0.6}}) p(Movement.rim_distance_position)

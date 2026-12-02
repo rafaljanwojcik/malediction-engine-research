@@ -1,0 +1,1 @@
+act_("knight_of_astaris_10") C.buf={} try({{-13.8,0.3},{-13,0.5},{-12.8,1.2},{-14.0,0.2}}) p(dist("knight_of_astaris_10","husk_4"))

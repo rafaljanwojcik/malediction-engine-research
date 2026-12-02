@@ -1,0 +1,1 @@
+card('Farsight Ambusher') sk('Ambush') sk('Pinpoint') sk('Shield Wall') sk('Energy Drain') sk('Death Throes') card('Fleshripper')

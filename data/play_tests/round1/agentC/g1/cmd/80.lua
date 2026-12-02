@@ -1,0 +1,1 @@
+send({card_name='Fleshripper'}) pl('done staging') p(C.game.base_radius_of('Fleshripper'), C.game.base_radius_of('Umberland Shade'), C.game.base_radius_of('Bloodfeast Raptor')) 

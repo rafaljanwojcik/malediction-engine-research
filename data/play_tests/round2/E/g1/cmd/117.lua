@@ -1,0 +1,1 @@
+pick(2) atk('thundersteps_1') go() show()

@@ -1,0 +1,1 @@
+pl('activate deployed_warfront') mv(13.4,2.4) fin() go()

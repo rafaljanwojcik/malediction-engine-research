@@ -1,0 +1,1 @@
+p(State.players.player1.mastery, State.players.player2.mastery) pick(1) send({action='spell', card_name='Rites of Healing'})

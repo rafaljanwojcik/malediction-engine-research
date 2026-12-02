@@ -1,0 +1,1 @@
+for id,u in pairs(State.units) do p(id, u.position.x or u.position[1], u.position.z or u.position[3], Combat.effective_stat(id,'spd')) end

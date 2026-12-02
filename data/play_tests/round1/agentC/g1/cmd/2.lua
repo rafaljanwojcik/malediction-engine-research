@@ -1,0 +1,1 @@
+card('Morrida') card('Thrice Murdered') card('Spell Plunder') card('Stitched Corpse') card('Telekinesis') card('Umberland Shade') card('Deadeye Archer')

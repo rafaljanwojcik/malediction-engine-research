@@ -1,0 +1,1 @@
+card('Sigrith Andravos') card('Thundersteps') card('Boneclaw Raider') card('Cabra Mauler') for _,n in ipairs({'Protection','Shield Wall','Battle Cry','Inspire','Cleave','Counterattack','Ranged Expert','Reload','Berserk','Devastate','Dash','Nimble','Knockback','Wild Strike'}) do sk(n) end

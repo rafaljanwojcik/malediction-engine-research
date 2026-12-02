@@ -1,0 +1,1 @@
+send({card_name='Healing Light'}) go() show()

@@ -1,0 +1,1 @@
+card("Disgraced Kinship") sk("Devastate") sk("Ironclad") sk("Draining Presence") sk("Onslaught") sk("Hit and Run") card("Feral Gauntlets") sk("Essence Binder") sk("Rally")

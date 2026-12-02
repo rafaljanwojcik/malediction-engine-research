@@ -1,0 +1,1 @@
+pick(1) fin() go() act_('knight_of_astaris_7') ans()

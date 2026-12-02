@@ -1,0 +1,1 @@
+local ok,r=pcall(Endgame._find_valid_claims,'player1') p(ok, C.ser(r)) local ok2,r2=pcall(Endgame.can_claim_relic,'deployed_londriel,_spellwarden_3','husk_5') p(ok2,C.ser(r2))

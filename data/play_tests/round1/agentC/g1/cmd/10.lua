@@ -1,0 +1,1 @@
+send({position={13.9,1.1,-10.2}, staged_idx=1}) send({position={11.0,1.1,-12.3}, staged_idx=1}) send({position={12.5,1.1,-11.1}, staged_idx=1}) send({position={10.3,1.1,-13.7}, staged_idx=1}) go() show()

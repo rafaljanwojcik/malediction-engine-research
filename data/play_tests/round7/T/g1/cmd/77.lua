@@ -1,0 +1,1 @@
+mv(10.127,-8.122) p(dist('deployed_knight_of_astaris_9','husk_1'))

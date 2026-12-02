@@ -1,0 +1,1 @@
+equip('Winged Sandals','bloodfrenzy') ans()

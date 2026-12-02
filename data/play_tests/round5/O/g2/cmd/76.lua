@@ -1,0 +1,1 @@
+for _,t in ipairs({'deployed_disgraced_kinship_6','deployed_brighthold_custodian_9','deployed_epher,_the_setting_sun_1'}) do p(t, C.ser(Movement.validate_charge('deployed_virtahn_battlecaster_4',t))) end p(C.ser(State.units.deployed_virtahn_battlecaster_4.stats))

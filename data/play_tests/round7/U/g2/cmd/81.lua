@@ -1,0 +1,1 @@
+local best for x=-8,-2,0.2 do for z=3,10,0.2 do local n,names,mine=0,'',0 for id,u in pairs(State.units) do local d=dist({x,1,z},id)-Movement.base_radius_of(id) if d<=3 then if u.owner=='player1' then n=n+1 names=names..' '..id:sub(10,22) else mine=mine+1 end end end if mine==0 and (not best or n>best[1]) then best={n,x,z,names} end end end p(best[1],best[2],best[3],best[4])

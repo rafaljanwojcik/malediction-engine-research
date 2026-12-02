@@ -1,0 +1,1 @@
+card('Chaotic Bargain') p(dist('deployed_umberland_shade_3','husk_4'), Movement.base_radius_of(State.units.deployed_umberland_shade_3)) for k,h in pairs(State.husks) do p(k, C.ser(h)) break end

@@ -1,0 +1,1 @@
+for i=math.max(1,#C.log-6),#C.log do p(C.log[i]) end p(C.ser(State.current_activation,1)) show()

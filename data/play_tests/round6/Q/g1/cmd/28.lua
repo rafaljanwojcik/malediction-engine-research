@@ -1,0 +1,1 @@
+send({card_name="Knight of Astaris"}) C.buf={} pl("done staging") C.buf={} ans()

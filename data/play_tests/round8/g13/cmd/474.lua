@@ -1,0 +1,1 @@
+send({action='charge', destination={8.6,1.1,-4.2}, target_id='deployed_akhenzan_shieldmage_15'})

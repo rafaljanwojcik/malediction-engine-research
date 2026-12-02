@@ -1,0 +1,1 @@
+act_("citadel_crossbowman_15") C.buf={} atk("fleshripper_1") ans()

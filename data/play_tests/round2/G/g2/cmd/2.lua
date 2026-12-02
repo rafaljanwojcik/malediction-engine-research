@@ -1,0 +1,1 @@
+for _,n in ipairs({'Countess Morrida','Umberland Soul-Stitcher','Curse of Lethargy','Dead-at-Arms','Deadeye Archer','Sacred Prayerbook','Spell Plunder','Polinore, Prime Archivist','Runefold Gauntlet'}) do card(n) end

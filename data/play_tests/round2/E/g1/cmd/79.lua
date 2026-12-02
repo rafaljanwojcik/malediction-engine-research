@@ -1,0 +1,1 @@
+pick(1) act_('armored_revenant_6') atk('cabra_mauler_3') go() p(State.units['deployed_cabra_mauler_3'] and State.units['deployed_cabra_mauler_3'].health)

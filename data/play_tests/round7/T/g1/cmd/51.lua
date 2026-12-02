@@ -1,0 +1,1 @@
+for _,n in ipairs({'Veilpiercer','Vengeance and Retribution','Helm of Wrath','Tempest Scepter'}) do card(n) for _,s in ipairs(CARD_DB[n].skills or {}) do sk(s.name) end end

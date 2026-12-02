@@ -1,0 +1,1 @@
+try({{7.5,-3.4},{7.3,-3.6},{7.8,-3.0},{7.0,-4.0}}) p(dist('armored_revenant_6','thundersteps_1'))

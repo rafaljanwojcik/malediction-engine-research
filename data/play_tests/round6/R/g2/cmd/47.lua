@@ -1,0 +1,1 @@
+send({action='charge', target_id='deployed_in\'gor,_the_spiritbound_3'}) ans()

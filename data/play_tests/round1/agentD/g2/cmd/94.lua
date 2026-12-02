@@ -1,0 +1,1 @@
+card('Twinblades Skirmisher') pl('Reckless') C.buf={} pl('Paxos') C.buf={} pl('done staging') C.buf={} ans()

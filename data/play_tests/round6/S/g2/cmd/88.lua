@@ -1,0 +1,1 @@
+pick(1) p(State.units["deployed_conclave_artillerist_9"].health)

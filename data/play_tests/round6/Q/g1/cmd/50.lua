@@ -1,0 +1,1 @@
+card("Sacred Prayerbook") pick(1) C.buf={} pl("done staging") C.buf={} ans()

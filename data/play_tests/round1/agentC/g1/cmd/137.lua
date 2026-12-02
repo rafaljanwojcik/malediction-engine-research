@@ -1,0 +1,1 @@
+HX=11 HZ=-12 HD=12 dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play/agentC/g1/hide.lua')

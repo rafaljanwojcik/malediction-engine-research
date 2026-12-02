@@ -1,0 +1,1 @@
+act_('tarok_beast_3') dec() try({{7,-3},{6.5,-2}})

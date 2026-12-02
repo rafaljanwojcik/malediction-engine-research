@@ -1,0 +1,1 @@
+mv(5.5,-3.2) atk('stitched_corpse_2') ans()

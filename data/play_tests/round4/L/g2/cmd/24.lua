@@ -1,0 +1,1 @@
+pick(1) for _,n in ipairs({'Trapjaw Chain','Ring of Time','Boots of Celerity','Helm of Wrath'}) do card(n) end

@@ -1,0 +1,1 @@
+p(card('Disciple of Anush-Vah')) p(card('Price of Devotion')) p(card('Everkeep Reliquary')) p(sk('Curse'))

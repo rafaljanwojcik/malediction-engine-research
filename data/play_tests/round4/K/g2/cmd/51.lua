@@ -1,0 +1,1 @@
+p(dist('fleshripper_6','husk_1')) for k,v in pairs(Endgame) do if type(v)=='function' and (k:find('enem') or k:find('contest') or k:find('near')) then p(k) end end

@@ -1,0 +1,1 @@
+mv(12,7.6) p(Endgame.can_claim_relic('deployed_spellbound_devourer_1','husk_1').reason) p(dist('deployed_deadeye_archer_8','husk_1')) p(Endgame.can_claim_relic('deployed_deadeye_archer_8','husk_1').reason)

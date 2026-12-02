@@ -1,0 +1,1 @@
+send({action="skill", skill_name="Spirit Master"}) C.buf={} send({targets={"deployed_tragedy_of_the_wronged_14","deployed_cabra_mauler_13"}}) ans()

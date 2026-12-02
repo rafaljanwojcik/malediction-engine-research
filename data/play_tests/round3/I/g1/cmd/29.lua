@@ -1,0 +1,1 @@
+p(card('Paxos Gorehorn')) send({card_name='Primal Totem'}) go() pick(1) go()

@@ -1,0 +1,1 @@
+card('Liastrum Discharge') sk('Power') sk('Reforge')

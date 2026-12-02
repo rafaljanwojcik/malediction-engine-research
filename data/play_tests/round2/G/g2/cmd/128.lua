@@ -1,0 +1,1 @@
+p(C.ser(Endgame._find_valid_claims('player1'))) hold('dead-at-arms_12')

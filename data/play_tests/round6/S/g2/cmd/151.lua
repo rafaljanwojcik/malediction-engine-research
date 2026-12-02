@@ -1,0 +1,1 @@
+local k=U("kar-mamok") local t="deployed_warden's_lancer_12" p(State.units[t].health, C.ser(Movement.validate_charge(k,t)), C.ser(Movement.charge_door_landing(k,t))) local r={} for x=0,7,0.25 do for z=0,6,0.25 do local q=Movement.validate_charge_destination(k,t,{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.2f,%.2f)",x,z) end end end p(table.concat(r," "))

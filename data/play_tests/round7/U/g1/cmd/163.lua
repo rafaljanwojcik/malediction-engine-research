@@ -1,0 +1,1 @@
+pick(1) go() act_('londriel') send({action='spell', card_name='Liastrum Stride'}) go()

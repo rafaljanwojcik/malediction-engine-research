@@ -1,0 +1,1 @@
+act_('deadeye') try({{11,0},{10.5,0.5},{11.5,-0.5},{10,-1}}) p(Combat and 'x' or 'nc') ans()

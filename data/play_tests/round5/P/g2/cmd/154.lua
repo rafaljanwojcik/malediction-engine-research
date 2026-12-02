@@ -1,0 +1,1 @@
+for i=1,12 do if not (C.pending and C.pending.decision and C.pending.decision.type=='action_select_unit') then break end local a=C.answers[1] local uid=a.value.unit_id C.buf={} pick(1) dec() fin() go() end C.buf={} go() show()

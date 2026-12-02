@@ -1,0 +1,1 @@
+card('Cursehost Boar') sk('Dire') pick(1) go() show()

@@ -1,0 +1,1 @@
+p(C.ser(Config and Config.DEPLOY_CORNERS)) for k,v in pairs(Setup or {}) do if type(v)~='function' and tostring(k):lower():find('corner') then p(k,C.ser(v)) end end

@@ -1,0 +1,1 @@
+for _,n in ipairs({'Inspire','Pray','Rally','Wild Strike','Knockback','Rend','Clumsy'}) do sk(n) end

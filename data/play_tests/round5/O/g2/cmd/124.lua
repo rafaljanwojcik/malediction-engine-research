@@ -1,0 +1,1 @@
+mv(1.5,5.5) C.buf={} fin() go() show()

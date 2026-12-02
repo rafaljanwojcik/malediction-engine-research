@@ -1,0 +1,1 @@
+card("Reaper's Edge") card('Tempest Scepter')

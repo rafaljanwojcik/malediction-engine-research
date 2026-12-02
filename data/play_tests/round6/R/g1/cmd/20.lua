@@ -1,0 +1,1 @@
+act_('polinore') mv(9.6,-12.6) fin() go() show() ans()

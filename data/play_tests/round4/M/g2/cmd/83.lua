@@ -1,0 +1,1 @@
+act_('mauler') go() dec() go() C.buf={} try({{2,-5},{3,-4},{1,-6}})

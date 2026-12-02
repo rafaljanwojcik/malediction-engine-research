@@ -1,0 +1,1 @@
+card('Trial of Stone') pick(1) go() ans()

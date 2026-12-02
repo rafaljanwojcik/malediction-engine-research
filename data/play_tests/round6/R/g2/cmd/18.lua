@@ -1,0 +1,1 @@
+act_('artillerist') ans() try({{-6.5,-8.5},{-7,-8}})

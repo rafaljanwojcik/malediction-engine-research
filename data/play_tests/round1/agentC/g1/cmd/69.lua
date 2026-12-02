@@ -1,0 +1,1 @@
+act_('archer_6') atk('boar_2') go()

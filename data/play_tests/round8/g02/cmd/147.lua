@@ -1,0 +1,1 @@
+send({action='spell', card_name='Healing Light'}) send({target_id='deployed_knight_of_astaris_12'}) go() ans()

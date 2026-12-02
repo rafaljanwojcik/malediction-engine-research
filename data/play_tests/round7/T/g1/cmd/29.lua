@@ -1,0 +1,1 @@
+card("Reaper's Edge") for _,s in ipairs(CARD_DB["Reaper's Edge"].skills or {}) do sk(s.name) end pick(1) go() show()

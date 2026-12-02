@@ -1,0 +1,1 @@
+for _,n in ipairs({'Sigrith Andravos','Armored Revenant','Citadel Crossbowman','Herald of Salvation','Knight of Astaris','Bloodfrenzy Berserker','Boneclaw Raider','Cabra Mauler','Farsight Ambusher',"Muq'Tovor, Bodybreaker",'Primal Totem','Tarok Beast'}) do card(n) end p(C.ser(State.players.player1.legacy)) p(C.ser(State.players.player2.legacy))

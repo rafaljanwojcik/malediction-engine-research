@@ -1,0 +1,1 @@
+local uid='deployed_disciple_of_anush-vah_7' local ok,r=pcall(Movement.has_los_to_base, {-4.0,1.1,1.4}, 'deployed_kar-mamok_8', uid) p(C.ser(r))

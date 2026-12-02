@@ -1,0 +1,1 @@
+card('Thunderous Devastation') card('Great Shield') card('Everkeep Reliquary') card('Bloodfrenzy Berserker') sk('Riposte')

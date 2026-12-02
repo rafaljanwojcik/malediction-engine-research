@@ -1,0 +1,1 @@
+local u=State.units['deployed_valcarist_priest_3'] p(u and u.health) local m=State.units["deployed_muq'tovor,_bodybreaker_19"] p(C.ser(m.stats)) p(C.ser(CARD_DB["Muq'Tovor, Bodybreaker"].stats))

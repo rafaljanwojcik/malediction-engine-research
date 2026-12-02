@@ -1,0 +1,1 @@
+card('Spellbound Devourer') card('Neutralizing Ward') sk('Devastate')

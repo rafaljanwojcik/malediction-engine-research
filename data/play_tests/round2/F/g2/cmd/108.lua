@@ -1,0 +1,1 @@
+fin() go() p(ans()) show()

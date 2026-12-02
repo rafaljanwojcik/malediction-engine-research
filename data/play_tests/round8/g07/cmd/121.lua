@@ -1,0 +1,1 @@
+p(dist('akhenzan','husk_1'))

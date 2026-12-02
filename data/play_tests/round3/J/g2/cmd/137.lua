@@ -1,0 +1,1 @@
+fin() act_('twinblades_skirmisher_5') try({{6.8,4.4},{7.6,4.3},{6.0,4.0},{2.4,4.4}})

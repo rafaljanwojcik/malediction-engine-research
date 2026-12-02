@@ -1,0 +1,1 @@
+card('Vorendal') card('Deadeye Archer') card('Dead-at-Arms') card('Brutal Outburst') card('Duskwood Prowler') p(C.ser(State.players.player1.deck_list or State.players.player1.deck, 2))

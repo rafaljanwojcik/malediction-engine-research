@@ -1,0 +1,1 @@
+mv(5.8,12.4) atk('armored_revenant_13') p(ans())

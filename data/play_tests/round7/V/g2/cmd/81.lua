@@ -1,0 +1,1 @@
+card('Armored Revenant') card('Great Shield') pick(1) go() send('decline') go()

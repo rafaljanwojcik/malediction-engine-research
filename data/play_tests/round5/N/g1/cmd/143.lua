@@ -1,0 +1,1 @@
+send({card_name='Rites of Might'}) if C.pending and C.pending.decision.type=='divine_retribution' then pick(1) end go()

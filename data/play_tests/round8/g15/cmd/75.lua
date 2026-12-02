@@ -1,0 +1,1 @@
+send({action='charge', target_id='deployed_uncaged_experiment_10', destination={4.366,1.1,-3.784}})

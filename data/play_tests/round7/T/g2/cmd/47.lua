@@ -1,0 +1,1 @@
+send({action='move', destination={10.6,1.1,13.0}}) p(dist('deployed_spellbound_gargoyle_5','husk_1'), dist('deployed_dead-at-arms_1','husk_1'))

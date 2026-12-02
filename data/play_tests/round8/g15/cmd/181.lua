@@ -1,0 +1,1 @@
+p(C.ser(State.units['deployed_duskwood_prowler_2'].position), C.ser(State.units['deployed_disciple_of_anush-vah_15'].position)) try({{-7.0,-5.5},{-7.2,-6.0},{-6.8,-5.0},{-7.5,-4.8}})

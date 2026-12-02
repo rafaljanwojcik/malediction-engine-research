@@ -1,0 +1,1 @@
+p(dist('tragedy_of_the_wronged_10','griza,_lingering_wound_5')) send({action='shift', destination={-7.2,1.1,-1.0}}) p(ans()) show()

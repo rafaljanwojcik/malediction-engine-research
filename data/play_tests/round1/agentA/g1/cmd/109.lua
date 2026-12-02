@@ -1,0 +1,1 @@
+pick(1) pl('Valorous') pl('auric') pick(1)

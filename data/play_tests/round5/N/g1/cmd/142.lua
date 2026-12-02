@@ -1,0 +1,1 @@
+pick(1) if C.pending.decision.type=='action_select_skill_target' then send({target_id='deployed_armored_revenant_5'}) end pl('Pray') fin() go()

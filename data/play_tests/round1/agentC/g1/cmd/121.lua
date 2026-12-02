@@ -1,0 +1,1 @@
+p(State.units.deployed_bloodfrenzy_berserker_17 and State.units.deployed_bloodfrenzy_berserker_17.health) p(C.log[#C.log-1]) p(C.log[#C.log])

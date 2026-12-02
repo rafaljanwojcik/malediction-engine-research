@@ -1,0 +1,1 @@
+act_('valcarist_priest_13') pl('Pray') fin() go()

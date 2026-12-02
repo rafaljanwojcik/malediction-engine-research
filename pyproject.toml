@@ -1,0 +1,18 @@
+[project]
+name = "malediction-engine-research"
+version = "0.1.0"
+description = "Play-test records and learned-policy studies for the Malediction rules engine"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "lightgbm>=4.3",
+]
+
+[project.optional-dependencies]
+nn = ["torch>=2.2"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

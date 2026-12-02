@@ -1,0 +1,1 @@
+mv(-7.0,-3.0) go() atk('disgraced_kinship_17') go()

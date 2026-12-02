@@ -1,0 +1,1 @@
+act_('primal') dec() pl('Pray') C.buf={} fin() go()

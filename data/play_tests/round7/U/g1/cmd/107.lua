@@ -1,0 +1,1 @@
+show() p(#C.buf) for _,l in ipairs(C.log or {}) do end

@@ -1,0 +1,1 @@
+for _,n in ipairs({'Thundersteps',"Storm's Eye",'Sigrith Andravos','Andravon','Farsight Ambusher','Cabra Mauler','Consume Carcass','Adrenaline Rush','Bloodfrenzy Berserker','Muq\'Tovor, Bodybreaker','Boneclaw Raider','Hunter\'s Sense','Primal Totem','Retribution','Tarok Beast','Thunderous Devastation','Unstoppable Rush','Winged Sandals'}) do card(n) end

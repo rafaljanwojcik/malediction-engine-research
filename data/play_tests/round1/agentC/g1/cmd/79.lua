@@ -1,0 +1,1 @@
+card('Writhing Pain') card('Everlasting Heart') sk('Hit and Run') sk('Berserk') sk('Devastate') sk('Wild Strike') p(dist('shade','raptor')) p(dist('shaman','husk_2'))

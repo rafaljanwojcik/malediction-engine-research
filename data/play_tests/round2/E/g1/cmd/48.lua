@@ -1,0 +1,1 @@
+pick(1) sk('Ranged Expert') sk('Reload') act_('crossbow') ans()

@@ -1,0 +1,1 @@
+card('Fang of the Damned') card('Ring of Time') card('Spelleater Mask') sk('Resistance')

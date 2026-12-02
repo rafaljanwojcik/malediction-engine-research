@@ -1,0 +1,1 @@
+show(false) local P='deployed_duskwood_prowler_7' local T={'deployed_polinore,_prime_archivist_3','deployed_spellbound_devourer_1','deployed_spellbound_gargoyle_2','deployed_spellbound_gargoyle_9','deployed_spellbound_bahig\'udjin_11'} for i=1,#T do local r=Movement.validate_charge(P,T[i]) p(T[i],r.valid,r.reason) end

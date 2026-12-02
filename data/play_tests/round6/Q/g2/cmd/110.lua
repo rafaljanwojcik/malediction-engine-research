@@ -1,0 +1,1 @@
+ans() local uid=State.current_activation.unit_id local ok,r=pcall(Movement.validate_move,uid,{-8.0,1.1,-8.0}) p(ok, r and r.valid, r and r.reason)

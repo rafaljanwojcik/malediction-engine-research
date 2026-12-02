@@ -1,0 +1,1 @@
+sk("Andravon's Protection") sk('Divine Retribution') pick(1) go()

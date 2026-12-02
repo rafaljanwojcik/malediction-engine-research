@@ -1,0 +1,1 @@
+card('Ward of Valcaris') card('Fang of the Damned') for _,s in ipairs(CARD_DB['Fang of the Damned'].skills or {}) do sk(s.name) end card('Adrenaline Rush')

@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play5/P/h.lua') p(Movement.base_radius_of ~= nil) fin() C.buf={} go()

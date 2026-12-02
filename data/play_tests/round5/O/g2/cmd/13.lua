@@ -1,0 +1,1 @@
+mv(-12.2,-4.9) C.buf={} p(C.ser(State.units['deployed_londriel,_spellwarden_3'].stats)) R(-14,0,6)

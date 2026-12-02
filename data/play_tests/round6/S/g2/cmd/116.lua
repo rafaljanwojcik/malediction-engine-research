@@ -1,0 +1,1 @@
+p("x") scan("woe-caster_shaman_2","warden's_lancer_12","ranged",7,5,4,0.5) p("y") scan("nariev","warden's_lancer_12","ranged",10,10,5,0.5)

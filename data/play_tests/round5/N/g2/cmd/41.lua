@@ -1,0 +1,1 @@
+if mv(-9,-1.5) then fin() end go()

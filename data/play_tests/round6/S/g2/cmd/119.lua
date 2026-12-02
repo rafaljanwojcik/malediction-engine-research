@@ -1,0 +1,1 @@
+scan("nariev","warden's_lancer_5","ranged",11,10,5,0.5)

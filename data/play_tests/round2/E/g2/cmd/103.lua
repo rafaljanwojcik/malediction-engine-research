@@ -1,0 +1,1 @@
+pick(3) go() pick(1) go() pl('I go') go() act_('rogarth') atk('kar-mamok_1') go() show()

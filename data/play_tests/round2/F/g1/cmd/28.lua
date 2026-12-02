@@ -1,0 +1,1 @@
+card('Primal Totem') pl('Farsight') pl('Primal Totem') pl('Primal Totem') pl('done staging') p(ans())

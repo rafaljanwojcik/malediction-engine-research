@@ -1,0 +1,1 @@
+p(State.players.player2.echo, State.players.player2.mastery, State.players.player1.mastery) act_('bloodfrenzy') p(try({{-5.6,4.6},{-5.7,4.4},{-5.4,4.4}}))

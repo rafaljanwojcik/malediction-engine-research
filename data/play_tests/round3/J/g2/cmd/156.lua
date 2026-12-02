@@ -1,0 +1,1 @@
+act_('auric_evenhand_3') send({action='spell', card_name='Rebounding Throw'}) send({target_id='deployed_auric_evenhand_3'}) ans()

@@ -1,0 +1,1 @@
+mv(8,-0.3) C.buf={} atk('auric') go()

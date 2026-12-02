@@ -1,0 +1,1 @@
+for _,d in ipairs({{0.1,0.4},{-0.1,0.3},{0.3,0.5},{1.3,1.5},{-0.5,0.2}}) do p(d[1],d[2],C.ser(Movement.validate_charge_destination("deployed_warden's_lancer_12",'deployed_disgraced_kinship_6',{d[1],1.1,d[2]}))) end

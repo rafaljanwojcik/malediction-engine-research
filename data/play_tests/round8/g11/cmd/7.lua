@@ -1,0 +1,1 @@
+card('Shadow Shroud') card('Boots of Celerity') card([[Guardian's Aegis]]) card('Umbral Cloak') card([[Martyr's Vexillum]]) card('Dead-at-Arms') card('Stitched Corpse') sk('Swarm') sk('Persist') sk('Dreadful Command') sk('Undying Will')

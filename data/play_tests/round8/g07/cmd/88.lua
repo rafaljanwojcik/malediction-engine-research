@@ -1,0 +1,1 @@
+card('Runefold Ward') sk('Knockback') sk('Pull') sk('Counterattack') card('Boosting') 

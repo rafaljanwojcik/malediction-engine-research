@@ -1,0 +1,1 @@
+card("Hunter's Sense") card('Retribution') sk('Hazardous') sk('Boosting') sk('Flying') for k,v in pairs(State.players.player1) do if type(v)~='table' then p(k,v) end end

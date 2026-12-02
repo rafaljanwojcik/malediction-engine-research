@@ -1,0 +1,1 @@
+S('kinship',14,true,'player1')

@@ -1,0 +1,1 @@
+act_("sentinel") atk("lancer_5") atk("lancer_5") p(State.units["deployed_warden's_lancer_5"] and State.units["deployed_warden's_lancer_5"].health)

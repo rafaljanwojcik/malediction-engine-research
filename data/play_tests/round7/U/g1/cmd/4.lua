@@ -1,0 +1,1 @@
+for _,s in ipairs({'player1','player2'}) do local P=State.players[s] local t={} for k,v in pairs(P) do t[#t+1]=k end p(s, table.concat(t,',')) local names={} for _,c in ipairs(P.deck or {}) do names[#names+1]=(type(c)=='table' and (c.name or c.card_name)) or tostring(c) end p(table.concat(names,'; ')) end

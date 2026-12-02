@@ -1,0 +1,1 @@
+pl('activate deployed_knight_of_astaris_16') atk('epher') go()

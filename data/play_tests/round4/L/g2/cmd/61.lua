@@ -1,0 +1,1 @@
+mv(-1.0,12.9) C.buf={} p(Engagement.is_engaged('deployed_virtahn_battlecaster_9'), dist('virtahn_battlecaster_9','griza,_lingering_wound_3')) fin()

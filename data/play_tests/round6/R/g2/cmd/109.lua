@@ -1,0 +1,1 @@
+act_('valcarist_priest_16') send({action='skill', skill_name='Heal'}) send({target_id='deployed_warden\'s_lancer_4'}) ans()

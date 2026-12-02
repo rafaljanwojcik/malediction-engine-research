@@ -1,0 +1,1 @@
+fin() go() p(State.players.player2.mastery, State.players.player1.mastery)

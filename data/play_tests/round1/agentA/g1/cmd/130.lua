@@ -1,0 +1,1 @@
+C.auto.calderas_fist=nil pick(1) go()

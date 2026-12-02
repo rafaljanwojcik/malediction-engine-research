@@ -1,0 +1,1 @@
+send({action="charge", target_id="deployed_fleshripper_1"}) go()

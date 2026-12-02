@@ -1,0 +1,1 @@
+send({card_name='Dead-at-Arms'}) send({card_name='Deadeye Archer'}) send({card_name='Umberland Shade'}) C.buf={} pl('done staging') C.buf={} send({position={11.5,1.1,-10.3}, staged_idx=1}) send({position={12.6,1.1,-11.2}, staged_idx=1}) send({position={13.6,1.1,-12.6}, staged_idx=1}) go()

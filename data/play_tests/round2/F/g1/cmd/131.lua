@@ -1,0 +1,1 @@
+card('Retribution') card('Warfront Commander') pl('Thundersteps') pl('Cabra') pl('done staging') p(ans())

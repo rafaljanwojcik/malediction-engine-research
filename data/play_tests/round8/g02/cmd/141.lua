@@ -1,0 +1,1 @@
+send({card_name='Knight of Astaris'}) send({card_name='Valcarist Priest'}) send('done') pick(1) ans()

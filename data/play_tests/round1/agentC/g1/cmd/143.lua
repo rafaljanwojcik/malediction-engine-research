@@ -1,0 +1,1 @@
+send({target_id='deployed_bloodfrenzy_berserker_10'}) C.buf={} atk('berserker_10') C.buf={} atk('berserker_10') C.buf={} p(State.units.deployed_bloodfrenzy_berserker_10.health) for i=#C.log-6,#C.log do p(C.log[i]) end

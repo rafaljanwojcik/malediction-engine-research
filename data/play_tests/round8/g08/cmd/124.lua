@@ -1,0 +1,1 @@
+try({{-6.8,-3.0}}) for x=-6.5,-3.5,0.5 do end p(reachable('artillerist'))

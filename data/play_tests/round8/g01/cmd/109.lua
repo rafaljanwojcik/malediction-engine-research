@@ -1,0 +1,1 @@
+act_('thundersteps') pick(1) atk('umberland_shade_12') ans()

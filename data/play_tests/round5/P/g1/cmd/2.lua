@@ -1,0 +1,1 @@
+for _,n in ipairs({'Corpse Explosion','Deadeye Archer','Disciple of Anush-Vah','Dead-at-Arms','Brutal Outburst','Vorendal','Liena'}) do card(n) end p(C.ser(State.players.player1.seeker)) p(C.ser(State.players.player1.legacy))

@@ -1,0 +1,1 @@
+pick(2) send({action='spell', card_name='Call to Arms'}) ans()

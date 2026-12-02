@@ -1,0 +1,1 @@
+card('Helm of Wrath') p(U('boneclaw_raider_4'))

@@ -1,0 +1,1 @@
+send({card_name='Polinore, Prime Archivist'}) send({card_name='Momentum Weaver'}) send({card_name='Akhenzan Shieldmage'}) ans()

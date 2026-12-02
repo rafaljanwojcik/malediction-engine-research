@@ -1,0 +1,1 @@
+mv(-14.0,-3.5) p(C.ser(Endgame._find_valid_claims('player1'))) fin()

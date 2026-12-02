@@ -1,0 +1,1 @@
+act_('in\'gor') atk('thrice') go() show()

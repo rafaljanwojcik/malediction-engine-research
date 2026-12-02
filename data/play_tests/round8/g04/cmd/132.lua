@@ -1,0 +1,1 @@
+equip('Horned Helmet', 'battlemaster')

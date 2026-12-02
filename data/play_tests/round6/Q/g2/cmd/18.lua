@@ -1,0 +1,1 @@
+send({card_name="Revalis Penitent"}) C.buf={} ans()

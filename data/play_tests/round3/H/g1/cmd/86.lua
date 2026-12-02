@@ -1,0 +1,1 @@
+local c=card('Herald of Salvation') for k,v in pairs(c) do p(k,tostring(v)) end p(sk('Counterattack')) p(sk('Cleave')) p(sk('Onslaught')) p(sk('Rend'))

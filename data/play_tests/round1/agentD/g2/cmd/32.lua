@@ -1,0 +1,1 @@
+mv(-9,0) C.buf={} atk('mauler') go() show()

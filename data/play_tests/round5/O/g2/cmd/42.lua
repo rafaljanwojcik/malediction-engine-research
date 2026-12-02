@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play5/O/my.lua') p(State.units['deployed_disgraced_kinship_6'].owner) act_('londriel') C.buf={} p(C.ser(State.units['deployed_londriel,_spellwarden_3'].stats))

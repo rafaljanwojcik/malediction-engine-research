@@ -1,0 +1,1 @@
+act_('dead-at-arms_2') C.buf={} atk('paxos_gorehorn_14') C.buf={} go() C.buf={} atk('paxos_gorehorn_14') go()

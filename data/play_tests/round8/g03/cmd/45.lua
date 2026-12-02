@@ -1,0 +1,1 @@
+card('Disciple of Anush-Vah') card('Liastrum Stride') card('Twin Flames') card('Spellbound Devourer') p(U('polinore').echo_cost)

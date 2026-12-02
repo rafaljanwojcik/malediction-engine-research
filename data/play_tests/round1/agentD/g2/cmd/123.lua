@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('gorehorn') C.buf={} dec() atk('exemplar') C.buf={} atk('exemplar') go() show()

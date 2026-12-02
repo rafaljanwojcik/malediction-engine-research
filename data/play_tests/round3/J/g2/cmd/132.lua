@@ -1,0 +1,1 @@
+sk('Jinx') act_('astaris_battlemaster_18') send({action='spell', card_name='Rebounding Throw'}) ans()

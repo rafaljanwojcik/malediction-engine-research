@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/agent_games/g07/los_probe.lua') LOS({{-4.6,2.5},{-5.9,1.3},{-5.9,-3.6},{-3.0,-7.0},{-8.0,-2.5},{-6.5,2.9},{-3.92,4.14},{-7.2,-8.5}})

@@ -1,0 +1,1 @@
+pick(1) send({action='spell', card_name='Healing Light'})

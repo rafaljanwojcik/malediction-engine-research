@@ -1,0 +1,1 @@
+pl('activate deployed_sigrith') reachable('sigrith') try({{9.0,1.6},{8.3,1.4},{9.3,0.8},{8.0,2.0},{9.8,0.3}})

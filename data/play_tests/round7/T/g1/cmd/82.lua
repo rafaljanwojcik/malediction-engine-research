@@ -1,0 +1,1 @@
+card('Rites of Might') card('Winged Sandals')

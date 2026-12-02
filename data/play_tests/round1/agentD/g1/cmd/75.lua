@@ -1,0 +1,1 @@
+act_('archer') C.buf={} dec() try({{-11.5,6.0},{-11.8,5.5},{-12,6.2}}) p(C.ser(Combat and Combat.validate_attack and 'has va'))

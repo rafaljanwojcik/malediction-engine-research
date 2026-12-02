@@ -1,0 +1,1 @@
+card('Telekinesis') card('Writhing Pain') card('Tempest Scepter') card('Conclave Scholar') pick(2)

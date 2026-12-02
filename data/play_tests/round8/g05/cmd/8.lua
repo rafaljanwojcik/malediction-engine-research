@@ -1,0 +1,1 @@
+card('Warden\'s Lancer') card('Virtahn Battlecaster') card('Londriel, Spellwarden') sk('Pinpoint') sk('Spell Strike') sk('Heal') sk('Pray')

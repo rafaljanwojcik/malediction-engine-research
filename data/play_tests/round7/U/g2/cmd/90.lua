@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play7/U/my.lua') hsearch(-10,-2,1,8,0.5,{'disgraced_kinship_13','tragedy_of_the_wronged_10'},'melee')

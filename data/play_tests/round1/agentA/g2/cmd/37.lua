@@ -1,0 +1,1 @@
+local _,u=U('skirmisher') p(u.health) card('Runefold Acquisition') p(C.ser(State.current_activation))

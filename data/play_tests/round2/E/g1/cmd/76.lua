@@ -1,0 +1,1 @@
+local u=U('armored_revenant_13') for k,v in pairs(u) do if type(v)~='table' then p(k,v) end end

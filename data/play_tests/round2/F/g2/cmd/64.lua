@@ -1,0 +1,1 @@
+card('Barrow Defiler') sk('Necrophage') sk('Undertaker') pl('Barrow') pl('done staging') send({position={-7.8,1.1,-2.0}, staged_idx=1}) p(ans())

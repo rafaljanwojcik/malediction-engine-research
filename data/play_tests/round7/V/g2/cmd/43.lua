@@ -1,0 +1,1 @@
+pick(1) go() send('decline') go() try({{-8.5,-1.5},{-8,-1}})

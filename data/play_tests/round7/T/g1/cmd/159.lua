@@ -1,0 +1,1 @@
+send({action='charge', target_id='deployed_farsight_ambusher_14', destination={11.43,1.1,9.57}}) go()

@@ -1,0 +1,1 @@
+p(card("Martyr's Vexillum")) p(card('Veilpiercer')) p(card('Ring of Time')) p(card('Tempest Scepter'))

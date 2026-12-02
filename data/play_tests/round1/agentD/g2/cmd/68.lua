@@ -1,0 +1,1 @@
+pl('Trample') C.buf={} ans()

@@ -1,0 +1,1 @@
+atk('shade_15') C.buf={} fin() go() show()

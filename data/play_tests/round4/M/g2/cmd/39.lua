@@ -1,0 +1,1 @@
+card('Boneclaw Raider') for _,s in ipairs(CARD_DB['Boneclaw Raider'].skills) do sk(s.name) end sk('Relentless Surge') for k,v in pairs(CARD_DB) do if v.card_type=='legacy' and (k:find('Thunder') or k:find('Sigrith') or k:find('Tyran') ) then card(k) end end

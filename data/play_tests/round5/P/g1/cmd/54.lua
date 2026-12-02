@@ -1,0 +1,1 @@
+pick(2) C.buf={} fin() C.buf={} go() C.buf={} act_('disciple_of_anush-vah_5') ans()

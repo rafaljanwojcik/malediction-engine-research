@@ -1,0 +1,1 @@
+card('Rewrite Destiny') card('Gateway Guardian') sk('Empower Spell') sk('Riposte') sk('Spell Immunity')

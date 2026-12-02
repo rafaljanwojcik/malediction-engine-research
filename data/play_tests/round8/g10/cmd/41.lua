@@ -1,0 +1,1 @@
+card('Stitched Corpse') sk('Clumsy') sk('Reload') sk('Pray') sk('Inspire') ans()

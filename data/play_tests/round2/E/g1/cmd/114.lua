@@ -1,0 +1,1 @@
+fin() act_('armored_revenant_6') atk('thundersteps_1') go() atk('thundersteps_1') go() show()

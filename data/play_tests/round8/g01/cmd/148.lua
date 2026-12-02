@@ -1,0 +1,1 @@
+p(dist('deployed_tarok_beast_17','husk_5')) p(dist('deployed_primal_totem_10','husk_5')) p(dist('deployed_tarok_beast_17','deployed_dead-at-arms_1')) p(dist('deployed_farsight_ambusher_15','husk_7')) p(dist('deployed_dead-at-arms_16','husk_7')) p(dist('deployed_thundersteps_5','deployed_dead-at-arms_16'))

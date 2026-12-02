@@ -1,0 +1,1 @@
+pick(1) C.buf={} fin() go() for i=#C.log-40,#C.log do if C.log[i]:find('nariev',1,true) then p(C.log[i]) end end

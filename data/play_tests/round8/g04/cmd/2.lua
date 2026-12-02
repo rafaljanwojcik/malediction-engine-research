@@ -1,0 +1,1 @@
+card('Valorous Command') card('Twinblades Skirmisher') card('Primal Totem') card('Truestone Exemplar') card('Call to Arms') card('Rebounding Throw') card('Feral Gauntlets') card('Auric Evenhand') card('Will of the Forge') card('Kar-Mamok') card('Liena, Who Dreams')

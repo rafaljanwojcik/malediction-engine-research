@@ -1,0 +1,1 @@
+for _,n in ipairs({"Trapjaw Chain","Martyr's Vexillum","Boots of Celerity","Veilpiercer"}) do card(n) end p(C.ser(State.units["deployed_knight_of_astaris_9"].attachments or State.units["deployed_knight_of_astaris_9"].relic))

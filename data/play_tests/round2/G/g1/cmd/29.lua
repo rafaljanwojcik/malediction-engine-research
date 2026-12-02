@@ -1,0 +1,1 @@
+for _,s in ipairs({'Dash','Nimble','Death Throes','Dire','Energy Drain','Clumsy','Death\039s Whisper','Essence Binder','Regeneration','Warding Insight','Ark\039s Vision','Spell Immunity'}) do sk(s) end

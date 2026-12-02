@@ -1,0 +1,1 @@
+for _,id in ipairs({"deployed_warden's_lancer_12","deployed_gateway_guardian_13","deployed_uncaged_experiment_3","deployed_paxos_gorehorn_10","deployed_valcarist_priest_14"}) do local u=State.units[id] p(id, u and u.health) end

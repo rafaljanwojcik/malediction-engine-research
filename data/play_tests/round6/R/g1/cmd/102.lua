@@ -1,0 +1,1 @@
+mv(2.8,-1.2) fin() hold('gargoyle') hold('bahig') go() show()

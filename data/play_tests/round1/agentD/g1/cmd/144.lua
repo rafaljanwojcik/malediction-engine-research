@@ -1,0 +1,1 @@
+try({{-8.0,10.6},{-7.9,10.4}}) p(Bridge.get_base_radius(State.units['deployed_sestinar,_the_silent_18'].guid))

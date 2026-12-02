@@ -1,0 +1,1 @@
+send({card_name='Farsight Ambusher'}) go() pl('done staging') go()

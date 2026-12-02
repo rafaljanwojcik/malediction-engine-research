@@ -1,0 +1,1 @@
+pick(1) p(C.ser(State.players.player1.hand)) p(State.players.player1.mastery, State.players.player2.mastery) show()

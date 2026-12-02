@@ -1,0 +1,1 @@
+LOS('sestinar',-13.5,13.8,'dead-at-arms_19') LOS('archer_8',-11,10.5,'dead-at-arms_19') LOS('archer_8',-8.5,10.6,'dead-at-arms_19') LOS('archer_8',-6.0,10.6,'dead-at-arms_19') LOS('archer_8',-5.5,9.2,'dead-at-arms_19')

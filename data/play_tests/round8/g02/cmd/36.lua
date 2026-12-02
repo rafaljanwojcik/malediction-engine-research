@@ -1,0 +1,1 @@
+pl('activate deployed_knight') try({{13.2,-1.0},{13.5,-1.5},{12.8,-0.8}})

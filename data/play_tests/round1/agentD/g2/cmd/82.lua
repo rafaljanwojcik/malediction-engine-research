@@ -1,0 +1,1 @@
+act_('shaman') C.buf={} dec() mv(-1.6,-1.3) C.buf={} ans()

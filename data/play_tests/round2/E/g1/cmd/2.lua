@@ -1,0 +1,1 @@
+pick(1) card('Armored Revenant') card('Warfront Commander') card('Valcarist Priest') card('Great Shield') card('Healing Light') card('Sigrith') go()

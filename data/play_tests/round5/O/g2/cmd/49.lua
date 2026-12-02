@@ -1,0 +1,1 @@
+for i=#C.history-12,#C.history do local h=C.history[i] if h then p(h.round,h.type,h.label,C.ser(h.value)) end end

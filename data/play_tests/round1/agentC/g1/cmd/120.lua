@@ -1,0 +1,1 @@
+C.buf={} pick(1) C.buf={} atk('berserker_17') go()

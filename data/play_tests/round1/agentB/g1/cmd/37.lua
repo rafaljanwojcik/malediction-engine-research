@@ -1,0 +1,1 @@
+mv(-6,-2) send({action='spell', card_name='Dilemma of Fate'}) go()

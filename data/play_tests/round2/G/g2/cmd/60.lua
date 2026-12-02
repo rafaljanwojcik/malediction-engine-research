@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.hand)) local n=0 for _,c in ipairs(State.players.player1.deck) do local nm=type(c)=='table' and (c.name or c.card_name) or c if nm=='Fleshripper' then n=n+1 end end p('fleshripper in deck', n, #State.players.player1.deck)

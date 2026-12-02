@@ -1,0 +1,1 @@
+act_('conclave_artillerist_6') send({action='spell', card_name='Liastrum Stride'}) ans()

@@ -1,0 +1,1 @@
+act_('rogarth,_the_breaker_13') atk('tragedy_of_the_wronged_12') ans()

@@ -1,0 +1,1 @@
+mv(-1.8,11.1) C.buf={} p(Engagement.is_engaged("deployed_warden's_lancer_4")) fin()

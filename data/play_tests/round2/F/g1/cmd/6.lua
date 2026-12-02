@@ -1,0 +1,1 @@
+card('Thundersteps') card('Farsight Ambusher') card('Cabra Mauler') card('Tarok Beast') card('Winged Sandals') card('Adrenaline Rush') card('Consume Carcass') sk('Ambush') sk('Swarm') sk('Wild Strike')

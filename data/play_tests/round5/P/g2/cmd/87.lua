@@ -1,0 +1,1 @@
+act_('boneclaw') dec() ans() local v='deployed_boneclaw_raider_18' for _,t in ipairs({'deployed_citadel_crossbowman_9','deployed_citadel_crossbowman_8'}) do p(t,C.ser(Movement.validate_charge(v,t).valid), C.ser({Movement.charge_door_landing(v,t)})) end

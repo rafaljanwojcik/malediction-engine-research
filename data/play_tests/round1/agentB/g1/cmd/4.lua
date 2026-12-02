@@ -1,0 +1,1 @@
+card('Griza, Lingering Wound') card('Ihreniv') card('Tear of Gold') card('Umberland Lantern') card('Somber Surrender') card('Disgraced Kinship') card('Epher, the Setting Sun') card('Pact of Demise') card('Tragedy of Greed') card('Barrow Defiler')

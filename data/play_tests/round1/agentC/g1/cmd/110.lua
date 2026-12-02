@@ -1,0 +1,1 @@
+act_('morrida') send('decline') send({action='spell', card_name='Telekinesis'}) send({target_id='deployed_countess_morrida_umberland_4'}) send({destination={11,1,-14.1}}) show()

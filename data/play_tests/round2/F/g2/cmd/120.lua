@@ -1,0 +1,1 @@
+pick(1) go() pick(1) pl('barrow') p(ans())

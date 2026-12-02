@@ -1,0 +1,1 @@
+local u=State.units['deployed_armored_revenant_13'] for k,v in pairs(u) do if type(v)~='table' then p(k,v) end end local w=State.units['deployed_armored_revenant_10'] p('r10', w.deployed_round, w.round_deployed)

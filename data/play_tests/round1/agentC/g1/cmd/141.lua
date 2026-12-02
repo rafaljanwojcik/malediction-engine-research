@@ -1,0 +1,1 @@
+pick(1) C.buf={} go() C.buf={} pick(1) C.buf={} act_('morrida') C.buf={} send({action='spell', card_name='Writhing Pain'}) ans()

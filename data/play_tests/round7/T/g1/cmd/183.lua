@@ -1,0 +1,1 @@
+pick(1) act_('herald') local A={11.9,11.1} local n=0 for x=9.5,14.5,0.5 do for z=8.5,14.5,0.5 do local da=math.sqrt((x-A[1])^2+(z-A[2])^2) if da<=2.4 and da>=1.55 then local ok,r=pcall(Movement.validate_move,'deployed_herald_of_salvation_17',{x,1.1,z}) if ok and r and r.valid then n=n+1 if n<12 then p(x,z,da) end end end end end p('n',n)

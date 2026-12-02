@@ -1,0 +1,1 @@
+card('Heartstab Blast') pick(1) go() show()

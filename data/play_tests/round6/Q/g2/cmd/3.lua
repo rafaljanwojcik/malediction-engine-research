@@ -1,0 +1,1 @@
+card("Griza, Lingering Wound") card("Auric Evenhand") for _,n in ipairs({"Distract","Riposte","Sweep","Bestow Regeneration","Decaying","Noxious Fumes","Empower Healing"}) do sk(n) end

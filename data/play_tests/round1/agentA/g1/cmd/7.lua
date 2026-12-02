@@ -1,0 +1,1 @@
+sk('Counterattack') sk('Man-at-Arms') sk('Reforge') sk('Nimble') sk('Regeneration') p(C.ser(State.players.player1.legacy)) p(C.ser(State.players.player2.legacy))

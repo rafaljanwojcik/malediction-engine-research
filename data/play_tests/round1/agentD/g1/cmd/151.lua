@@ -1,0 +1,1 @@
+act_('dead-at-arms_7') C.buf={} dec() for _,q in ipairs({{3.5,-3.5},{4.5,-2.5},{2.5,-4},{1.5,-1.5},{4,-6},{5,-4}}) do local r=Movement.validate_move('deployed_dead-at-arms_7',{q[1],1.1,q[2]}) p(q[1],q[2],C.ser(r.valid),tostring(r.reason),tostring(r.path_inches)) end

@@ -1,0 +1,1 @@
+for n,c in pairs(CARD_DB) do if type(n)=='string' and (n:find('Andravon') or (c.card_type=='legacy' and (n:find('Thunder') or n:find('Morrid') or n:find('Polin')))) then p(n, C.ser(c)) end end p(State.players.player2.legacy_card)

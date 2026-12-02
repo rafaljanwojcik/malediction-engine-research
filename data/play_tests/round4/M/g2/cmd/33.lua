@@ -1,0 +1,1 @@
+fin() go() C.buf={} act_('berserker') go() C.buf={} dec() C.buf={} dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play4/M/two.lua') twoclaim('deployed_bloodfrenzy_berserker_5','husk_3',2.6)

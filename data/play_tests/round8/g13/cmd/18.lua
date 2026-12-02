@@ -1,0 +1,1 @@
+sk('Necromancy') sk('Curse') sk('Swarm') sk('Persist') sk('Deadly Shot') sk('Death Throes') sk('Energy Drain') sk('Clumsy')

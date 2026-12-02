@@ -1,0 +1,1 @@
+act_('truestone_exemplar_9') try({{-0.6,-5.8},{-1.0,-6.0}})

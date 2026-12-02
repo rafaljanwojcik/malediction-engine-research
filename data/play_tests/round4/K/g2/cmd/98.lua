@@ -1,0 +1,1 @@
+sk('Phasing') p(State.units.deployed_umberland_shade_16.health, State.units.deployed_umberland_shade_16.damage) for i=math.max(1,#C.log-8),#C.log do p(C.log[i]) end

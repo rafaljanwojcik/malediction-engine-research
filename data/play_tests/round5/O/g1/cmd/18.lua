@@ -1,0 +1,1 @@
+mv(9,-9.6) C.buf={} p(C.ser(State.units['deployed_conclave_scholar_5'].stats)) try({{4,-4},{3,-3.5},{5,-4},{2,-4.5}})

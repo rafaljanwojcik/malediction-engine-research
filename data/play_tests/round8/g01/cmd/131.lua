@@ -1,0 +1,1 @@
+act_('farsight') pick(1) ans()

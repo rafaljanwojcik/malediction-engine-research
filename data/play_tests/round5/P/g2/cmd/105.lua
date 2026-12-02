@@ -1,0 +1,1 @@
+for i=#C.log-40,#C.log do if C.log[i]:find('herald',1,true) or C.log[i]:find('Herald',1,true) or C.log[i]:find('knight',1,true) or C.log[i]:find('priest_15',1,true) or C.log[i]:find('crossbowman_8',1,true) then p(C.log[i]) end end card('Herald of Salvation') card('Knight of Astaris')

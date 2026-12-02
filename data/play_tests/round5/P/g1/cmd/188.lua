@@ -1,0 +1,1 @@
+act_('deadeye_archer_4') C.buf={} atk('woe') go() local _,u=U('woe-caster_shaman_20') p('S',u and u.health)

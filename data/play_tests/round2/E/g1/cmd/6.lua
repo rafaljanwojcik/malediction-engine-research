@@ -1,0 +1,1 @@
+pl('Sigrith') pl('Warfront') pl('Revenant') pl('Priest') go()

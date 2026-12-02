@@ -1,0 +1,1 @@
+act_('kar-mamok') C.buf={} dec() ans()

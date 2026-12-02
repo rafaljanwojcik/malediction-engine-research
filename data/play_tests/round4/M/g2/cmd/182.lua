@@ -1,0 +1,1 @@
+act_('thundersteps') go() dec() go() C.buf={} atk('herald') go()

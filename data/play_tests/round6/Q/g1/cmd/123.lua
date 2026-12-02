@@ -1,0 +1,1 @@
+pick(2) C.buf={} pl("Armored") C.buf={} pl("Warfront") C.buf={} pl("done staging") C.buf={} ans()

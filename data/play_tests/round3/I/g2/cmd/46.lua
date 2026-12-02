@@ -1,0 +1,1 @@
+send({action='spell', card_name='Brutal Outburst'}) go()

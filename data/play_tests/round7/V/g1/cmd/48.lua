@@ -1,0 +1,1 @@
+card('Woe-Caster Shaman') pick(1) pl('done staging') go()

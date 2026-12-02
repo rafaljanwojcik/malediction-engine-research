@@ -1,0 +1,1 @@
+send({target_id='deployed_knight_of_astaris_12'}) go() show()

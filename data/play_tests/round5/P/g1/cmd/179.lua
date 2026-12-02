@@ -1,0 +1,1 @@
+send({target_id='deployed_stitched_corpse_12'}) go()

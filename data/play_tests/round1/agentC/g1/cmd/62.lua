@@ -1,0 +1,1 @@
+pick(1) act_('morrida') send('decline') atk('boar_2') go()

@@ -1,0 +1,1 @@
+for _,n in ipairs({'Countess Morrida Umberland','Deadeye Archer','Dead-at-Arms','Bloodfrenzy Berserker','Umberland Shade'}) do p(n, C.game.base_radius_of(n)) end

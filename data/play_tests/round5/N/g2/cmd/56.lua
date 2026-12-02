@@ -1,0 +1,1 @@
+act_('raider_5') local uid=State.current_activation.unit_id local out={} for x=-10,-4 do for z=0,9 do local r=Movement.validate_move(uid,{x,1.1,z}) if r.valid then out[#out+1]=x..','..z end end end p(table.concat(out,' '))

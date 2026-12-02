@@ -1,0 +1,1 @@
+fin() go() act_('artillerist_5') atk('greed') go()

@@ -1,0 +1,1 @@
+card('Valcarist Priest') card('Neutralizing Ward') card('Runefold Ward') card('Rites of Healing')

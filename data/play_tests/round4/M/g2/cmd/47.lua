@@ -1,0 +1,1 @@
+act_('boneclaw') go() dec() go() C.buf={} dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play4/M/two.lua') twoclaim('deployed_boneclaw_raider_11','husk_1',2.6)

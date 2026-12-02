@@ -1,0 +1,1 @@
+card('Thunderous Devastation') pick(1) go() p(ans())

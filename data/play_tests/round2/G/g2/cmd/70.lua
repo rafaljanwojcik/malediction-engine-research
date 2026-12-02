@@ -1,0 +1,1 @@
+p(Movement.base_radius_of('deployed_stitched_corpse_9'), Movement.base_radius_of('deployed_dead-at-arms_2'), Movement.base_radius_of('deployed_deadeye_archer_4')) pick(1) pick(1) pl('done staging')

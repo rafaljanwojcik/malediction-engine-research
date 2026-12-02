@@ -1,0 +1,1 @@
+local lp=Movement.charge_landing_point('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_devourer_1') p(lp and lp.x or 'nil', lp and lp.z or 'nil') local dd=Movement.charge_landing_point and lp

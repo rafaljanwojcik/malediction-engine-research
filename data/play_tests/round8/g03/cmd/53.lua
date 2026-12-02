@@ -1,0 +1,1 @@
+act_('deadeye') try({{12,7.8},{11.8,7.6},{12.3,7.6},{12,7.5},{12.6,8.2}}) p(Endgame.can_claim_relic('deployed_deadeye_archer_8','husk_1').reason) p(dist('deployed_deadeye_archer_8','husk_1'))

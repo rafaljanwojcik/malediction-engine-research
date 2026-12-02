@@ -1,0 +1,1 @@
+pick(2) send({target_id='deployed_griza,_lingering_wound_5'}) send({target_id='deployed_revalis_penitent_15'}) p(ans())

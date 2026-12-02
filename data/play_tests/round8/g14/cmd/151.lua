@@ -1,0 +1,1 @@
+card('Boneclaw Raider') card('Entrap the Mind') card('Citadel Crossbowman') sk('Ranged Expert') sk('Reload') sk('Inspire') sk('Battle Cry')

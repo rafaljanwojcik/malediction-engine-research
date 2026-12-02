@@ -1,0 +1,1 @@
+p(card('Adrenaline Rush')) p(card("Hunter's Sense")) pick(1) go()

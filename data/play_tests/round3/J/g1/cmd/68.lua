@@ -1,0 +1,1 @@
+fin() go() p(U('stitched_corpse_2').damage, U('stitched_corpse_2').hp)

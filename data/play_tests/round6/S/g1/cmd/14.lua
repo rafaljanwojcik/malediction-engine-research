@@ -1,0 +1,1 @@
+send({position={11.0,1.1,11.0},staged_idx=2}) C.buf={} send({position={10.0,1.1,12.6},staged_idx=2}) C.buf={} send({position={12.6,1.1,10.0},staged_idx=2}) C.buf={} p(C.ser(C.pending.decision.context.staged))

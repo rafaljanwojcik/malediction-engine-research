@@ -1,0 +1,1 @@
+hold('stitched_corpse_15') go() hold('stitched_corpse_2') go()

@@ -1,0 +1,1 @@
+send({card_name='Rites of Might'}) go()

@@ -1,0 +1,1 @@
+p(mv(6,-1)) fin() go() C.buf={} hold('boneclaw') go()

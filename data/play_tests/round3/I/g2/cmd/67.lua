@@ -1,0 +1,1 @@
+act_('stitched_corpse_3') go()

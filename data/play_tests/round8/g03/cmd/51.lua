@@ -1,0 +1,1 @@
+show(false) p(Movement.rim_distance_position('deployed_dead-at-arms_5', State.units['deployed_spellbound_gargoyle_2'].position, 0))

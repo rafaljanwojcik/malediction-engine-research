@@ -1,0 +1,1 @@
+card('Ring of Time') card('Martyr\'s Vexillum') card('Veilpiercer') card('Vengeance and Retribution')

@@ -1,0 +1,1 @@
+card('Vorendal, the Dreadheart') card('Sigrith Andravos') sk('Aura of Fear') sk('Onslaught') sk('Ambush') sk('Nimble') sk('Persist') sk('Swarm') sk('Deadly Shot') sk('Smite') sk('Aura of Fortitude') sk('Undying Will') sk('Dreadful Command')

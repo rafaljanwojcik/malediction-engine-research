@@ -1,0 +1,1 @@
+send({target_id='deployed_herald_of_salvation_16'}) atk('boneclaw_raider_9') go() show()

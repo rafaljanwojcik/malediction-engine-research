@@ -1,0 +1,1 @@
+send({action='charge', target_id='deployed_spellbound_devourer_1'}) go() ans()

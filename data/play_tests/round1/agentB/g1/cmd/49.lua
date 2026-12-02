@@ -1,0 +1,1 @@
+pick(1) act_('griza') send({action='skill', skill_name='Spirit Master'})

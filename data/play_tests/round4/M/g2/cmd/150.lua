@@ -1,0 +1,1 @@
+act_('mauler_14') go() dec() go() C.buf={} local a=State.current_activation.unit_id local t={} for x=-10,-5,0.5 do for z=-6,-1,0.5 do local ok,r=pcall(Movement.validate_move,a,{x,1.1,z}) if ok and r.valid then local okh,h=pcall(Bot.hazard_cost,a,State.units[a].position,r.path,{x,1.1,z}) if (tonumber(h) or 0)==0 then t[#t+1]=x..','..z end end end end p(table.concat(t,' '))

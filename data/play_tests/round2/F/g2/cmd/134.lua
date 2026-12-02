@@ -1,0 +1,1 @@
+pick(1) pick(1) pl('Spirit Master') pick(1) p(ans())

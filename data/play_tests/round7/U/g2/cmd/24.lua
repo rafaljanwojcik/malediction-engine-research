@@ -1,0 +1,1 @@
+pick(1) go() for _,n in ipairs({'Boots of Celerity','Guardian\'s Aegis','Umbral Cloak'}) do card(n) end

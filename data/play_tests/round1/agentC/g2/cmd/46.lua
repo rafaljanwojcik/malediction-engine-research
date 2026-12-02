@@ -1,0 +1,1 @@
+atk('scholar') C.buf={} fin() go()

@@ -1,0 +1,1 @@
+send({card_name='Citadel Crossbowman'}) send({card_name='Knight of Astaris'}) send('done') pick(1) ans()

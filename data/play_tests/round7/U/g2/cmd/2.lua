@@ -1,0 +1,1 @@
+for _,n in ipairs({'In\'Gor, the Spiritbound','Effigy of Chaos','Spirit Shaman','Boneclaw Raider','Heartstab Blast','Ravenous Swarm','Adrenaline Rush','Gift of Flesh','Bloodfeast Raptor','Bloodfrenzy Berserker','Cataclysmic Blast','Chaotic Bargain','Cursehost Boar','Entrap the Mind','Fleshripper','Soulwhisperer'}) do card(n) end

@@ -1,0 +1,1 @@
+hold('fleshripper_13') go() act_('shaman_7') send({action='skill', skill_name='Heal'}) send({target_id='deployed_spirit_shaman_7'}) go() ans()

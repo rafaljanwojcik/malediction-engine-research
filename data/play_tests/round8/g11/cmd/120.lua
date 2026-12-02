@@ -1,0 +1,1 @@
+for _,a in ipairs({'deployed_griza,_lingering_wound_6','deployed_tragedy_of_the_wronged_5'}) do for _,t in ipairs({'deployed_stitched_corpse_2','deployed_disciple_of_anush-vah_12','deployed_dead-at-arms_1'}) do local ok,r=pcall(Movement.validate_charge,a,t) local ok2,l=pcall(Movement.charge_door_landing,a,t) p(a,t, ok and C.ser(r) or r, C.ser(l)) end end

@@ -1,0 +1,1 @@
+pl('call Umberland') go() p(C.ser(State.players.player1.hand)) p(State.units.deployed_thrice_murdered_11.health)

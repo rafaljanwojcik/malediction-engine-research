@@ -1,0 +1,1 @@
+act_('tarok_beast_9') ans()

@@ -1,0 +1,1 @@
+for _,n in ipairs({"Vorendal","Dead-at-Arms","Dark Bindings","Deadeye Archer","Corpse Explosion","Price of Devotion","Brutal Outburst","Death's Call","Disciple of Anush-Vah","Dreadheart's Presence","Duskwood Prowler","Forced March","Sestinar, the Silent","Shadow Shroud","Stitched Corpse"}) do card(n) end

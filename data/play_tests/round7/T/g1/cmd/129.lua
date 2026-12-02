@@ -1,0 +1,1 @@
+local ok,r=pcall(Movement.validate_move,'deployed_armored_revenant_12',{10.1,1.1,5.2}) p(C.ser(r)) p(Movement.on_charge_trajectory and C.ser({pcall(Movement.on_charge_trajectory,'deployed_armored_revenant_12','deployed_farsight_ambusher_14',{10.1,1.1,5.2})}))

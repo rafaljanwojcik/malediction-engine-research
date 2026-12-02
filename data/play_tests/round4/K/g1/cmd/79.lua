@@ -1,0 +1,1 @@
+card("Hunter's Sense") card('Unstoppable Rush') pick(2) go() show()

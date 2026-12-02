@@ -1,0 +1,1 @@
+for _,n in ipairs({'Range','Pinpoint','Frenzied','Berserk','Recoil','Pull','Flying','Teleport','Dash'}) do sk(n) end card('Fang of the Damned') card('Shadow Shroud') p(U('nariev,_master_of_the_grotesque_8')) local _,u=U('nariev,_master_of_the_grotesque_8') p(C.ser(u.stats))

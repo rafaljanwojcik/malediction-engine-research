@@ -1,0 +1,1 @@
+mv(-6.5,0.8) C.buf={} p(C.ser({Endgame.can_claim_relic('deployed_cabra_mauler_14','husk_5')})) fin()

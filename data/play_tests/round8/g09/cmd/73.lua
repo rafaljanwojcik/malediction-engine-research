@@ -1,0 +1,1 @@
+card('Goredrinker Axe') card('Rippling Potential') sk('Bombardment') sk('Berserk') sk('Regeneration') los('nariev','polinore') los('sentinel','polinore',true) los('kar','polinore') p(C.ser(Movement.validate_charge(U('kar'),U('polinore'))))

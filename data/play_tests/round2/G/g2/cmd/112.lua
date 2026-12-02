@@ -1,0 +1,1 @@
+show() p(State.players.player1.echo)

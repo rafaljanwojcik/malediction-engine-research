@@ -1,0 +1,1 @@
+act_("uncaged_experiment_4") local r={} for x=4,12,1 do for z=4,13,1 do local q=Movement.validate_move(U("uncaged_experiment_4"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%d,%d)",x,z) end end end p(table.concat(r," "))

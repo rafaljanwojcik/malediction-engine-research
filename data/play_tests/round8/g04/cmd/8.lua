@@ -1,0 +1,1 @@
+p(ser(Config and Config.DEPLOYMENT_ZONES)) p(ser(Setup and Setup.CORNERS)) card('Boosting') 

@@ -1,0 +1,1 @@
+atk('bloodfrenzy_berserker_17') show()

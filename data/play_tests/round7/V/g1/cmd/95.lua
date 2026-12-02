@@ -1,0 +1,1 @@
+pick(1) go() p(State.units['deployed_woe-caster_shaman_10'] and State.units['deployed_woe-caster_shaman_10'].health)

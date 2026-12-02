@@ -1,0 +1,1 @@
+local s=State.units['deployed_umberland_shade_11'] local r=Movement.has_los_to_base(s.position,{-13.5,1.1,-7.5},0.591,{'deployed_umberland_shade_11','deployed_dead-at-arms_7',s.guid,State.units['deployed_dead-at-arms_7'].guid}) p(tostring(r.clear)) D('shade_11',{-13.5,-7.5}) try({{-14,-6.5},{-13.8,-6.8}})

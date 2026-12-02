@@ -1,0 +1,1 @@
+card("Spellbound Bahig'udjin") pick(1) go()

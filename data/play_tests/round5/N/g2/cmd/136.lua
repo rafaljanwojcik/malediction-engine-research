@@ -1,0 +1,1 @@
+card('Writhing Pain') act_('fleshripper_17') atk('shade_3') go()

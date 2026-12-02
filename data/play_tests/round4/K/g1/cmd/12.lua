@@ -1,0 +1,1 @@
+pick(2) go() show() card('Aura of Fortitude') sk('Aura of Fortitude') sk('Heal') sk('Smite')

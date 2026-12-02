@@ -1,0 +1,1 @@
+for _,t in ipairs({"deployed_valcarist_priest_11","deployed_knight_of_astaris_8","deployed_knight_of_astaris_9","deployed_valcarist_priest_12"}) do p(t, C.ser(Movement.validate_charge("deployed_vorendal,_the_dreadheart_4", t)), C.ser(Movement.charge_door_landing("deployed_vorendal,_the_dreadheart_4", t))) end

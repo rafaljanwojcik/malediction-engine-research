@@ -1,0 +1,1 @@
+send({target_id='deployed_spirit_shaman_10'}) go() show()

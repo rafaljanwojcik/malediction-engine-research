@@ -1,0 +1,1 @@
+sk('Spell Recall') pick(1) ans()

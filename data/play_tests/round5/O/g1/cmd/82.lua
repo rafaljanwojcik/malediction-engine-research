@@ -1,0 +1,1 @@
+pick(1) C.buf={} send({targets={'deployed_auric_evenhand_1','deployed_twinblades_skirmisher_8'}}) go() show()

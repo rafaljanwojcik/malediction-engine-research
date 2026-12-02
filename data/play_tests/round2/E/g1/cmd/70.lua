@@ -1,0 +1,1 @@
+send({target_id='deployed_valcarist_priest_7'}) fin() act_('armored_revenant_10') chg('cabra_mauler_3') go() show()

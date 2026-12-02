@@ -1,0 +1,1 @@
+send(5) go() p(C.ser(U('auric_evenhand_1') and State.units.deployed_auric_evenhand_1.position))

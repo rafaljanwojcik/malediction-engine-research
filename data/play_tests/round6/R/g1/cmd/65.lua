@@ -1,0 +1,1 @@
+send(0) send(0) fin() act_('polinore') try({{1.5,-8},{2.2,-7.2},{0.5,-7.5}}) p(dist({2.2,1.1,-7.2},'farsight_ambusher_8'))

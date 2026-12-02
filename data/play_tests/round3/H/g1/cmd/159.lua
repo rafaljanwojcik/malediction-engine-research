@@ -1,0 +1,1 @@
+act_('herald_of_salvation_18')

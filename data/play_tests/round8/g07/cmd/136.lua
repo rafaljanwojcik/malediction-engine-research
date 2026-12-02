@@ -1,0 +1,1 @@
+send({action='charge', destination={-4.9,1.1,0.8}, target_id=U('mauler')})

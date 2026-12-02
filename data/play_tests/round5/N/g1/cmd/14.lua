@@ -1,0 +1,1 @@
+sk('Defense') equip('Great Shield','armored_revenant') go()

@@ -1,0 +1,1 @@
+show() card("Valorous Command") sk("Caldera's Fist") sk("Knockback") sk("Wild Strike")

@@ -1,0 +1,1 @@
+R(8.87,4.06,6,0.25) p(C.ser(Movement.validate_charge("deployed_warden's_lancer_12",'deployed_epher,_the_setting_sun_1')))

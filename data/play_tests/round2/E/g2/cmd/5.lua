@@ -1,0 +1,1 @@
+pl('Auric') pl('Cabra') pl('Twinblades') pl('done') send({position={-13.3,1.1,-13.3},staged_idx=1}) send({position={-10.5,1.1,-12.9},staged_idx=1}) send({position={-12.9,1.1,-10.5},staged_idx=1}) go() show()

@@ -1,0 +1,1 @@
+for _,n in ipairs({'Knight of Astaris','Valcarist Priest','Warfront Commander'}) do card(n) for _,s in ipairs(CARD_DB[n].skills) do sk(s.name) end end

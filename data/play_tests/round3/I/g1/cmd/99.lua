@@ -1,0 +1,1 @@
+p(U('cabra_mauler_13').position) p(reachable('cabra_mauler_13')) try({{-6.0,-2.0},{-7.0,-2.5},{-5.0,-2.0},{-4.0,-5.5}})

@@ -1,0 +1,1 @@
+atk('bloodfrenzy_berserker_12') atk('bloodfrenzy_berserker_12') go()

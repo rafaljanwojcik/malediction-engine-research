@@ -1,0 +1,1 @@
+card('Sestinar') card('Duskwood Prowler') sk('Nimble') sk('Hit and Run')

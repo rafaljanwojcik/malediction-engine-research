@@ -1,0 +1,1 @@
+act_('vorendal') send({action='spell', card_name='Forced March'}) ans()

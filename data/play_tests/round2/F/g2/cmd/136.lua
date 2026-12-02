@@ -1,0 +1,1 @@
+pick(1) atk('vorendal,_the_dreadheart_1') p(ans()) show()

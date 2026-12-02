@@ -1,0 +1,1 @@
+send({action='spell', card_name='Forced March'}) C.buf={} send({target_id='deployed_uncaged_experiment_6'}) go()

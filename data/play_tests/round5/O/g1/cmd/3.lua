@@ -1,0 +1,1 @@
+local seen={} for _,pk in ipairs({'player1','player2'}) do local P=State.players[pk] p(pk, C.ser(P.seeker), C.ser(P.legacy_name or P.legacy)) for _,c in ipairs(P.deck or {}) do local n=type(c)=='table' and (c.name or c.nickname) or tostring(c) if not seen[n] then seen[n]=1 card(n) end end end for k,v in pairs(State.players.player1) do p(k,type(v)) end

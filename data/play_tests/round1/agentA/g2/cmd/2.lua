@@ -1,0 +1,1 @@
+card('Liastrum Discharge') card('Spellbound Devourer') card('Liastrum Stride') card('Neutralizing Ward') card('Demanifest') card('Spellbound Gargoyle') p(State.players.player1.seeker, State.players.player1.legacy)

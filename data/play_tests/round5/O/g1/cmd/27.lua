@@ -1,0 +1,1 @@
+pick(2) C.buf={} p(C.pending.decision.type) equip("Hunter's Bow",'polinore') go()

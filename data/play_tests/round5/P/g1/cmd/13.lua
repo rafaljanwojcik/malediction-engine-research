@@ -1,0 +1,1 @@
+act_('dead-at-arms_1') try({{-12,10.2},{-11.2,9.5},{-2,12.8}}) p(C.ser(Bot.HARD and nil)) ans()

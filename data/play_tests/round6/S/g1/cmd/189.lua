@@ -1,0 +1,1 @@
+local f=io.open("C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play6/S/g1_log.txt","w") for _,s in ipairs(C.log) do f:write(s,"\n") end f:close() p(#C.log)

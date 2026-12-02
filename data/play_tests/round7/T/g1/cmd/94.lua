@@ -1,0 +1,1 @@
+p(C.ser(State.units.deployed_knight_of_astaris_8.position)) pick(1) send({target_id='deployed_citadel_crossbowman_10'})

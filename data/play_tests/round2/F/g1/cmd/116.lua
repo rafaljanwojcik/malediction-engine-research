@@ -1,0 +1,1 @@
+atk('sigrith_andravos_1') p(ans())

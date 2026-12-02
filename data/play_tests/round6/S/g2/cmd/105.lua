@@ -1,0 +1,1 @@
+local g=U("gorehorn") for _,q in ipairs({{-1.8,2.6},{-1.6,2.0},{5.2,-3.2},{4.6,-2.9}}) do p(q[1],q[2],C.ser(Movement.validate_charge_destination(g,"deployed_warden's_lancer_12",{q[1],1.1,q[2]})), C.ser(Movement.validate_charge_destination(g,"deployed_warden's_lancer_5",{q[1],1.1,q[2]}))) end

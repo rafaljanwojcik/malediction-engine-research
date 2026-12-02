@@ -1,0 +1,1 @@
+act_('cabra_mauler_3') C.buf={} try({{-3.6,2.0},{-3.9,1.9},{-4.2,2.2},{-3.3,1.8}}) p(dist('spellbound_gargoyle_5',{-4.9,1,0.9}))

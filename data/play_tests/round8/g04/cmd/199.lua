@@ -1,0 +1,1 @@
+p(C.ser(Movement.validate_charge('deployed_astaris_battlemaster_9','deployed_paxos_gorehorn_18'))) p(C.ser(Movement.validate_charge_destination('deployed_astaris_battlemaster_9','deployed_paxos_gorehorn_18',{x=-1.5,y=1.1,z=-6.4})))

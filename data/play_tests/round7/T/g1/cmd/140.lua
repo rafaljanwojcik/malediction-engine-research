@@ -1,0 +1,1 @@
+send({action='charge', target_id='deployed_tarok_beast_1', destination={12.97,1.1,1.02}}) go()

@@ -1,0 +1,1 @@
+p(card('Fang of the Damned')) p(card('Thunderous Devastation')) p(sk('Berserk')) p(sk('Devastate')) p(sk('Wild Strike')) p(sk('Shielded')) p(sk('Overwatch'))

@@ -1,0 +1,1 @@
+send({destination={1.6,1.1,5.2}}) C.buf={} go() ans() P('exemplar_7') P('gorehorn')

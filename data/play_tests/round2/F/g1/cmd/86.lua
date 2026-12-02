@@ -1,0 +1,1 @@
+card('Unstoppable Rush') card([[Hunter's Sense]]) chg('citadel_crossbowman_14') p(ans())

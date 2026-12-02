@@ -1,0 +1,1 @@
+for i=#C.log-14,#C.log do p(C.log[i]) end show()

@@ -1,0 +1,1 @@
+act_('crossbow') atk('tarok_beast_8') go() ans()

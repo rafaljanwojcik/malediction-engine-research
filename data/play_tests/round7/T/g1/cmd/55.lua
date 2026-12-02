@@ -1,0 +1,1 @@
+pick(1) send({card_name='Citadel Crossbowman'}) 

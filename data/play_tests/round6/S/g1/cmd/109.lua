@@ -1,0 +1,1 @@
+mv(3.6,-4.5) atk("knight_of_astaris_8")

@@ -1,0 +1,1 @@
+hold('bloodfrenzy') go()

@@ -1,0 +1,1 @@
+sk('Counterattack') sk('Riposte') act_('sestinar') go() C.buf={} ans() local ok,r,r2=pcall(Movement.charge_door_landing,'deployed_sestinar,_the_silent_14','deployed_uncaged_experiment_10') p(ok,C.ser(r),C.ser(r2))

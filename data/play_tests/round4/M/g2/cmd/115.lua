@@ -1,0 +1,1 @@
+act_('tarok_beast_6') go() dec() go() C.buf={} dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play4/M/twoh.lua') twoh('deployed_tarok_beast_6',-7.6,-12.8,1.0)

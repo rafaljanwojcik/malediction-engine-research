@@ -1,0 +1,1 @@
+card('Gift of Flesh') card('Armored Revenant') sk('Cleave') sk('Counterattack') sk('Energy Drain') sk('Shield Wall') sk('Protection') sk('Smite') card('Great Shield')

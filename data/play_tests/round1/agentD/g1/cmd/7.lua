@@ -1,0 +1,1 @@
+card('Vorendal, the Dreadheart') card('Countess Morrida Umberland') card('Umberland Shade') card('Stitched Corpse') sk('Curse') sk('Necromancy') sk('Phasing') sk('Flying') sk('Clumsy') sk('Resistance')

@@ -1,0 +1,1 @@
+sk('Rend') sk('Onslaught') sk('Hit and Run') sk('Counterattack') sk('Distract') sk('Riposte') sk('Spirit Master') sk('Reforge') sk('Pray') sk('Inspire') sk('Rally')

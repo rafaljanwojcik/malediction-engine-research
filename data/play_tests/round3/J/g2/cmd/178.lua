@@ -1,0 +1,1 @@
+atk('griza,_lingering_wound_1') ans()

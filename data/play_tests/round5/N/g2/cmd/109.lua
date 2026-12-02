@@ -1,0 +1,1 @@
+act_('shaman') atk('archer_8') go()

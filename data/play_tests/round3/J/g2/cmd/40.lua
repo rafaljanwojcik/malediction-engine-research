@@ -1,0 +1,1 @@
+pick(1) ans() card('Everlasting Heart') card('Reaper\'s Edge') card('Trapjaw Chain') card('Martyr\'s Vexillum')

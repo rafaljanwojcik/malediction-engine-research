@@ -1,0 +1,1 @@
+send('Deadly Bargain') go() p(ans())

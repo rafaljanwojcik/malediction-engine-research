@@ -1,0 +1,1 @@
+card('Echo of Sarstan') card('Veilpiercer') sk('Ambush')

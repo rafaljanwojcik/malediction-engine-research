@@ -1,0 +1,1 @@
+local ok={} for x=10.0,14.5,0.1 do for z=-4.5,0.5,0.1 do local d=math.sqrt((x-11.8)^2+(z+1.9)^2) if d<2.6 then local r=Movement.validate_move('deployed_tarok_beast_17',{x,1.1,z}) if r and r.valid then ok[#ok+1]=string.format('%.1f,%.1f(%.2f)',x,z,d) end end end end p(#ok, table.concat(ok,' '))

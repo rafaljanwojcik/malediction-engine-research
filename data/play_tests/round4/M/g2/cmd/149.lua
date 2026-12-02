@@ -1,0 +1,1 @@
+act_('totem') go() dec() go() C.buf={} send({action='skill', skill_name='Pray'}) go() C.buf={} fin() go()

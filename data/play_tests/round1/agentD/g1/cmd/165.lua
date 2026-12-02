@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('sestinar') C.buf={} dec() atk('dead-at-arms_17') go() ans()

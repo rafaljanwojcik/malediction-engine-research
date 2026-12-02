@@ -1,0 +1,1 @@
+mv(5.4,3.6) atk('tragedy_of_greed_11') ans()

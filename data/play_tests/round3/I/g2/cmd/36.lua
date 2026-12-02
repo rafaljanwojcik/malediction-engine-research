@@ -1,0 +1,1 @@
+p(card("Death's Call")) p(card('Boots of Celerity')) p(U('dead-at-arms_4').stats) p(card('Knight of Astaris').rank) p(card('Citadel Crossbowman').rank) p(card('Warfront Commander'))

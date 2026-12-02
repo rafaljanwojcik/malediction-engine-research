@@ -1,0 +1,1 @@
+p(try({{-7.6,-1.0},{-7.7,-0.9},{-8.3,-0.7}})) shot('virtahn_battlecaster_16','cabra_mauler_14',-7.6,-1.0,'melee') shot('virtahn_battlecaster_16','cabra_mauler_14',-7.7,-0.9,'melee')

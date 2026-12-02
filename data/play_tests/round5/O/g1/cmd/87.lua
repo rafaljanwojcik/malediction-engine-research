@@ -1,0 +1,1 @@
+hold('weaver') go() hold('scholar') go() hold('shieldmage') go() show()

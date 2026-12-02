@@ -1,0 +1,1 @@
+card('Reaper\'s Edge') card('Everlasting Heart') card('Helm of Wrath') card('Spelleater Mask')

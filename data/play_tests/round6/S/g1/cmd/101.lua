@@ -1,0 +1,1 @@
+p(C.ser(State.units["deployed_dead-at-arms_2"].position)) p(C.ser(Movement.charge_door_landing("deployed_vorendal,_the_dreadheart_4","deployed_valcarist_priest_11"))) for _,q in ipairs({{5.3,-3.6},{5.0,-3.3},{5.2,-3.0},{4.9,-3.5}}) do p(q[1],q[2], C.ser(Movement.validate_charge_destination("deployed_vorendal,_the_dreadheart_4","deployed_valcarist_priest_11",{q[1],1.1,q[2]}))) end

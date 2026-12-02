@@ -1,0 +1,1 @@
+fin() C.buf={} hold('archer') go()

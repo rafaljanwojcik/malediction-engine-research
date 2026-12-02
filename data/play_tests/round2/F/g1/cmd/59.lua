@@ -1,0 +1,1 @@
+atk('armored_revenant_13') atk('armored_revenant_13') p(ans()) show()

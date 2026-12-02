@@ -1,0 +1,1 @@
+hold('conclave_artillerist_6') act_('lancer') try({{-6,-0.5},{-6.5,0}})

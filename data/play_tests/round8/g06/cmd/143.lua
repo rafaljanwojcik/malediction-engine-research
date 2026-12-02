@@ -1,0 +1,1 @@
+equip('Shadow Shroud','deadeye')

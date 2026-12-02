@@ -1,0 +1,1 @@
+sk("Caldera's Fist") sk("Hammerhaft's Heritage") card('Liastrum Discharge') card('Liastrum Stride')

@@ -1,0 +1,1 @@
+mv(-12.0,1.0) dist('deployed_thundersteps_5','husk_4') fin() go() show() ans()

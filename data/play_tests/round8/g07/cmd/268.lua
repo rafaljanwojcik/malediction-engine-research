@@ -1,0 +1,1 @@
+p(State.players.player1 and State.players.player1.echo)

@@ -1,0 +1,1 @@
+local ids={17707,17703,17704,17701,17702,17713,17714,17715,17700,17705,17709,17710,17711,17712,17706,17719,17720,17721,17726,17727,17728,17716,17717,17718,17729,17730,17731,17722,17723,17708,17725,17724} local t={} for _,id in ipairs(ids) do local n=Config and Config.map_card_id and Config.map_card_id(id) t[#t+1]=tostring(n) end p(table.concat(t,', '))

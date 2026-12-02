@@ -1,0 +1,1 @@
+for _,n in ipairs({"Brighthold Custodian","Epher, the Setting Sun","Revalis Penitent","Tear of Gold","Deadly Bargain","Echo of Sarstan","Dilemma of Fate"}) do card(n) end

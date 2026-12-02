@@ -1,0 +1,1 @@
+pick(1) send('decline') atk('warfront_commander_18') atk('warfront_commander_18') fin() go() show()

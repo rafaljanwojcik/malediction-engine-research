@@ -1,0 +1,1 @@
+act_("deadeye_archer_5") atk("crossbow") atk("crossbow")

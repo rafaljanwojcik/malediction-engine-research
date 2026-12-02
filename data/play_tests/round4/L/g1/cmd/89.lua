@@ -1,0 +1,1 @@
+mv(3.4,4.8) C.buf={} fin() p(Movement.is_within and Movement.is_within('deployed_truestone_exemplar_1','deployed_astaris_battlemaster_2',1))

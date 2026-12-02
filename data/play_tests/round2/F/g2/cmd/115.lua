@@ -1,0 +1,1 @@
+send({last_wail=true}) p(ans())

@@ -1,0 +1,1 @@
+equip('Ring of Vitality', 'auric')

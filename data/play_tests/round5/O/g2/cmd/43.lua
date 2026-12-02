@@ -1,0 +1,1 @@
+local s='' for k,v in pairs(State.units['deployed_disgraced_kinship_6']) do s=s..k..'='..tostring(v)..' ' end p(s)

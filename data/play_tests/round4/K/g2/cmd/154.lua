@@ -1,0 +1,1 @@
+for i=1,#C.log do local s=C.log[i] if s:find('Entrap') or s:find('ntrap') or s:find('control') then p(i, s) end end p(#C.log) p(C.ser(State.entrap or State.entrapped))

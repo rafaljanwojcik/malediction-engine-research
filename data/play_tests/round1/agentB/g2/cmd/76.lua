@@ -1,0 +1,1 @@
+atk('griza') go()

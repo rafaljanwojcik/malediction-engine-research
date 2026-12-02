@@ -1,0 +1,1 @@
+act_('artillerist_6') atk('kinship') atk('kinship') fin() go()

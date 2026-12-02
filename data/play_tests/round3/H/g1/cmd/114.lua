@@ -1,0 +1,1 @@
+pick(1) pick(1) send({position={-7.9,1.1,9.0},staged_idx=1}) go()

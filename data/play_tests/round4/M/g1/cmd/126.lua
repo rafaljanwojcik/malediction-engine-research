@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} act_('sestinar') go() C.buf={} atk('woe-caster_shaman_13') go()

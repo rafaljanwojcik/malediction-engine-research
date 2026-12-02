@@ -1,0 +1,1 @@
+LOS('dead-at-arms_12',-8.4,8.8,'thrice') LOS('prowler',-9.8,7.6,'thrice') LOS('archer_8',-11,10.5,'thrice') P('thrice') P('dead-at-arms_19') P('vorendal') map()

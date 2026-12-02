@@ -1,0 +1,1 @@
+local a=State.current_activation.unit_id local t={} for x=-8,0,0.5 do for z=-15,-8,0.5 do local ok,r=pcall(Movement.validate_move,a,{x,1.1,z}) if ok and r.valid then t[#t+1]=x..','..z end end end p(#t,table.concat(t,' '))

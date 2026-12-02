@@ -1,0 +1,1 @@
+card('Sestinar, the Silent') pick(1) go() ans()

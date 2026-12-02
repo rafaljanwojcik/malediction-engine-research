@@ -1,0 +1,1 @@
+hold('gargoyle_6') go() show()

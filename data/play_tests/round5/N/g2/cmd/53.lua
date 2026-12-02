@@ -1,0 +1,1 @@
+local uid=State.current_activation.unit_id p(uid, C.ser(State.units[uid].position)) for _,q in ipairs({{-9.95,0.5},{-11,1.5},{-9,0},{-10,3},{-8,2}}) do local r=Movement.validate_move(uid,{q[1],1.1,q[2]}) p(q[1],q[2],C.ser(r)) end

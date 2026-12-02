@@ -1,0 +1,1 @@
+for _,n in ipairs({'Kar-Mamok','Liena, Who Dreams','Trample Through','Goredrinker Axe','Reckless Researcher','Nariev, Master of the Grotesque','Choice of Brutality','Paxos Gorehorn','Arcane Mirroring','Auric Evenhand','Will of the Forge'}) do card(n) end

@@ -1,0 +1,1 @@
+sk('Noxious Fumes') sk('Bestow Regeneration') sk('Decaying') pl('Brighthold') pl('Revalis') pl('done staging') send({position={-12.3,1.1,-3.0}, staged_idx=1}) send({position={-11.6,1.1,-7.4}, staged_idx=1}) p(ans())

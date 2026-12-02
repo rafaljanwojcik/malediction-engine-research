@@ -1,0 +1,1 @@
+card('Rippling Potential') card('Valorous Command')

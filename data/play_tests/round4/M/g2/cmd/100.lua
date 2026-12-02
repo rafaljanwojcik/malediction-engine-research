@@ -1,0 +1,1 @@
+for i=#C.log-6,#C.log do p(C.log[i]) end p(C.ser(U('tarok_beast_7')))

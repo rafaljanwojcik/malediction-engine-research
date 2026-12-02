@@ -1,0 +1,1 @@
+card('Everkeep Reliquary') pick(1) go()

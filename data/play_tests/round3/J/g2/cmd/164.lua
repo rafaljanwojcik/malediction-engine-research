@@ -1,0 +1,1 @@
+act_('twinblades_skirmisher_5') try({{2.5,6.5},{3.0,7.0},{2.0,8.0}})

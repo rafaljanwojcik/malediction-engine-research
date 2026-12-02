@@ -1,0 +1,1 @@
+act_("warden's_lancer_2") local c={{-6.5,-2.5},{-6,-1.5},{-5.5,-0.5},{-7,-3},{-5,-1}} p(try(c)) for _,pt in ipairs(c) do shot("warden's_lancer_2",'twinblades_skirmisher_4',pt[1],pt[2]) shot("warden's_lancer_2",'cabra_mauler_8',pt[1],pt[2]) end

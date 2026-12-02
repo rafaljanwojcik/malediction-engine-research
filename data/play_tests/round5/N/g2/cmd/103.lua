@@ -1,0 +1,1 @@
+atk('archer_8') fin() go()

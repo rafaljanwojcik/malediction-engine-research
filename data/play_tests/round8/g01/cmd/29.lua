@@ -1,0 +1,1 @@
+card('Veilpiercer') card('Vengeance and Retribution') card('Helm of Wrath') card('Reaper\'s Edge') pick(1) ans()

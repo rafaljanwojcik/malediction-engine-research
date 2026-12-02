@@ -1,0 +1,1 @@
+act_('soulwhisperer_21') atk('morrida') go() atk('morrida') go() show()

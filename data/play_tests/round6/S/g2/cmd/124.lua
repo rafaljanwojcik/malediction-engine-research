@@ -1,0 +1,1 @@
+try({{3.0,5.8},{2.9,6.0},{3.3,5.6},{2.3,5.9}}) p(C.ser(State.units["deployed_warden's_lancer_6"].position))

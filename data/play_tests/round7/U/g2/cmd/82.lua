@@ -1,0 +1,1 @@
+for _,pt in ipairs({{-5.6,7.2},{-5.4,7.2},{-5.5,7.0}}) do local s='' for id,u in pairs(State.units) do local d=dist({pt[1],1,pt[2]},id)-Movement.base_radius_of(id) if d<=3.3 then s=s..string.format(' %s=%.2f',id:sub(10,20),d) end end p(pt[1],pt[2],s) end

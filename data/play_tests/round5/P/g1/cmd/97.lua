@@ -1,0 +1,1 @@
+for _,pid in ipairs({'deployed_paxos_gorehorn_11','deployed_paxos_gorehorn_13'}) do for uid,u in pairs(State.units) do if u.owner=='player1' then local r=Movement.validate_charge(pid,uid) if r.valid then p(pid,'CAN charge',uid, dist(pid,uid)) end end end end

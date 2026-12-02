@@ -1,0 +1,1 @@
+act_('primal_totem_17') dec() pl('Pray') C.buf={} fin() go()

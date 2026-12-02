@@ -1,0 +1,1 @@
+sk('Curse') sk('Aura of Fear') sk('Regeneration') sk('Pinpoint') sk('Flying') sk('Pull') sk('Essence Binder')

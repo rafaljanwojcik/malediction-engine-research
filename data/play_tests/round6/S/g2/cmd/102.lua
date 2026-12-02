@@ -1,0 +1,1 @@
+hold("kar-mamok") go() show()

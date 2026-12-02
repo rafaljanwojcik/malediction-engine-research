@@ -1,0 +1,1 @@
+local f=Spells.DEFINITIONS['Trample Through'].target_slots[2].position_filter; local nid=U('nariev'); for _,q in ipairs({{4.4,-8.0},{4.6,-8.3},{4.2,-8.4}}) do p(q[1],q[2],f({q[1],1.1,q[2]},{nid})) end los({4.4,-8.0},'kar',false,0.59)

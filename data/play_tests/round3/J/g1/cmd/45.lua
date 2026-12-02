@@ -1,0 +1,1 @@
+card('Spellbound Devourer') sk('Pull') sk('Melee Expert') card('Fang of the Damned')

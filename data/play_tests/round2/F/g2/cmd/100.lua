@@ -1,0 +1,1 @@
+send({card_name=4}) go() p(ans()) show()

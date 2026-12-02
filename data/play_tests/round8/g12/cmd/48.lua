@@ -1,0 +1,1 @@
+card('Tragedy of Greed') show()

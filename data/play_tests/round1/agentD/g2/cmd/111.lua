@@ -1,0 +1,1 @@
+mv(4.6,3.3) C.buf={} atk('skirmisher') go() show() ans()

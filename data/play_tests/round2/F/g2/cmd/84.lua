@@ -1,0 +1,1 @@
+atk('dead-at-arms_17') atk('dead-at-arms_17') fin() go() p(ans())

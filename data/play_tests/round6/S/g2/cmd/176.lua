@@ -1,0 +1,1 @@
+local g="deployed_paxos_gorehorn_20" local t="deployed_valcarist_priest_18" local r={} for x=-5,1,0.25 do for z=-1,5,0.25 do if dist({x,0,z},t)<2.3 then local q=Movement.validate_move(g,{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.2f,%.2f)%.2f",x,z,dist({x,0,z},t)) end end end end p(#r, table.concat(r," "))

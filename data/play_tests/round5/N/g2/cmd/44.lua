@@ -1,0 +1,1 @@
+card('Fleshripper') send({card_name='Bloodfrenzy Berserker'}) send({card_name='Boneclaw Raider'}) pick(1)

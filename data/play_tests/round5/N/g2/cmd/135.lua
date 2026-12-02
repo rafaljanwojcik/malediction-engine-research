@@ -1,0 +1,1 @@
+atk('shade_15') atk('shade_15') fin() go()

@@ -1,0 +1,1 @@
+act_('warfront_commander_7') try({{-8.5,0},{-9,1},{-8,-0.5}})

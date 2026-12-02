@@ -1,0 +1,1 @@
+act_('cursehost') send({action='charge', destination={-4.5,1.1,7.15}}) go()

@@ -1,0 +1,1 @@
+card('Unmake') for i=#C.log-14,#C.log do if C.log[i] and (C.log[i]:find('Unmake') or C.log[i]:find('Vorendal')) then p(C.log[i]) end end

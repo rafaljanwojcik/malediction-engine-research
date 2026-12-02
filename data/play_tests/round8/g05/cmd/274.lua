@@ -1,0 +1,1 @@
+card('Heartstab Blast') card('Gift of Flesh') card('Neutralizing Ward') card('Rites of Healing')

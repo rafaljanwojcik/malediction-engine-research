@@ -1,0 +1,1 @@
+pick(1) C.buf={} p(select(2,U('tragedy_of_the_wronged_705429')) and select(2,U('tragedy_of_the_wronged_705429')).health) ans()

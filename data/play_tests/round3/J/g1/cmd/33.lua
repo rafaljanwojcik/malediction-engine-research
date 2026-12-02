@@ -1,0 +1,1 @@
+act_('polinore,_prime_archivist_5') try({{1.6,-8.2},{1.5,-7.6},{1.0,-7.0}})

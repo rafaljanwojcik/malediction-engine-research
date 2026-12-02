@@ -1,0 +1,1 @@
+card('Spell Plunder') pick(2) go() show() ans()

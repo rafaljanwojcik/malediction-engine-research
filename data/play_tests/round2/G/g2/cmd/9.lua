@@ -1,0 +1,1 @@
+p(C.ser(Config.DEPLOYMENT_CORNERS)) p(C.ser(Bot.corner_rows()))

@@ -1,0 +1,1 @@
+for i=#C.log-3,#C.log do p(C.log[i]) end pick(1) C.buf={} for i=#C.log-3,#C.log do p(C.log[i]) end show()

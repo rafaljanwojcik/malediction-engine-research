@@ -1,0 +1,1 @@
+sk('Ironclad') sk('Protection') sk('Shield Wall') act_('nariev') C.buf={} dec() for _,q in ipairs({{-6,4},{-5.5,2.5},{-7,3.5},{-4.5,3.0}}) do LOS('nariev',q[1],q[2],'exemplar') end try({{-6,4},{-5.5,2.5},{-7,3.5},{-4.5,3.0}})

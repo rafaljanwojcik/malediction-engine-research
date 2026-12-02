@@ -1,0 +1,1 @@
+for i=math.max(1,#C.log-40),#C.log do if C.log[i]:find('OPP') or C.log[i]:find(' vs ') then p(C.log[i]) end end

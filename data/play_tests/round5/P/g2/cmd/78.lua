@@ -1,0 +1,1 @@
+act_('muq') dec() send({action='spell', card_name='Thunderous Devastation'}) go()

@@ -1,0 +1,1 @@
+card('Primal Totem') card('Tarok Beast') for _,u in pairs(State.units) do if u.card_name=='Primal Totem' or u.card_name=='Tarok Beast' then p(u.card_name, C.ser(u.skills)) end end

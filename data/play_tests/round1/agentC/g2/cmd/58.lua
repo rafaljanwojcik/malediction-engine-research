@@ -1,0 +1,1 @@
+act_('berserker_5') C.buf={} atk('gargoyle') C.buf={} p(U('gargoyle') and State.units.deployed_spellbound_gargoyle_7.health) ans()

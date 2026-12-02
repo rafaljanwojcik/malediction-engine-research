@@ -1,0 +1,1 @@
+act_('shieldmage') C.buf={} atk('epher') go()

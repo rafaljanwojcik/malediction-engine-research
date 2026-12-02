@@ -1,0 +1,1 @@
+card('Brutal Outburst') card('Horned Helmet') card('Valorous Command') pick(1) go()

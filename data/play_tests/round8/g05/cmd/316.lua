@@ -1,0 +1,1 @@
+local me=State.players.player2 local function nm(t) local o={} for i,c in ipairs(t or {}) do o[#o+1]=(type(c)=='table' and (c.name or c.card_name or '?') or tostring(c)) end return table.concat(o,', ') end p('deck: '..nm(me.deck)) p('discard: '..nm(me.discard)) p('banish: '..nm(me.banish or me.banished))

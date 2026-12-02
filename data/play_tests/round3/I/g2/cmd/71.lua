@@ -1,0 +1,1 @@
+act_('stitched_corpse_15') go() pick(1) go() pick(1) go() fin() go()

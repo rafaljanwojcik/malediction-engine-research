@@ -1,0 +1,1 @@
+fin() go() act_('crossbow') try({{4.5,-7.2},{4,-7}})

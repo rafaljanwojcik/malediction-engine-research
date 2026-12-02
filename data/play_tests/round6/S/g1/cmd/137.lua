@@ -1,0 +1,1 @@
+p(State.players.player2.echo, #State.players.player2.hand, C.ser(State.players.player2.discard), State.players.player1.echo)

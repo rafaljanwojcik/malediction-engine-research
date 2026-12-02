@@ -1,0 +1,1 @@
+act_('dead-at-arms_7') C.buf={} dec() atk('corpse_2') C.buf={} atk('corpse_2') C.buf={} fin() go() show()

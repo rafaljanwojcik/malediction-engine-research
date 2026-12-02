@@ -1,0 +1,1 @@
+card('Sacred Prayerbook') pick(1) pl('done staging') ans()

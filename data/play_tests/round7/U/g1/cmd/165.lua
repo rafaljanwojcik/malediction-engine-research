@@ -1,0 +1,1 @@
+send({target_id='deployed_londriel,_spellwarden_12'}) go()

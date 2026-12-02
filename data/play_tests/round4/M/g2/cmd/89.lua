@@ -1,0 +1,1 @@
+card('Muq\'Tovor, Bodybreaker') for _,s in ipairs(CARD_DB["Muq'Tovor, Bodybreaker"].skills) do sk(s.name) end pick(1) go()

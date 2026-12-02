@@ -1,0 +1,1 @@
+p(C.ser({Movement.charge_landing_point('deployed_duskwood_prowler_2','deployed_kar-mamok_5')})) p(C.ser({Movement.charge_door_landing('deployed_duskwood_prowler_2','deployed_kar-mamok_5')}))

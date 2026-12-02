@@ -1,0 +1,1 @@
+mv(-2,10) atk('archer_8') go()

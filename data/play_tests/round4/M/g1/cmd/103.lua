@@ -1,0 +1,1 @@
+for _,t in ipairs({'deployed_woe-caster_shaman_12','deployed_kar-mamok_7','deployed_paxos_gorehorn_6'}) do local ok,r,r2=pcall(Movement.charge_door_landing,'deployed_sestinar,_the_silent_14',t) p(t,ok,C.ser(r),C.ser(r2)) end

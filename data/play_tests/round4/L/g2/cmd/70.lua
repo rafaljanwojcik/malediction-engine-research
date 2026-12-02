@@ -1,0 +1,1 @@
+local uid="deployed_warden's_lancer_5" p(C.ser(Combat.get_effective_stat and Combat.get_effective_stat(uid,'rng'))) p(C.ser(Combat.effective_range and Combat.effective_range(uid))) local ok,r=pcall(Combat.ranged_eligibility, uid, 'deployed_brighthold_custodian_8') p(ok, C.ser(r)) p(C.ser(State.units[uid].attachments)) p(dist('warden\'s_lancer_5','brighthold_custodian_8'))

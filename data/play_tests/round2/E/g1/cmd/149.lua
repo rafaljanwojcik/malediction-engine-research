@@ -1,0 +1,1 @@
+act_('herald') chg('thundersteps_1') go() show()

@@ -1,0 +1,1 @@
+local u=State.units['deployed_boneclaw_raider_7'] p(u and u.health) p(State.players.player1.mastery, State.players.player2.mastery)

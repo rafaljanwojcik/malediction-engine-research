@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} pl('Boneclaw') go() C.buf={} pl('done staging') go()

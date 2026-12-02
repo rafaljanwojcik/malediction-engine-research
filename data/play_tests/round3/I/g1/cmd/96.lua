@@ -1,0 +1,1 @@
+pick(3) go() send('decline') go() pl('Pray') go() fin() go()

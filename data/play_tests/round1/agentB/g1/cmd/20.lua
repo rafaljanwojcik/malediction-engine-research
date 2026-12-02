@@ -1,0 +1,1 @@
+sk('Pray') sk('Heal') sk('Pinpoint') sk('Spell Strike') sk('Protection') sk('Resistance') sk('Empower Spell') hold('griza') go()

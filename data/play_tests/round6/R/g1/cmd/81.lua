@@ -1,0 +1,1 @@
+try({{3.8,-7.6},{3.2,-7},{4,-8.2},{3.5,-8.5}}) p(dist({3.8,1.1,-7.6},'farsight_ambusher_8'),dist({3.2,1.1,-7},'farsight_ambusher_8'))

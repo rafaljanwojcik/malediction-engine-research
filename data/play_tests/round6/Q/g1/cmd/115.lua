@@ -1,0 +1,1 @@
+pick(2) C.buf={} pl("crossbowman_15") ans()

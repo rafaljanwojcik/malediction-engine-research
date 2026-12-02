@@ -1,0 +1,1 @@
+pick(1) go() pl('I go') go() act_('armored_revenant_17') atk('rogarth,_the_breaker_21') go()

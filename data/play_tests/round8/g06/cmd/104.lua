@@ -1,0 +1,1 @@
+show() card('Disciple of Anush-Vah') sk('Curse') card('Great Shield')

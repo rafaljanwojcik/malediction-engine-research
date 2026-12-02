@@ -1,0 +1,1 @@
+local U='deployed_armored_revenant_1190115' p('vc', C.ser(Movement.validate_charge(U,'deployed_farsight_ambusher_14'))) for _,t in ipairs({'deployed_cabra_mauler_16','deployed_cabra_mauler_4','deployed_thundersteps_2','deployed_farsight_ambusher_15'}) do p(t, C.ser(Movement.validate_charge(U,t))) end

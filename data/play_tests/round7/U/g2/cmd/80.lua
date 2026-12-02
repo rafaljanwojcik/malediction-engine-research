@@ -1,0 +1,1 @@
+for id,u in pairs(State.units) do local d=dist({-5.6,1,5.6},id) if d<5 then p(id, d - Movement.base_radius_of(id)) end end

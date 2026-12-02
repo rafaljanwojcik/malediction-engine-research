@@ -1,0 +1,1 @@
+sk('Counterattack') card('Armored Revenant') for _,a in ipairs({'deployed_bloodfrenzy_berserker_5','deployed_tarok_beast_8'}) do local ok,r,r2=pcall(Movement.charge_door_landing,a,'deployed_armored_revenant_9') p(a,C.ser(r),C.ser(r2)) end

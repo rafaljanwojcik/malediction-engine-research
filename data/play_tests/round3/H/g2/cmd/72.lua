@@ -1,0 +1,1 @@
+act_('bloodfrenzy_berserker_9')

@@ -1,0 +1,1 @@
+local pl=State.players.player1 for k,v in pairs(pl) do if type(v)~='table' then p(k,v) else p(k,'#'..#v) end end card('Sigrith, the Last Knight') for _,s in ipairs({'Battle Cry','Inspire','Shield Wall','Berserk','Devastate','Counterattack','Cleave'}) do sk(s) end

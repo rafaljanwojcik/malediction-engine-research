@@ -1,0 +1,1 @@
+act_('duskwood') try({{3.0,-13.8},{2.5,-13.5},{-1.5,-13.3}}) reachable('duskwood') ans()

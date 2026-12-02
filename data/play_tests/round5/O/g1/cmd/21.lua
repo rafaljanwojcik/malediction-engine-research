@@ -1,0 +1,1 @@
+p(C.ser(State.units['deployed_polinore,_prime_archivist_3'].position)) try({{5,-5},{6,-4.5},{4.5,-5.2},{3.5,-5.2},{7,-3}})

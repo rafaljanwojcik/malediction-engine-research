@@ -1,0 +1,1 @@
+card('Stitched Corpse') pick(1) go()

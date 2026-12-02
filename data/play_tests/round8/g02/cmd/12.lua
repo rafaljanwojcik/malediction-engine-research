@@ -1,0 +1,1 @@
+p(sk('Pray')) p(sk('Heal')) p(sk('Smite')) p(sk('Distract')) p(sk('Noxious Fumes')) p(sk('Soul Sacrifice')) p(sk('Spirit Master'))

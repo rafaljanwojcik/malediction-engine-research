@@ -1,0 +1,1 @@
+card("Dreadheart's Presence") card('Price of Devotion') sk('Frenzied') sk('Shielded') sk('Mystic Reverberation') sk('Call Spellbound') sk('Swap Spellbound')

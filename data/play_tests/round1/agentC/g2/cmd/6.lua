@@ -1,0 +1,1 @@
+send({card_name="In'Gor, the Spiritbound"}) send({card_name='Bloodfrenzy Berserker'}) C.buf={} pl('done staging') C.buf={} send({position={13.5,1.1,-10.5}, staged_idx=1}) C.buf={} send({position={11,1.1,-12.5}, staged_idx=1}) go()

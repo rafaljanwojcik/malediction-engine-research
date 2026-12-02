@@ -1,0 +1,1 @@
+pick(2) go() show() p(State.phase, State.winner, C.ser(State.game_over))

@@ -1,0 +1,1 @@
+pick(1) go() for i=#C.log-25,#C.log do p(C.log[i]) end

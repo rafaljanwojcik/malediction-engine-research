@@ -1,0 +1,1 @@
+atk('muq') fin() go() show()

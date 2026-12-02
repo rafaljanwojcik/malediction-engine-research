@@ -1,0 +1,1 @@
+for k,v in pairs(State.husks or {}) do p(k, Endgame.husk_radius and Endgame.husk_radius(v)) end p(Config.HUSK_CLAIM_RANGE)

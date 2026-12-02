@@ -1,0 +1,1 @@
+mv(-6,4) C.buf={} atk('exemplar') C.buf={} fin() go() show() sk('Ironclad') sk('Protection') sk('Shield Wall')

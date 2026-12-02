@@ -1,0 +1,1 @@
+p(State.players.player1.mastery, State.players.player2.mastery, State.units['deployed_vorendal,_the_dreadheart_18'] and State.units['deployed_vorendal,_the_dreadheart_18'].health) for i=#C.log-30,#C.log do if not C.log[i]:find('die_roll',1,true) then p(C.log[i]) end end

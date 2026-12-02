@@ -1,0 +1,1 @@
+try({{10,3},{11,4},{11,3},{10,4},{9,3}}) p(dist('cursehost_boar_8','knight_of_astaris_4'))

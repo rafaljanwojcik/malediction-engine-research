@@ -1,0 +1,1 @@
+send({action='spell', card_name='Chaotic Bargain'}) go() pl('attack deployed_fleshripper_44497') go() pl('attack deployed_fleshripper_44497') go() fin() go() show()

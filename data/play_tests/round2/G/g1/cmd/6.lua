@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.seeker_zone or State.players.player1.seeker)) p(C.ser(State.players.player2.seeker)) for k,v in pairs(State.players.player1) do if type(v)~='table' then p(k,v) end end

@@ -1,0 +1,1 @@
+act_('boneclaw') go() dec() go() C.buf={} atk('knight') go()

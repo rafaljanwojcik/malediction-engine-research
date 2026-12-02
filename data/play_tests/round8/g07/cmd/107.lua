@@ -1,0 +1,1 @@
+local m=State.units[U('mauler')] p(m.position and 'pos' or 'nopos', m.x, m.pos) for k,v in pairs(m) do p(k,type(v)=='table' and 'tbl' or tostring(v)) end

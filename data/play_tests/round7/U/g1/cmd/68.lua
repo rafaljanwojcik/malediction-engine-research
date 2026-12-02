@@ -1,0 +1,1 @@
+shot('conclave','twinblades_skirmisher_5') shot('conclave','twinblades_skirmisher_4') shot('conclave','truestone_exemplar_9') shot('conclave','auric_evenhand_6') for id,u in pairs(State.units) do p(id) end

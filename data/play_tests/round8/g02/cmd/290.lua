@@ -1,0 +1,1 @@
+send({unit_id='deployed_knight_of_astaris_6'}) try({{10.8,9.5},{10.9,9.8},{11.0,9.9}})

@@ -1,0 +1,1 @@
+for id,u in pairs(State.units) do if u.owner=="player1" then p(id,u.health) end end

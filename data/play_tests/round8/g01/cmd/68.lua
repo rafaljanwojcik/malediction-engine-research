@@ -1,0 +1,1 @@
+card('Thunderous Devastation') card('Writhing Pain') card('Stitched Corpse') card('Dead-at-Arms')

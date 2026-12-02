@@ -1,0 +1,1 @@
+local m=State.units[U('mauler')] for _,pt in ipairs({{-5.5,-1.5},{-3.5,-1.5},{-3.0,-2.0},{-2.5,-2.5},{-3.5,-4.3},{-5.9,-3.6}}) do local r=Movement.has_los_to_base({x=pt[1],y=1.1,z=pt[2]},m.position,0.6,{}) local s='' for k,v in pairs(r) do s=s..tostring(k)..'='..tostring(v)..' ' end p(pt[1],pt[2],s) end

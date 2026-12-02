@@ -1,0 +1,1 @@
+local u=State.units['deployed_duskwood_prowler_11'] p(C.ser(u.position)) p(dist('deployed_duskwood_prowler_11','deployed_uncaged_experiment_4')) try({{-3,5.8},{-3.2,6.2},{-2.8,5.4}})

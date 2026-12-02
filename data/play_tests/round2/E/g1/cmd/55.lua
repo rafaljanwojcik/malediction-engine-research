@@ -1,0 +1,1 @@
+send({action='skill',skill_name='Battle Cry'}) send({target_id='deployed_valcarist_priest_7'}) send({destination={-6.4,1.1,-1.2}}) go() show()

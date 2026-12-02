@@ -1,0 +1,1 @@
+p(dist('husk_4','duskwood')) p(Endgame and Endgame.can_claim and 'cc') local h=State.husks for k,v in pairs(h) do p(k, ser(v)) break end

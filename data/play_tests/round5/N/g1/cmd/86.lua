@@ -1,0 +1,1 @@
+card('Farsight Ambusher') pick(1) pick(1)

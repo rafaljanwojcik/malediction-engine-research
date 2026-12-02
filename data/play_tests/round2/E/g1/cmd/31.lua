@@ -1,0 +1,1 @@
+act_('priest') send({action='skill',skill_name='Pray'}) try({{-8.5,-9.6},{-9,-8.5}})

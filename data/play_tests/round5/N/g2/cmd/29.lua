@@ -1,0 +1,1 @@
+act_('in') p(Movement.base_radius_of(State.units["deployed_in'gor,_the_spiritbound_6"])) try({{-11,3},{-12,3.5},{-10.5,2.5},{-13,3}})

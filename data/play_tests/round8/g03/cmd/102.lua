@@ -1,0 +1,1 @@
+act_('deadeye') fin() go() ans()

@@ -1,0 +1,1 @@
+for i=#C.log-30,#C.log do if C.log[i]:find('crossbowman_9',1,true) then p(C.log[i]) end end

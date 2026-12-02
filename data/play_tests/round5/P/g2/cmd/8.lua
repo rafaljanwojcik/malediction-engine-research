@@ -1,0 +1,1 @@
+pl('Thundersteps') C.buf={} pl('Bloodfrenzy') C.buf={} pl('Primal Totem') C.buf={} send({card_name='Tarok Beast'}) C.buf={} pl('done staging')

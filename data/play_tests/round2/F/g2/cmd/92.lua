@@ -1,0 +1,1 @@
+send({card_name='Umberland Lantern'}) p(ans())

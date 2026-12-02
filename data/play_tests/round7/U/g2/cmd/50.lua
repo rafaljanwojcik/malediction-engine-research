@@ -1,0 +1,1 @@
+pick(2) go() act_('soulwhisperer') shot('soulwhisperer','tragedy_of_greed_3')

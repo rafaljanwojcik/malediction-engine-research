@@ -1,0 +1,1 @@
+act_('armored_revenant_6') ans() try({{9.5,-4.8},{9.8,-5.5}})

@@ -1,0 +1,1 @@
+atk('spirit') atk('spirit') show()

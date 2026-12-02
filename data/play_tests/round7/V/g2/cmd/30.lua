@@ -1,0 +1,1 @@
+card('Valcarist Priest') send({card_name='Cabra Mauler'}) go() pl('done staging') go()

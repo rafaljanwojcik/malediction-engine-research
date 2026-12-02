@@ -1,0 +1,1 @@
+card('Primal Totem') sk('Protection') sk("Martyr's Blessing") sk('Smite') sk('Aura of Fortitude') sk('Knockback') sk('Wild Strike')

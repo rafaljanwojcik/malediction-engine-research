@@ -1,0 +1,1 @@
+local u=U('boneclaw_raider_4') for k,v in pairs(u) do if type(v)~='table' then p(k,tostring(v)) end end card('Helm of Wrath')

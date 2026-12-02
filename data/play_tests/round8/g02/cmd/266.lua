@@ -1,0 +1,1 @@
+atk('kinship_19') go()

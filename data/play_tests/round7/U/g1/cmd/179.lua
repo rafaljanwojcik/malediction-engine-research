@@ -1,0 +1,1 @@
+act_('gateway') gsearch(-10,-5,-3,3,0.5,{'primal_totem_15','primal_totem_18'},'melee')

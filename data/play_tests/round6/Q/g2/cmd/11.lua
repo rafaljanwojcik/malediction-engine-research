@@ -1,0 +1,1 @@
+act_("epher") C.buf={} local id,u=U("epher") p(Movement.base_radius_of(u)) p(Endgame.can_claim_relic(id,"husk_2").valid) grid(-11,-8,-14,-10,0.5,"husk_2")

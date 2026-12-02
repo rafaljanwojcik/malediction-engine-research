@@ -1,0 +1,1 @@
+card('Herald of Salvation') card('Ward of Valcaris') card('Citadel Crossbowman') card('Boneclaw Raider') sk('Dash') sk('Nimble') sk('Berserk') sk('Devastate') sk('Swarm') card('Everlasting Heart') card('Fang of the Damned') card('Umbral Cloak')

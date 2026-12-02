@@ -1,0 +1,1 @@
+card("In'Gor, the Spiritbound") for _,n in ipairs({'Adrenaline Rush','Chaotic Bargain','Spirit Shaman','Gift of Flesh','Bloodfeast Raptor','Fleshripper'}) do card(n) end

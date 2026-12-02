@@ -1,0 +1,1 @@
+for _,n in ipairs({'Polinore','Akhenzan Shieldmage','Liastrum Stride','Conclave Scholar','Spellbound Gargoyle','Momentum Weaver','Twin Flames','Thundersteps'}) do card(n) end p(ser(C.me_legacy)) 

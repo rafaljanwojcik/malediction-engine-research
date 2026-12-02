@@ -1,0 +1,1 @@
+act_('conclave_artillerist_7') atk('cursehost') ans()

@@ -1,0 +1,1 @@
+turn('deadeye',{{-11.3,9.2}}) C.buf={} go() C.buf={} turn('disciple_of_anush-vah_5',{{-11.2,11.4}}) C.buf={} go() C.buf={} hold('stitched_corpse_9') go() show() map()

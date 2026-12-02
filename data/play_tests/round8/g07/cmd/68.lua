@@ -1,0 +1,1 @@
+act_('bahig'udjin_10')

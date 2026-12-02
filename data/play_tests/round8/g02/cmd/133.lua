@@ -1,0 +1,1 @@
+pl('activate deployed_sigrith') try({{9.0,2.3},{8.8,1.5},{9.6,1.6},{8.2,2.2}})

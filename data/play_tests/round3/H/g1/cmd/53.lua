@@ -1,0 +1,1 @@
+pick(2) go() p(card('Ward of Valcaris').ability_text) p(card('Shield of Andravos').ability_text) p(card('Cabra Mauler').ability_text or '') p(sk('Wild Strike')) p(sk('Knockback'))

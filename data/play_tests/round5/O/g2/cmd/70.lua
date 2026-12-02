@@ -1,0 +1,1 @@
+fin() go() act_('artillerist') C.buf={} S('penitent',10,true,'player1')

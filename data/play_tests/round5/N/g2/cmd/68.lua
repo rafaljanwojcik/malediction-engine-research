@@ -1,0 +1,1 @@
+p(State.units.deployed_boneclaw_raider_5.health, State.players.player2.echo) send({action='spell', card_name='Heartstab Blast'})

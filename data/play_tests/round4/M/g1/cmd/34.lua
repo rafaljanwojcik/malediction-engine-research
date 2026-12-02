@@ -1,0 +1,1 @@
+card('Uncaged Experiment') for _,s in ipairs(CARD_DB['Uncaged Experiment'].skills) do sk(s.name) end card('Noxious Fleshgardens')

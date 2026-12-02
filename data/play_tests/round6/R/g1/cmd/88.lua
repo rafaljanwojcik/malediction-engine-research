@@ -1,0 +1,1 @@
+send({targets={'deployed_farsight_ambusher_8','deployed_cabra_mauler_11'}}) show() ans()

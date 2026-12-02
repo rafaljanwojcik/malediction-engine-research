@@ -1,0 +1,1 @@
+act_('spellbound_bahig\'udjin_13') ans()

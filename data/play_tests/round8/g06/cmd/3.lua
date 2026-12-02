@@ -1,0 +1,1 @@
+for k,v in pairs(CARD_DB) do if type(v)=='table' and v.card_type=='seeker' then p(k) end end

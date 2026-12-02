@@ -1,0 +1,1 @@
+card('Sacred Prayerbook') send({card_name='Fleshripper'}) pick(1)

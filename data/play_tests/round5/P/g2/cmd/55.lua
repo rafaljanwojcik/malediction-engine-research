@@ -1,0 +1,1 @@
+for i=#C.log-8,#C.log do if C.log[i]:find('OPP',1,true) then p(C.log[i]) end end

@@ -1,0 +1,1 @@
+pick(1) go() p(U('boneclaw_raider_16')) for k,u in pairs(State.units) do if k:find('boneclaw') then p(k,u.position.x or u.position[1], u.position.z or u.position[3]) end end

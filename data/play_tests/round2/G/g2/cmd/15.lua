@@ -1,0 +1,1 @@
+p(C.ser(Endgame._find_valid_claims('player1'))) pick(3) try({{-13.9,-3.5},{-14,-3.6},{-13.5,-3.4},{-12.9,-3.0}})

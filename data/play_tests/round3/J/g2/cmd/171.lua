@@ -1,0 +1,1 @@
+act_('primal_totem_17') pl('Pray') send({action='spell', card_name='Endless Rage'}) ans()

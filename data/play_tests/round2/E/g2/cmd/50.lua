@@ -1,0 +1,1 @@
+mv(10.8,-9.8,true) go() p(Movement.rim_distance_position('deployed_cabra_mauler_5',{x=12,y=1,z=-9},0.5)) fin() go() show()

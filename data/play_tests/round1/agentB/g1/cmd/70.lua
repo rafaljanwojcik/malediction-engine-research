@@ -1,0 +1,1 @@
+pick(1) act_('wronged_5') atk('artillerist') go()

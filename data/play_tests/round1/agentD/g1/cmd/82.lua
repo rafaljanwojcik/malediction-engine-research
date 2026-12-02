@@ -1,0 +1,1 @@
+card('Dark Bindings') send('Shadow Shroud') go() show() ans()

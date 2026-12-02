@@ -1,0 +1,1 @@
+send({target_id='deployed_stitched_corpse_13'}) C.buf={} ans()

@@ -1,0 +1,1 @@
+card('Ring of Vitality')

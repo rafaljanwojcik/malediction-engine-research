@@ -1,0 +1,1 @@
+local id=State.current_activation.unit_id p(id) local u=State.units[id] p(C.ser(u.position), u.stats.spd) local ok,r=pcall(Movement.validate_charge,id,'deployed_valcarist_priest_3') p(C.ser(r)) local ok2,a,b=pcall(Movement.charge_door_landing,id,'deployed_valcarist_priest_3') p(C.ser(a),C.ser(b)) local ok3,r3=pcall(Movement.validate_move,id,{-7,1.1,-5}) p(C.ser(r3))

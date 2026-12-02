@@ -1,0 +1,1 @@
+sk('Ambush') sk('Nimble') sk('Curse') sk('Essence Binder') sk('Swarm') sk('Aura of Fear') sk('Onslaught') sk('Regeneration') sk('Dreadful Command') sk('Undying Will') sk('Persist') sk('Shielded') sk('Mystic Reverberation') sk('Fevered Surge') sk('Liastrum Transmuter') sk('Resistance') sk('Clumsy')

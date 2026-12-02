@@ -1,0 +1,1 @@
+p(dist('disciple','husk_1')) local u=U('disciple') p(Movement.rim_distance_position and Movement.rim_distance_position(u, {x=9,y=1,z=12}))

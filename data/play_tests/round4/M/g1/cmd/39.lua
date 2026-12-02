@@ -1,0 +1,1 @@
+card('Umbral Cloak') card('Vengeance and Retribution') pick(1) go() show() map()

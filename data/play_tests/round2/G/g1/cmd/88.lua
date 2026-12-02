@@ -1,0 +1,1 @@
+pick(3) send({action='spell', card_name='Liastrum Stride'})

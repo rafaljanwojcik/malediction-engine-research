@@ -1,0 +1,1 @@
+mv(-6,8.5) atk('fleshripper_9') go()

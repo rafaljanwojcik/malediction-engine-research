@@ -1,0 +1,1 @@
+pick(3) go() atk('citadel_crossbowman_10') go()

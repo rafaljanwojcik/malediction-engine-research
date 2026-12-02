@@ -1,0 +1,1 @@
+act_('conclave_artillerist_7') try({{2.5,-4.5},{3,-3.5},{1.5,-5}}) p(dist({2.5,1.1,-4.5},'spirit_shaman_12'))

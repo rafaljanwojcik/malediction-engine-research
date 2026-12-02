@@ -1,0 +1,1 @@
+p(Movement.base_radius_of(State.units[U("kar-mamok")])) fin() go()

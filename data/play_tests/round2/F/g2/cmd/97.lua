@@ -1,0 +1,1 @@
+card('Somber Surrender') pick(1) p(ans())

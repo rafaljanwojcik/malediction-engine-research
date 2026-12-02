@@ -1,0 +1,1 @@
+for _,n in ipairs({"Death's Whisper",'Essence Binder','Regeneration','Dire','Hit and Run','Death Throes','Energy Drain','Flying'}) do sk(n) end

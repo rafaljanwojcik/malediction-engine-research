@@ -1,0 +1,1 @@
+card('Virtahn Battlecaster') card([[Warden's Lancer]]) card('Akhenzan Shieldmage') card('Conclave Artillerist') card('Death Undone') card('Reversion') card('Londriel') card('Ingor')

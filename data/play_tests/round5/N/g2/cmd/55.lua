@@ -1,0 +1,1 @@
+sk('Death Throes') sk('Energy Drain') sk('Deadly Shot') sk('Ranged Only') card('Everkeep Reliquary') p(dist('deployed_fleshripper_9','husk_2'), Movement.base_radius_of(State.units.deployed_fleshripper_9))

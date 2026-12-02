@@ -1,0 +1,1 @@
+card('Endless Rage') pick(1) pick(1) ans()

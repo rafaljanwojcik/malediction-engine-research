@@ -1,0 +1,1 @@
+card('Umbral Cloak') pick(1) go()

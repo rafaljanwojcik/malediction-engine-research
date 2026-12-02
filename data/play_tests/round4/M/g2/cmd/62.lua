@@ -1,0 +1,1 @@
+card('Cabra Mauler') for _,s in ipairs(CARD_DB['Cabra Mauler'].skills) do sk(s.name) end pick(1) go()

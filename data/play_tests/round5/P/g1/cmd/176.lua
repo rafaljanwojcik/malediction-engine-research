@@ -1,0 +1,1 @@
+act_('deadeye_archer_4') probe('woe-caster_shaman_20', 4.4)

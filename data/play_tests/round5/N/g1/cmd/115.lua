@@ -1,0 +1,1 @@
+local a=State.units.deployed_farsight_ambusher_12 for id,u in pairs(State.units) do if u.owner=='player1' then local ok,r=pcall(Movement.has_los_to_base,a.position,u.position,Movement.base_radius_of(u),{a.guid,u.guid}) p(id, ok, C.ser(r), dist('deployed_farsight_ambusher_12',id)) end end

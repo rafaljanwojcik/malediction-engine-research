@@ -1,0 +1,1 @@
+p(#C.log) local h=State.history or State.event_log or State.log p(type(h), h and #h) for k,v in pairs(State) do if type(v)=="table" and (tostring(k):find("log") or tostring(k):find("hist")) then p(k,#v) end end

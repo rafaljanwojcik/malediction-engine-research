@@ -1,0 +1,1 @@
+pick(1) go() p(ans()) show()

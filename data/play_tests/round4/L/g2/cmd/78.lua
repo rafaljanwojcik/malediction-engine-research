@@ -1,0 +1,1 @@
+pick(1) C.buf={} pl('I go first') C.buf={} act_('battlecaster') C.buf={} ans()

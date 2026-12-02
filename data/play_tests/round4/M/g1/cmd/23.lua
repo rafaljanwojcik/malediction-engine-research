@@ -1,0 +1,1 @@
+for _,n in ipairs({'Guardian\'s Aegis','Martyr\'s Vexillum','Helm of Wrath','Everkeep Reliquary','Reaper\'s Edge'}) do card(n) end

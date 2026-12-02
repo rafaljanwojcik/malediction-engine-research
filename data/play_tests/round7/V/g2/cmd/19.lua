@@ -1,0 +1,1 @@
+local u=State.units[State.current_activation.unit_id] u.stats.spd=8 fin() go()

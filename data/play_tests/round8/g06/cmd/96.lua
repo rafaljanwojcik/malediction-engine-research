@@ -1,0 +1,1 @@
+send({target_id='deployed_herald_of_salvation_10'})

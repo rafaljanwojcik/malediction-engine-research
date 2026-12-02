@@ -1,0 +1,1 @@
+for z=1,4 do local ok,r=pcall(Bot.corner_point or Bot.zone_corner or function() return nil end, z) p(z, ok, C.ser(r)) end p(C.ser(Config.DEPLOYMENT_ZONES or Config.CORNERS or Config.ZONE_CORNERS))

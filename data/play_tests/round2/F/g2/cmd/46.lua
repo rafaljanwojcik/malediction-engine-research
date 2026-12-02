@@ -1,0 +1,1 @@
+pick(1) go() pick(1) pl('brighthold_custodian_7') p(ans())

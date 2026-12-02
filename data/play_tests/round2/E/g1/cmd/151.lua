@@ -1,0 +1,1 @@
+hold('warfront') go() pick(1) go() pick(1) go() pick(1) go()

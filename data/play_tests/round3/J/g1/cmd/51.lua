@@ -1,0 +1,1 @@
+atk('deadeye_archer_3') ans()

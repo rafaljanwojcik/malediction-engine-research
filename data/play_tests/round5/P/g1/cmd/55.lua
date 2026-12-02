@@ -1,0 +1,1 @@
+pick(2) C.buf={} fin() C.buf={} go() C.buf={} hold('stitched_corpse_9') go()

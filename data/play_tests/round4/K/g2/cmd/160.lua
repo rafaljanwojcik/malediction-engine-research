@@ -1,0 +1,1 @@
+atk('archer_23') go() fin() go() act_('fleshripper_13') try({{10.4,10.3},{10.2,9.9},{10.6,10.8}})

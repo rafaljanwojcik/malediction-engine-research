@@ -1,0 +1,1 @@
+pick(1) C.buf={} go() C.buf={} atk('crossbowman_9') go() local _,u=U('citadel_crossbowman_9') p('X', u and u.health)

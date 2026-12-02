@@ -1,0 +1,1 @@
+card('Trapjaw Chain') card([[Guardian's Aegis]]) card('Umbral Cloak') card('Tempest Scepter')

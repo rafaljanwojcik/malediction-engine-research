@@ -1,0 +1,1 @@
+card("Fang of the Damned")

@@ -1,0 +1,1 @@
+send({action='move', destination={14.028,1.1,0.359}}) fin() go()

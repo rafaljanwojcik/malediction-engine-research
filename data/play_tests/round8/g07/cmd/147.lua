@@ -1,0 +1,1 @@
+card('Primal Totem') sk('Inspire') sk('Pray') show()

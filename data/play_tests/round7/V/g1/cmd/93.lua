@@ -1,0 +1,1 @@
+send({action='spell', card_name='Forced March'}) go() send({target_id='deployed_woe-caster_shaman_10'}) go()

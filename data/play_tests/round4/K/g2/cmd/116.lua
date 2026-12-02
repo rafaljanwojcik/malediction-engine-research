@@ -1,0 +1,1 @@
+act_('shaman_7') send({action='skill', skill_name='Heal'}) ans()

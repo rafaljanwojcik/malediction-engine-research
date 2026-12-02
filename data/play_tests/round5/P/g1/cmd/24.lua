@@ -1,0 +1,1 @@
+card('Stitched Corpse') card('Price of Devotion') for _,s in ipairs(card and {} or {}) do end

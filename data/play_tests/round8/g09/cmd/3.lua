@@ -1,0 +1,1 @@
+sk('Nimble') sk('Single Minded') sk('Overwhelm') sk('Frenzied') sk('Empower Spell') sk('Spell Focus') sk('Call Spellbound') sk('Swap Spellbound') sk('Overwatch') sk('Pinpoint') sk('Clumsy') sk('Mystic Reverberation') sk('Shielded') sk('Fevered Surge') sk('Liastrum Transmuter') sk('Dual Spell') sk('Runefold Acquisition') sk([[Molech's Augury]])

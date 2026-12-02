@@ -1,0 +1,1 @@
+act_('citadel_crossbowman_1281062') atk('tragedy_of_the_wronged') go()

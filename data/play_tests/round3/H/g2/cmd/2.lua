@@ -1,0 +1,1 @@
+pick(2) go() card('In\'Gor, the Spiritbound') card('Fleshripper') card('Cursehost Boar') card('Heartstab Blast') card('Gift of Flesh') card('Chaotic Bargain') card('Adrenaline Rush')

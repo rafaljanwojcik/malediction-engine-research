@@ -1,0 +1,1 @@
+sk('Spell Strike') pick(1) go() ans()

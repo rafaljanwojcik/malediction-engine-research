@@ -1,0 +1,1 @@
+send('Heartstab Blast') go()

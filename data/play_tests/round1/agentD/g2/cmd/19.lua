@@ -1,0 +1,1 @@
+pick(1) go() ans() for _,n in ipairs({'Spelleater Mask','Everlasting Heart'}) do card(n) end

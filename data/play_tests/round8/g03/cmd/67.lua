@@ -1,0 +1,1 @@
+p(State.units['deployed_vorendal,_the_dreadheart_6'].health, State.units['deployed_vorendal,_the_dreadheart_6'].stats.spd, Combat.effective_stat and Combat.effective_stat('deployed_vorendal,_the_dreadheart_6','spd'))

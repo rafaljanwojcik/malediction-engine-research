@@ -1,0 +1,1 @@
+for k,v in pairs(CARD_DB) do if k:find('Vorendal') or k:find('Liena') then card(k) end end p(State.players.player1.seeker, State.players.player1.legacy, State.players.player2.seeker, State.players.player2.legacy) for _,n in ipairs({'Curse','Essence Binder','Ambush','Nimble'}) do sk(n) end

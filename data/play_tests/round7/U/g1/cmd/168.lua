@@ -1,0 +1,1 @@
+local c={{-2.8,-2.0},{-3.0,-1.5},{-3.5,-1.6},{-2.5,-2.5},{-3.2,-1.9}} p(try(c)) for _,pt in ipairs(c) do shot('londriel','primal_totem_15',pt[1],pt[2]) p(dist({pt[1],1,pt[2]},'gateway_guardian_1')) end

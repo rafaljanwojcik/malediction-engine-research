@@ -1,0 +1,1 @@
+act_('prowler') C.buf={} dec() atk('morrida') go() show() ans()

@@ -1,0 +1,1 @@
+act_('valcarist_priest_9') send({action='skill', skill_name='Heal'}) send({target_id='deployed_conclave_artillerist_6'}) send({action='skill', skill_name='Pray'}) fin() hold('lancer') hold('londriel') act_('conclave_artillerist_15') try({{-8.2,10.6},{-8,10.8},{-7.6,10.6}})

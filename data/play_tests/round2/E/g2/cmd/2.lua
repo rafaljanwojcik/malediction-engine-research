@@ -1,0 +1,1 @@
+pick(1) go() for _,n in ipairs({'Auric','Auric, the Unbroken','Twinblades Skirmisher','Call to Arms','Barter','Liena'}) do card(n) end

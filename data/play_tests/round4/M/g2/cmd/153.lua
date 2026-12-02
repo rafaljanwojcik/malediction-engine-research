@@ -1,0 +1,1 @@
+act_('boneclaw') go() dec() go() C.buf={} ans() local ok,a,b=pcall(Movement.charge_door_landing,'deployed_boneclaw_raider_11','deployed_knight_of_astaris_4') p(C.ser(a),C.ser(b))

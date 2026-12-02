@@ -1,0 +1,1 @@
+pick(1) atk('umberland_shade_4') go() show()

@@ -1,0 +1,1 @@
+send({choice='Telekinesis', from_player='player1'}) go()

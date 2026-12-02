@@ -1,0 +1,1 @@
+card('Entrap the Mind') pick(2) go() show()

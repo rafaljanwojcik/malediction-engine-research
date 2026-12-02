@@ -1,0 +1,1 @@
+for _,q in ipairs({{-11.3,-2.0},{-11.4,-2.4},{-11.5,-1.7},{-11.0,-2.2},{-12.0,-1.6},{-11.6,-1.4},{-12.3,-1.5},{-11.2,-1.8}}) do local ok,r=pcall(Movement.validate_charge_destination,'deployed_duskwood_prowler_2','deployed_kar-mamok_5',{q[1],1.1,q[2]}) p(q[1],q[2],ok and C.ser(r) or tostring(r)) end

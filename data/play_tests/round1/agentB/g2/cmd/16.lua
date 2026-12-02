@@ -1,0 +1,1 @@
+card([[Guardian's Aegis]]) card('Fang of the Damned') pick(1) go()

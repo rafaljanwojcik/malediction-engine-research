@@ -1,0 +1,1 @@
+for _,id in ipairs({'deployed_thundersteps_1','deployed_sigrith_andravos_6','deployed_warfront_commander_7','deployed_valcarist_priest_8'}) do p(id, Movement.base_radius_of(State.units[id])) end p(Movement.is_within('deployed_sigrith_andravos_6','deployed_warfront_commander_7',1))

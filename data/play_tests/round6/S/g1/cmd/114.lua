@@ -1,0 +1,1 @@
+scan("archer_10","knight_of_astaris_8","ranged",6.5,-2,4,0.5) p("--") scan("archer_10","crossbowman","ranged",5,-2,5,0.5)

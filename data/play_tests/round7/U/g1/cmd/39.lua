@@ -1,0 +1,1 @@
+send({card_name='Conclave Artillerist'}) go()

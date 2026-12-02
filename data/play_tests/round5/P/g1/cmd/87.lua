@@ -1,0 +1,1 @@
+pick(4) C.buf={} fin() C.buf={} go() C.buf={} act_('stitched_corpse_12') try({{-5.4,5.3},{-5.6,5.6},{-5.2,6.0}})

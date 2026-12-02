@@ -1,0 +1,1 @@
+for i=math.max(1,#C.log-60),#C.log do local s=C.log[i] if s:find('OPP') or s:find('tragedy') then p(i, s:sub(1,200)) end end

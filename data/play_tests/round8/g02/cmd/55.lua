@@ -1,0 +1,1 @@
+pick(1) pl('I go first') act_('knight_of_astaris_6') try({{11.8,3.3},{11.8,3.0},{12.0,2.8}})

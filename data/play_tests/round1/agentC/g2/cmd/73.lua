@@ -1,0 +1,1 @@
+pl('claim Tempest Scepter for') go()

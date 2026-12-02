@@ -1,0 +1,1 @@
+show() local u=State.units['deployed_warfront_commander_18'] local s=u.position u.position={x=-11.6,y=1.1,z=-13.8} p(C.ser(Endgame.can_claim_relic('deployed_warfront_commander_18','husk_5'))) u.position=s

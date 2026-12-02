@@ -1,0 +1,1 @@
+for _,n in ipairs({'Overwatch','Pinpoint','Frenzied','Single Minded'}) do sk(n) end card('Arcane Sentinel') card('Paxos Gorehorn') card('Uncaged Experiment')

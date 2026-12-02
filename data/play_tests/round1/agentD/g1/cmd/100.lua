@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play/agentD/h.lua') for _,q in ipairs({{-12.5,9.5},{-12.0,10.5},{-12.8,11.0},{-11.8,5.5},{-12.3,7.5}}) do LOS('archer_8',q[1],q[2],'archer_14') LOS('archer_8',q[1],q[2],'morrida') end

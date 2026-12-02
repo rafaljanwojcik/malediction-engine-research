@@ -1,0 +1,1 @@
+p(C.ser(Movement.validate_charge_destination('deployed_brighthold_custodian_10','deployed_deadeye_archer_8',{3.575,1.1,1.854}))) p(C.ser(Movement.validate_charge_destination('deployed_brighthold_custodian_10','deployed_deadeye_archer_8',{3.6,1.1,1.6})))

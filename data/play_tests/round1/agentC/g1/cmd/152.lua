@@ -1,0 +1,1 @@
+C.auto.action_select_unit=true C.auto.action_choose_action=true C.auto.soul_tethering=true C.auto.call_the_fallen=true C.auto.end_phase_claim_order=true C.auto.relic_claim=true C.auto.action_select_skill_target=true C.auto.action_select_spell_target=true C.auto.action_charge_pick_target=true go()

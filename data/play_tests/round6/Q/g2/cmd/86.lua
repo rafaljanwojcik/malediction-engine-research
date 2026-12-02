@@ -1,0 +1,1 @@
+act_("disgraced_kinship_15") C.buf={} grid(-12.5,-8.5,-7,-5,0.5,"twinblades_skirmisher_12")

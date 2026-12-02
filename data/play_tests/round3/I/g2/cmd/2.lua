@@ -1,0 +1,1 @@
+p(card('Vorendal, the Dreadheart')) p(card('Dark Bindings')) p(card('Shadow Shroud')) p(card('Brutal Outburst')) p(card('Stitched Corpse')) p(card('Dead-at-Arms')) p(sk('Swarm')) p(sk('Persist'))

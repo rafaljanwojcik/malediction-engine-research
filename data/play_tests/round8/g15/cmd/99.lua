@@ -1,0 +1,1 @@
+hold('disciple_of_anush-vah_3')

@@ -1,0 +1,1 @@
+atk('cabra_mauler_8') go() units()

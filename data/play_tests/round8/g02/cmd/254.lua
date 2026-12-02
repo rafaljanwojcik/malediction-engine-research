@@ -1,0 +1,1 @@
+p(sk('Draining Presence')) p(sk('Phasing')) p(card('Tragedy of the Wronged').echo_cost) p(card('Tragedy of Greed')) p(sk('Jinx'))

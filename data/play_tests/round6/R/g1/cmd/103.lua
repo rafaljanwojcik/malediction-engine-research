@@ -1,0 +1,1 @@
+card('Neutralizing Ward') pick(1) go() ans()

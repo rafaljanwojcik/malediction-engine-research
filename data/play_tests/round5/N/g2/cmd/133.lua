@@ -1,0 +1,1 @@
+pick(1) go() act_('raider_16') send({action='spell', card_name='Cataclysmic Blast'})

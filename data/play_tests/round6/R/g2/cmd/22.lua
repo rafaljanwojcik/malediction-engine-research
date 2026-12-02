@@ -1,0 +1,1 @@
+card('Everlasting Heart') card('Tempest Scepter') card('Spelleater Mask')

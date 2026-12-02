@@ -1,0 +1,1 @@
+near('in\039gor,_the_spiritbound_1', 3.5) p(Movement.get_base_radius and Movement.get_base_radius('deployed_in\039gor,_the_spiritbound_1'))

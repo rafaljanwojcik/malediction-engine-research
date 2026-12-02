@@ -1,0 +1,1 @@
+send({card_name='Neutralizing Ward'}) go()

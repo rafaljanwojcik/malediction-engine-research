@@ -1,0 +1,1 @@
+local v=U("vorendal") for _,t in ipairs({"deployed_knight_of_astaris_8","deployed_knight_of_astaris_17","deployed_citadel_crossbowman_13","deployed_sigrith_andravos_7"}) do p(t, C.ser(Movement.validate_charge(v,t)), C.ser(Movement.charge_door_landing(v,t))) end

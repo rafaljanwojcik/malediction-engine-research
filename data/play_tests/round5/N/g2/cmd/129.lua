@@ -1,0 +1,1 @@
+card('Cataclysmic Blast') card('Cursehost Boar')

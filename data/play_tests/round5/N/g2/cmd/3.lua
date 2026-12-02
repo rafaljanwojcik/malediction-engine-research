@@ -1,0 +1,1 @@
+for _,s in ipairs({"Death's Whisper",'Essence Binder','Regeneration','Chaotic Impulse','Cursed Resolve','Curse','Necromancy','Call the Fallen','Soul Tethering','Dash','Nimble','Arcane'}) do sk(s) end

@@ -1,0 +1,1 @@
+Bot._charge_plan={unit_id='deployed_vorendal,_the_dreadheart_18', target_id='deployed_woe-caster_shaman_20'} send({action='charge', destination={0.021,1.1,7.226}}) go()

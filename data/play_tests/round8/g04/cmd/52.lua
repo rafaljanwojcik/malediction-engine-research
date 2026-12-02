@@ -1,0 +1,1 @@
+for _,id in ipairs({'deployed_rogarth,_the_breaker_7','deployed_kar-mamok_5','deployed_paxos_gorehorn_8','deployed_auric_evenhand_1','deployed_twinblades_skirmisher_2'}) do p(id, Movement.unit_radius and Movement.unit_radius(id) or (State.units[id] and State.units[id].base_radius)) end try({{6,-2},{5.5,-1.5}})

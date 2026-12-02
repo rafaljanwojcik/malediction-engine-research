@@ -1,0 +1,1 @@
+atk('cursehost') fin() go() show()

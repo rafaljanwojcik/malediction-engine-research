@@ -1,0 +1,1 @@
+act_('tarok_beast_7') go() dec() go() C.buf={} p(mv(-3,-4)) p(mv(-8.95,-10.2,true)) go()

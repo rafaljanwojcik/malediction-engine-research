@@ -1,0 +1,1 @@
+act_('cabra_mauler_14') C.buf={} pl('Wild Strike') C.buf={} pick(1)

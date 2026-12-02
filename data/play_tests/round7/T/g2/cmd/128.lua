@@ -1,0 +1,1 @@
+p(select(2,U('thrice')).health) pick(1) go()

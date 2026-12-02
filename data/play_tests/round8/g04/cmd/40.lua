@@ -1,0 +1,1 @@
+card('Rogarth, the Breaker') sk('Dash') sk('Cleave') sk('Devastate') card('Cabra Mauler') card('Astaris Battlemaster') sk('Knockback') sk('Wild Strike') card('Arcane Sentinel') sk('Overwatch') sk('Pinpoint') sk('Witchcraft')

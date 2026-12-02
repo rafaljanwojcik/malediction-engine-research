@@ -1,0 +1,1 @@
+fin() hold('stitched_corpse_9') pl('necro') pick(1) pick(1) fin()

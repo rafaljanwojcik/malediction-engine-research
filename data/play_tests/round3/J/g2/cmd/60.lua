@@ -1,0 +1,1 @@
+pick(3) pick(1) ans()

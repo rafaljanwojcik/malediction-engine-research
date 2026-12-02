@@ -1,0 +1,1 @@
+act_("tragedy") C.buf={} atk("cabra") ans()

@@ -1,0 +1,1 @@
+local ok={} for x=11.0,13.75,0.25 do for z=-1.5,1.0,0.25 do local r=Movement.validate_charge_destination('deployed_bloodfrenzy_berserker_13','deployed_umberland_shade_2',{x,1.1,z}) if r and r.valid then ok[#ok+1]=x..','..z end end end p(#ok, table.concat(ok,' '))

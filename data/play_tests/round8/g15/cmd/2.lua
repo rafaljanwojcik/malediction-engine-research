@@ -1,0 +1,1 @@
+card('Duskwood Prowler') card('Brutal Outburst') card('Disciple of Anush-Vah') card('Stitched Corpse') card('Price of Devotion') card('Corpse Explosion') card('Vorendal, the Dreadheart') card('Heartlock') card('Kar-Mamok') card('Liena, Who Dreams')

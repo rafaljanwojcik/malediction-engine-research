@@ -1,0 +1,1 @@
+card('Price of Devotion') card('Duskwood Prowler') card([[Death's Call]]) card('Dead-at-Arms') card('Brutal Outburst') card('Deadeye Archer') card('Corpse Explosion') card('Vorendal') card('Sigrith')

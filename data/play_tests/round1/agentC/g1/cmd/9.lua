@@ -1,0 +1,1 @@
+send({card_name='Countess Morrida Umberland'}) send({card_name='Deadeye Archer'}) send({card_name='Deadeye Archer'}) send({card_name='Umberland Shade'}) C.buf={} pl('done staging') ans()

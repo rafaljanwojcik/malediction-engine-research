@@ -1,0 +1,1 @@
+send({unit_id='deployed_citadel_crossbowman_1281062'}) try({{8.6,8.8},{8.4,9.0},{8.0,8.8},{8.7,8.2}})

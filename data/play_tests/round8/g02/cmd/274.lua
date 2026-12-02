@@ -1,0 +1,1 @@
+hold('knight_of_astaris_16') go()

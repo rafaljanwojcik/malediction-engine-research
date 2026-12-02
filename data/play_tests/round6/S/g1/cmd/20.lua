@@ -1,0 +1,1 @@
+for i=math.max(1,#C.log-25),#C.log do p(C.log[i]) end

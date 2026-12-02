@@ -1,0 +1,1 @@
+for i=#C.log-10,#C.log do p(C.log[i]) end local _,u=U('citadel_crossbowman_8') p(u and u.health) sk('Shield Wall') sk('Resistance')

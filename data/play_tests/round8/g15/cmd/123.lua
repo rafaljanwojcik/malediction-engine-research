@@ -1,0 +1,1 @@
+try({{-4.0,-7.2},{-3.5,-7.0},{-4.3,-7.4},{0,-7.5},{-2,-7}}) p(State.units['deployed_deadeye_archer_11'].base_radius, C.ser(State.units['deployed_deadeye_archer_11'].position))

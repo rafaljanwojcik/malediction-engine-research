@@ -1,0 +1,1 @@
+act_('rogarth') C.buf={} ans()

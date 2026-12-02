@@ -1,0 +1,1 @@
+local u=State.units['deployed_londriel,_spellwarden_5'] for k,v in pairs(u.position) do p(k,v) end p(u.owner, u.guid)

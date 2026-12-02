@@ -1,0 +1,1 @@
+card('Valorous Command') card('Rogarth, the Breaker') card('Primal Totem') show()

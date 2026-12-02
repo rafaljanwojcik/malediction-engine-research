@@ -1,0 +1,1 @@
+local cnt={} for x=5.0,11.5,0.5 do for z=-3.5,4.5,0.5 do local r=Movement.validate_charge_destination('deployed_tarok_beast_9','deployed_dead-at-arms_1',{x,1.1,z}) local k=tostring(r and r.reason) cnt[k]=(cnt[k] or 0)+1 end end for k,v in pairs(cnt) do p(k,v) end

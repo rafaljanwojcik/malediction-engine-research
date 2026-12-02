@@ -1,0 +1,1 @@
+act_("deadeye_archer_5") mv(6.0,-1.0) atk("knight_of_astaris_8")

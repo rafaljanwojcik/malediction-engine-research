@@ -1,0 +1,1 @@
+sk('Aura of Fear') sk('Onslaught') sk('Regeneration') p(C.ser(State.players.player1.legacy_card or State.players.player1.legacy_name)) for k,v in pairs(State.players.player1) do if type(v)~='table' then p(k,tostring(v)) end end

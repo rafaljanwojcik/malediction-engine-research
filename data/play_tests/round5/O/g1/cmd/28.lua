@@ -1,0 +1,1 @@
+C.buf={} equip("Hunter's Bow",'deployed_polinore,_prime_archivist_3') go()

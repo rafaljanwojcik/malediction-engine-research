@@ -1,0 +1,1 @@
+act_("sigrith") C.buf={} grid(-12,-8,3,7,0.5,"husk_2")

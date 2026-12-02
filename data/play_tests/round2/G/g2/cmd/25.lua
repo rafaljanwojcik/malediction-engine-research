@@ -1,0 +1,1 @@
+card('Everlasting Heart') pick(1)

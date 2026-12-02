@@ -1,0 +1,1 @@
+fin() act_('lancer') ans()

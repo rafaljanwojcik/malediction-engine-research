@@ -1,0 +1,1 @@
+send({card_name='Mind Harvest'}) C.buf={} go() ans() p(C.ser(State.players.player2.hand,2))

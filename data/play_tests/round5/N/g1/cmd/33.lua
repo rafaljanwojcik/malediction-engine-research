@@ -1,0 +1,1 @@
+p('echo',State.players.player1.echo) fin() go()

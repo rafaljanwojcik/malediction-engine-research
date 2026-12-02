@@ -1,0 +1,1 @@
+pl('activate deployed_armored_revenant_15') ans()

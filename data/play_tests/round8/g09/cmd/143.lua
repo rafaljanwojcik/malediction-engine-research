@@ -1,0 +1,1 @@
+local f=Spells.DEFINITIONS['Trample Through'].target_slots[2].position_filter; local id=U('uncaged'); for _,q in ipairs({{-6.6,-10.0},{-6.9,-10.6},{-6.5,-9.5},{-7.0,-11.0}}) do p(q[1],q[2],f({q[1],1.1,q[2]},{id})) end

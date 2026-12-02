@@ -1,0 +1,1 @@
+act_('astaris_battlemaster_2') C.buf={} try({{6.5,6.5},{7.0,6.8},{6.8,7.5}})

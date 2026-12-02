@@ -1,0 +1,1 @@
+for _,n in ipairs({'Dead-at-Arms','Deadeye Archer','Writhing Pain'}) do card(n) end sk('Persist') sk('Deadly Shot') sk('Ranged Only')

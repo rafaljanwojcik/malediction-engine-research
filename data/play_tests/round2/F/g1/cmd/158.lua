@@ -1,0 +1,1 @@
+send({action='spell', card_name='Thunderous Devastation'}) p(ans()) show()

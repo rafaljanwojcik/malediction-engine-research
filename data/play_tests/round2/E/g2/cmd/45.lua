@@ -1,0 +1,1 @@
+p(Movement.rim_distance_position('deployed_astaris_battlemaster_10',{x=12,y=1,z=-9},0.5))

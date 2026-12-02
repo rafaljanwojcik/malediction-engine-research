@@ -1,0 +1,1 @@
+for _,n in ipairs({'Mystic Reverberation','Shielded','Fevered Surge','Liastrum Transmuter','Overwhelm','Call Spellbound','Swap Spellbound','Frenzied','Berserk','Recoil','Man-at-Arms','Reforge',[[Hammerhaft's Heritage]],[[Caldera's Fist]]}) do sk(n) end

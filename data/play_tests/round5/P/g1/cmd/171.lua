@@ -1,0 +1,1 @@
+act_('vorendal') ans() local v='deployed_vorendal,_the_dreadheart_18' local t='deployed_woe-caster_shaman_20' p(C.ser(Movement.validate_charge(v,t)), C.ser({Movement.charge_door_landing(v,t)}))

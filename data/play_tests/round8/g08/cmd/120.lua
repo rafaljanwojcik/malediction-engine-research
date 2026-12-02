@@ -1,0 +1,1 @@
+show() map() card('Bloodfeast Raptor') card('Cursehost Boar')

@@ -1,0 +1,1 @@
+local V='deployed_vorendal,_the_dreadheart_11' for _,t in ipairs({'deployed_tragedy_of_the_wronged_5','deployed_tragedy_of_greed_9','deployed_brighthold_custodian_10','deployed_griza,_lingering_wound_6','deployed_tragedy_of_greed_7'}) do local ok,r=pcall(Movement.validate_charge,V,t) p(t, ok and C.ser(r) or r) end

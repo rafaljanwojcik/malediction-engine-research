@@ -1,0 +1,1 @@
+mv(-4.2,2.2) C.buf={} p(C.ser({Endgame.can_claim_relic('deployed_cabra_mauler_3','husk_5')}), Engagement.is_engaged('deployed_cabra_mauler_3'), dist('cabra_mauler_3','spellbound_gargoyle_5')) ans()

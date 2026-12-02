@@ -1,0 +1,1 @@
+card('Sigrith') card('Warfront Commander') card('Knight of Astaris') card('Citadel Crossbowman') card('Armored Revenant') card('Enforce Balance') card('Answer the Call') p(C.ser(State.players.player1.deploy_zone)) p(C.ser(Config and Config.DEPLOY_ZONES))

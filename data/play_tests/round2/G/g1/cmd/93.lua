@@ -1,0 +1,1 @@
+near('boneclaw_raider_11', 2.5)

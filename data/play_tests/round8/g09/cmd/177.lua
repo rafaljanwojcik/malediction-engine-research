@@ -1,0 +1,1 @@
+local i,u=U('Arcane Sentinel_called_2263'); p(u.hp or u.current_hp, C.ser(u.damage)) show()

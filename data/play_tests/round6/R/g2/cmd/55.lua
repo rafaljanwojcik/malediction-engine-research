@@ -1,0 +1,1 @@
+card('Ravenous Swarm') card('Chaotic Bargain') act_('conclave_artillerist_7') try({{2,-1.5},{1.5,-2.5},{2.5,-3}}) 

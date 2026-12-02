@@ -1,0 +1,1 @@
+p(C.ser(State.husks and State.husks['husk_2'] or 'nohusks')) for k,v in pairs(State) do if type(k)=='string' and k:find('husk') then p(k) end end

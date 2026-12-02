@@ -1,0 +1,1 @@
+p(State.players.player2.echo, U('morrida') and select(2,U('morrida')).health, select(2,U('deadeye')).health) send({action='spell', card_name='Twin Flames'}) send({targets={'deployed_countess_morrida_umberland_3','deployed_deadeye_archer_4'}}) go() show()

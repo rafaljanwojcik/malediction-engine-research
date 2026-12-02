@@ -1,0 +1,1 @@
+fin() for _,u in ipairs({'knight_of_astaris_12','knight_of_astaris_16','warfront_commander_9','warfront_commander_14','armored_revenant_15','armored_revenant_4','sigrith','valcarist_priest_7','valcarist_priest_17'}) do hold(u) fin() end go()

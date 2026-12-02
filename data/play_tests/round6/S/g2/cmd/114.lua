@@ -1,0 +1,1 @@
+scan("woe-caster_shaman_2","warden's_lancer_12","ranged",8,5,4,0.5)

@@ -1,0 +1,1 @@
+show() p(C.ser(State.units["deployed_warden's_lancer_5"].stats))

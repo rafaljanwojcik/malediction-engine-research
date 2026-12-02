@@ -1,0 +1,1 @@
+pl('activate deployed_valcarist_priest_7') pl('skill Pray') ans()

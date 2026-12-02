@@ -1,0 +1,1 @@
+pick(1) go() pl('decline') go() send({action='spell', card_name='Thunderous Devastation'}) go()

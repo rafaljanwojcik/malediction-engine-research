@@ -1,0 +1,1 @@
+for k,v in pairs(CARD_DB) do if k:find('Morrida') or k:find('Soul%-Stitcher') then card(k) end end for _,s in ipairs({'Persist','Swarm','Deadly Shot','Ranged Only','Inspire'}) do sk(s) end

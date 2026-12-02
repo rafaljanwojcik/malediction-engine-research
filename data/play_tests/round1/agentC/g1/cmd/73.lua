@@ -1,0 +1,1 @@
+p(State.units.deployed_thrice_murdered_11.health) atk('boar_2') go()

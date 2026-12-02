@@ -1,0 +1,1 @@
+card('Knight of Astaris') card('Armored Revenant') card('Warfront Commander') card('Valcarist Priest') card('Citadel Crossbowman') card('Herald of Andravos')

@@ -1,0 +1,1 @@
+p(Bridge.modelless_place_radius({card_name='Thundersteps'})) for _,u in pairs(State.units) do if u.owner=='player2' then p(u.card_name, Bridge.get_base_radius and Bridge.get_base_radius(u.guid)) end end

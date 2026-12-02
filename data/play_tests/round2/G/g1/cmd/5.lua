@@ -1,0 +1,1 @@
+p(ser(State.players.player1.seeker)) p(ser(State.players.player1.legacy)) pick(1) go() show()

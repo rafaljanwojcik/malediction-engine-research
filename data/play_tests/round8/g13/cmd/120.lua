@@ -1,0 +1,1 @@
+sk('Resistance') sk('Protection') sk('Spell Strike') sk('Empower Spell') sk('Riposte') sk('Pinpoint') sk('Ranged Expert') sk('Range')

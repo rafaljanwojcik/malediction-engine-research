@@ -1,0 +1,1 @@
+sk('Hit and Run') sk('Onslaught') sk('Inspire') sk('Pray') sk('Rally') sk('Ironclad') sk('Protection') sk('Shield Wall') sk('Rend') sk('Accuracy') sk('Counterattack') sk('Man-at-Arms') sk('Reforge') sk("Hammerhaft's Heritage") sk("Caldera's Fist") sk('Mystic Reverberation') sk('Shielded') sk('Fevered Surge') sk('Liastrum Transmuter')

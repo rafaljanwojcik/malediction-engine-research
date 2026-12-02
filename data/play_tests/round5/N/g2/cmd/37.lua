@@ -1,0 +1,1 @@
+card('Entrap the Mind') p(State.players.player2.echo) try({{-11,1},{-11,0},{-10,1}})

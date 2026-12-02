@@ -1,0 +1,1 @@
+send({card_name='Knight of Astaris'}) send({card_name='Armored Revenant'}) send({card_name='Valcarist Priest'}) ans()

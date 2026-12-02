@@ -1,0 +1,1 @@
+sk('Arcane') sk('Hazardous') sk('Spell Strike') p(ser(Terrain and Terrain.cards or 'x'))

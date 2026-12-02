@@ -1,0 +1,1 @@
+if mv(12.5,1.8) then fin() end p(dist('deployed_warfront_commander_11','husk_3')) go()

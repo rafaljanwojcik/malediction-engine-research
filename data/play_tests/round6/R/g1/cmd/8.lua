@@ -1,0 +1,1 @@
+card('Winged Sandals') card('Muq') sk('Rend') sk('Regeneration') p(State.players.player2.legacy_name, State.players.player1.legacy_name) for k,v in pairs(State.players.player1) do if type(v)~='table' then p(k,v) end end

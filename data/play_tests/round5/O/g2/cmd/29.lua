@@ -1,0 +1,1 @@
+mv(-12.7,1.1) C.buf={} p(C.ser({Endgame.can_claim_relic('deployed_londriel,_spellwarden_3','husk_4')})) fin() go()

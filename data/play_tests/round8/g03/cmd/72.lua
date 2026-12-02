@@ -1,0 +1,1 @@
+local v=Movement.validate_charge('deployed_duskwood_prowler_7','deployed_spellbound_devourer_1') p('valid',v.valid,v.reason) local lp=Movement.charge_landing_point('deployed_duskwood_prowler_7','deployed_spellbound_devourer_1') p('landing', lp and 'yes' or 'no')

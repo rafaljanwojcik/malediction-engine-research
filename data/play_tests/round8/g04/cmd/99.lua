@@ -1,0 +1,1 @@
+local W={x=-5.2,y=1.1,z=2.8} for _,o in ipairs({{9,4},{8,5},{6,5},{5,-5},{3,-5},{6,1},{4,4}}) do p(o[1],o[2], C.ser(Movement.has_los_to_base({x=o[1],y=1.1,z=o[2]}, W, 0.59))) end

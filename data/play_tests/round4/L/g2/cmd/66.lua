@@ -1,0 +1,1 @@
+card('Dilemma of Fate') pick(2)

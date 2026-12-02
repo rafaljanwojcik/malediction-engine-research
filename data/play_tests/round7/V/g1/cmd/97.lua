@@ -1,0 +1,1 @@
+for k,v in pairs(Movement) do if type(v)=='function' and (k:find('radius') or k:find('within') or k:find('husk') or k:find('claim')) then p(k) end end for k,v in pairs(Endgame or {}) do if type(v)=='function' then p('E.'..k) end end

@@ -1,0 +1,1 @@
+act_('artillerist_5') p(C.ser(State.units['deployed_conclave_artillerist_5'].position)) try({{11,-5.6},{10.5,-6},{12,-6}})

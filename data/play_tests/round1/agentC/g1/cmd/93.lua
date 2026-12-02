@@ -1,0 +1,1 @@
+local fr=State.units.deployed_fleshripper_9.position for _,q in ipairs({{10.5,-11.8},{12.5,-12.5},{13.5,-11.5},{3.5,-14.2},{7.4,-13.2},{14,-14}}) do p(q[1],q[2],C.ser({Movement.has_los_to_base(fr,{q[1],1.1,q[2]},0.8)})) end

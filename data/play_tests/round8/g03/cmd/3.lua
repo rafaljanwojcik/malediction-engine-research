@@ -1,0 +1,1 @@
+card('Price of Devotion') card('Forced March') card('Dreadheart\'s Presence') card('Duskwood Prowler') card('Deadeye Archer') card('Dead-at-Arms')

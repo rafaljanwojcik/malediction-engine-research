@@ -1,0 +1,1 @@
+card("Reaper's Edge") card('Primal Totem') card('Stitched Corpse') sk('Deadly Shot') map()

@@ -1,0 +1,1 @@
+local r1=Movement.validate_charge_destination('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_devourer_1',{x=10.5,y=1.1,z=6.5}) p(r1 and r1.valid, r1 and r1.reason) local r2=Movement.validate_charge_destination('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_devourer_1',{x=10.5,y=1.1,z=6.5}) 

@@ -1,0 +1,1 @@
+act_('valcarist_priest_16') send({action='skill', skill_name='Heal'}) send({target_id='deployed_londriel,_spellwarden_5'}) send({action='skill', skill_name='Pray'}) fin() go() show()

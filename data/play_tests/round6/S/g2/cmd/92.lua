@@ -1,0 +1,1 @@
+atk("artillerist") atk("artillerist") p(State.units["deployed_conclave_artillerist_9"] and State.units["deployed_conclave_artillerist_9"].health)

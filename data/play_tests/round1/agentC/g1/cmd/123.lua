@@ -1,0 +1,1 @@
+act_('archer_6') C.buf={} send('decline') C.buf={} atk('berserker_17') go()

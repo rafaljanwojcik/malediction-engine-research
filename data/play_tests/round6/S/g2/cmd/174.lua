@@ -1,0 +1,1 @@
+local g="deployed_paxos_gorehorn_20" for _,t in ipairs({"deployed_warden's_lancer_6","deployed_gateway_guardian_13"}) do local r={} for x=-9,5,0.25 do for z=-2,8,0.25 do local q=Movement.validate_charge_destination(g,t,{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.2f,%.2f)",x,z) end end end p(t,#r, table.concat(r," ",1,math.min(#r,10))) end

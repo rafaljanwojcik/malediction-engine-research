@@ -1,0 +1,1 @@
+pick(1) go() ans() card('Arcane Sentinel') card('Mind Harvest')

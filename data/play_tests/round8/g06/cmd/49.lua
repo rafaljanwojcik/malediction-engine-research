@@ -1,0 +1,1 @@
+card('Dark Bindings') sk('Battle Cry') sk('Inspire') sk('Pray')

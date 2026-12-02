@@ -1,0 +1,1 @@
+mv(10.4,10.3) fin() go() act_('berserker') ans()

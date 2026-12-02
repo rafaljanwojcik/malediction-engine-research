@@ -1,0 +1,1 @@
+local ok,r=pcall(Movement.validate_move,'deployed_cabra_mauler_17',{-6.6,1.1,-13.61}) p('mauler17 own spot',C.ser(r)) pl('end activation') go()

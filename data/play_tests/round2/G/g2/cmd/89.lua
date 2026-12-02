@@ -1,0 +1,1 @@
+send({action='relic', relic_button='spelleater'})

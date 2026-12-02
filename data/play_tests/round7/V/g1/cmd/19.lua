@@ -1,0 +1,1 @@
+mv(-2.487,-14.094,true) go() p(dist('duskwood_prowler_6','husk_4')) p(U('prowler'))

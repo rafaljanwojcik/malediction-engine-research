@@ -1,0 +1,1 @@
+card('Farsight Ambusher') card('Winged Sandals') card('Primal Totem') show()

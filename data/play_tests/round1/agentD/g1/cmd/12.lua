@@ -1,0 +1,1 @@
+pl('Vorendal') C.buf={} pl('Duskwood') C.buf={} pl('Dead-at-Arms') C.buf={} pl('Deadeye') C.buf={} pick(1) C.buf={} ans()

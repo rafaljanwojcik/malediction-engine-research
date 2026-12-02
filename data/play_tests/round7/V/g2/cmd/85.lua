@@ -1,0 +1,1 @@
+pick(4) go() atk('herald') go()

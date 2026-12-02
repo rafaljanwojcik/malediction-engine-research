@@ -1,0 +1,1 @@
+p(dist('warfront_commander_5','tarok_beast_8')) p(dist('armored_revenant_6','tarok_beast_8')) act_('armored_revenant_10') ans()

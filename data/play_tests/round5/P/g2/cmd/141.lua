@@ -1,0 +1,1 @@
+pick(2) C.buf={} wh('deploy_equip_select') go()

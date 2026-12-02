@@ -1,0 +1,1 @@
+for _,t in ipairs({'deployed_dead-at-arms_1','deployed_stitched_corpse_11'}) do local ok={} for x=9.0,14.5,0.25 do for z=-4.0,0.5,0.25 do local r=Movement.validate_charge_destination('deployed_tarok_beast_8',t,{x,1.1,z}) if r and r.valid then ok[#ok+1]=string.format('%.2f,%.2f(h%.1f)',x,z,math.sqrt((x-13.2)^2+(z+2.7)^2)) end end end p(t,#ok, table.concat(ok,' ')) end

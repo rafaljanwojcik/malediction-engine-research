@@ -1,0 +1,1 @@
+p(Combat.validate_attack_geometry(U("woe-caster_shaman_2"),U("valcarist_priest_16"),"ranged").reason) local r={} for x=-3,8,1 do for z=0,10,1 do local q=Movement.validate_move(U("woe-caster_shaman_2"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%d,%d)",x,z) end end end p(table.concat(r," "))

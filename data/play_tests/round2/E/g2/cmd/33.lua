@@ -1,0 +1,1 @@
+pick(1) go() card('Rogarth, the Breaker') card('Endless Rage') card('Guardian\'s Aegis')

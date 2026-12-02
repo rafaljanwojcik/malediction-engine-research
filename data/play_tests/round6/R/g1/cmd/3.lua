@@ -1,0 +1,1 @@
+for _,n in ipairs({'Dual Spell','Empower Spell','Pinpoint','Berserk','Cleave','Devastate','Protection','Resistance','Knockback','Pull','Essence Binder','Nimble','Flying'}) do sk(n) end card('Polinore') 

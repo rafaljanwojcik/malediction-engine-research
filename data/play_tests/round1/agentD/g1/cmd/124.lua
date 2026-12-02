@@ -1,0 +1,1 @@
+act_('archer') C.buf={} dec() atk('archer_14') C.buf={} show() ans()

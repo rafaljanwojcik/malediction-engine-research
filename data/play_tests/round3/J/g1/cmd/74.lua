@@ -1,0 +1,1 @@
+p(reachable('spellbound_bahig\'udjin_13')) try({{2.0,-3.0},{3.5,-2.0},{0.4,-3.0}}) chg('stitched_corpse_2')

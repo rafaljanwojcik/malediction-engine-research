@@ -1,0 +1,1 @@
+mv(-10.5,5.2) C.buf={} local id=State.current_activation.unit_id p(Movement.is_within(id,"deployed_fleshripper_1",1)) grid(-10.5,-8.5,9,11,0.25,"husk_2")

@@ -1,0 +1,1 @@
+pick(1) go() pick(2) go() pick(1) go() show()

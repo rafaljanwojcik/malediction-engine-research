@@ -1,0 +1,1 @@
+card('Heartstab Blast') card('Cataclysmic Blast') card('Adrenaline Rush') card('Soulwhisperer') card('Chaotic Bargain') card('Ingor') 

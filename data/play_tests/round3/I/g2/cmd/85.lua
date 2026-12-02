@@ -1,0 +1,1 @@
+pick(1) go() pick(1) go() act_('vorendal,_the_dreadheart_1') go()

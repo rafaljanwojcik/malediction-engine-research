@@ -1,0 +1,1 @@
+show() p(dist("deployed_warden's_lancer_3",'husk_1'), dist("deployed_warden's_lancer_2",'husk_3'))

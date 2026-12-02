@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play/agentD/h.lua') P('dead-at') p(C.me) try({{1.0,-13},{0.5,-13.5},{1.4,-13.5}})

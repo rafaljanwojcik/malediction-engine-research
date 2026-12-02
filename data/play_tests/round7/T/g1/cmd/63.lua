@@ -1,0 +1,1 @@
+mv(-3.6,-7.6) pl('Pray') p(State.players.player1.echo) fin() go() show()

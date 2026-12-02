@@ -1,0 +1,1 @@
+act_('bloodfrenzy') pick(1) send({action='charge', destination={13.25,1.1,-1.25}}) ans()

@@ -1,0 +1,1 @@
+local uid='deployed_akhenzan_shieldmage_13' local u=State.units[uid] local o={x=u.position.x,z=u.position.z} for _,q in ipairs({{9.0,-11.5},{9.5,-12},{8.5,-12},{10,-11.5},{11,-11}}) do u.position.x=q[1] u.position.z=q[2] local ok,r=pcall(Phases._get_valid_attack_targets, uid) p(q[1],q[2],ok, ok and #r) end u.position.x=o.x u.position.z=o.z

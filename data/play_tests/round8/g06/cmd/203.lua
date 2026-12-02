@@ -1,0 +1,1 @@
+card('Stitched Corpse') sk('Resistance') sk('Clumsy')

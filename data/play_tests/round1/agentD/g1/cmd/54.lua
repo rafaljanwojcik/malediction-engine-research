@@ -1,0 +1,1 @@
+card('Martyr''s Vexillum') card('Reaper''s Edge') sk('Counterattack') sk('Riposte')

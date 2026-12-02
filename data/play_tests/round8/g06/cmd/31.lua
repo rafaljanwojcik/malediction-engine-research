@@ -1,0 +1,1 @@
+p(Movement.is_within_position('deployed_duskwood_prowler_7', State.husks.husk_4.position, 1, 0.55)) p(Movement.is_within_position('deployed_vorendal,_the_dreadheart_5', State.husks.husk_2.position, 1, 0.55))

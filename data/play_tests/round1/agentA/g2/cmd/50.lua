@@ -1,0 +1,1 @@
+try({{8.0,-4.5},{6.5,-4.0}}) send({action='move', destination={8.0,1.1,-4.5}}) ans()

@@ -1,0 +1,1 @@
+act_('berserker_5') go() dec() go() C.buf={} ans()

@@ -1,0 +1,1 @@
+send({position={-12,1.1,-12}, staged_idx=1}) C.buf={} send({position={-14,1.1,-10.3}, staged_idx=1}) C.buf={} send({position={-10.3,1.1,-14}, staged_idx=1}) C.buf={} send({position={-14.1,1.1,-14.1}, staged_idx=1}) go() show()

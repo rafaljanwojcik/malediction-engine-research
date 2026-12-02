@@ -1,0 +1,1 @@
+send('Adrenaline Rush') go()

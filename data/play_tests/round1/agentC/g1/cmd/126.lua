@@ -1,0 +1,1 @@
+fin() go() act_('shade_16') C.buf={} send('decline') ans()

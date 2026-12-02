@@ -1,0 +1,1 @@
+pick(2) C.buf={} pick(1) go()

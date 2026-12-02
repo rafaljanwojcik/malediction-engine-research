@@ -1,0 +1,1 @@
+fin() go() pl('griza') p(ans())

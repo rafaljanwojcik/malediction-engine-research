@@ -1,0 +1,1 @@
+send({target_id='deployed_muq\'tovor,_bodybreaker_10'}) go() Bot._charge_plan={unit_id='deployed_muq\'tovor,_bodybreaker_10', target_id='deployed_citadel_crossbowman_8'} send({action='charge', destination={-0.416,1.1,-8.010}}) go()

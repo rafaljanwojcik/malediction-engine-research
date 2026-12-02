@@ -1,0 +1,1 @@
+pick(5) go() pick(2) go() fin() go()

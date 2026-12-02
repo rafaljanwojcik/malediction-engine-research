@@ -1,0 +1,1 @@
+p(C.ser(Bot.castable_spells('player1','deployed_umberland_shade_7'))) send({action='spell', card_name='Telekinesis'})

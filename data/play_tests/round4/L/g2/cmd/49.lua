@@ -1,0 +1,1 @@
+local uid=State.current_activation.unit_id for _,q in ipairs({{-9,4},{-8.5,6},{-3,4.5},{-2.5,4},{-1.5,3.5},{-2,5},{-9.5,6.5},{-1,4.8}}) do local r=Movement.validate_move(uid,{q[1],1.1,q[2]}) p(q[1],q[2], r.valid and ('ok '..r.path_inches) or r.reason) end

@@ -1,0 +1,1 @@
+for k,v in pairs(Config) do if type(k)=='string' and k:lower():find('zone') then p(k, v) end end

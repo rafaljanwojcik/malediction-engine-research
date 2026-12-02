@@ -1,0 +1,1 @@
+pick(1) act_('rogarth') atk('kar-mamok_1') go() show()

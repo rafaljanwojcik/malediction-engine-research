@@ -1,0 +1,1 @@
+pick(1) act_('polinore') try({{5.5,-7.5},{5.0,-7.0},{4.8,-6.2}}) p(dist({5.0,1.1,-7.0},'farsight_ambusher_8'), U('polinore').stats.rng)

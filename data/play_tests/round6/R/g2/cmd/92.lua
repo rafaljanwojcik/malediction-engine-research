@@ -1,0 +1,1 @@
+card('Reversion') sk('Battle Cry') pick(1) go() ans()

@@ -1,0 +1,1 @@
+p(Movement.base_radius_of('deployed_brighthold_custodian_10')) act_('greed_9') try({{-8.0,1.2},{-7.9,1.0}}) ans()

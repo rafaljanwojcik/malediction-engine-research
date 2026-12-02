@@ -1,0 +1,1 @@
+card('Deadeye Archer') pick(1) go()

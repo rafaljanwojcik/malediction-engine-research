@@ -1,0 +1,1 @@
+local id,u=U('prowler_11') p(C.ser(u.position)) p(dist('prowler_11','uncaged')) try({{-3,5.8},{-3.2,6.2},{-2.8,5.4}})

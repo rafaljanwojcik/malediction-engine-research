@@ -1,0 +1,1 @@
+fin() C.buf={} go() C.buf={} act_('bloodfrenzy') dec() try({{8.5,10.5},{7.5,9.5}})

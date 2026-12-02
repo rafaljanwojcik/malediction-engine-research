@@ -1,0 +1,1 @@
+hold('spellbound_bahig\'udjin_6') go()

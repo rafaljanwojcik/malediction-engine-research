@@ -1,0 +1,1 @@
+send({destination={-9.6,1.1,3.2}}) ans() p(U("knight_of_astaris_7").position and ser(U("knight_of_astaris_7").position) or "?")

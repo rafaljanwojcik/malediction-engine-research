@@ -1,0 +1,1 @@
+send('decline') atk('raptor') atk('raptor') go()

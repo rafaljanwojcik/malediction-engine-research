@@ -1,0 +1,1 @@
+act_('dead-at-arms') fin() go() ans()

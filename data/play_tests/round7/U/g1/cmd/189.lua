@@ -1,0 +1,1 @@
+pick(1) go() act_("warden's_lancer_2") shot("warden's_lancer_2",'twinblades_skirmisher_5') gsearch(-13,-3,-8,2,0.5,{'twinblades_skirmisher_5','primal_totem_18'})

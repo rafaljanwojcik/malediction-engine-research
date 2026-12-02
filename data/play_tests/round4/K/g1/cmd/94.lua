@@ -1,0 +1,1 @@
+card("Guardian's Aegis") pick(1) go() show()

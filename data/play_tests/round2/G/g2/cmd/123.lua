@@ -1,0 +1,1 @@
+reachable('fleshripper_17') p(dist('fleshripper_17','dead-at-arms_2'), Movement.base_radius_of('deployed_fleshripper_17'))

@@ -1,0 +1,1 @@
+send({action='attack', attack_type='ranged', target_id='deployed_spellbound_devourer_1'}) go() ans()

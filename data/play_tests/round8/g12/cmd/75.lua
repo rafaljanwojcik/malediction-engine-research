@@ -1,0 +1,1 @@
+card('Truestone Exemplar') sk('Protection') sk('Shield Wall') sk('Ironclad') sk('Resistance') sk('Jinx')

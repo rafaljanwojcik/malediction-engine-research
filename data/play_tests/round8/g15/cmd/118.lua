@@ -1,0 +1,1 @@
+local uid='deployed_duskwood_prowler_7' for _,q in ipairs({{3.5,-7.5},{2.8,-7.8},{4,-7.6},{3,-8.2}}) do local ok,r=pcall(Movement.validate_move,uid,{q[1],1.1,q[2]}) p(q[1],q[2],r and r.valid and ('ok '..tostring(r.path_inches)) or C.ser(r)) end p(C.ser(State.units['deployed_vorendal,_the_dreadheart_1'].position))

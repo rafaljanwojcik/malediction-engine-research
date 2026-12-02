@@ -1,0 +1,1 @@
+p(State.players.player1.echo) mv(-9.2,-8.8) go()

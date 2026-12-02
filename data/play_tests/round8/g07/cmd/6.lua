@@ -1,0 +1,1 @@
+show() card('Polinore, Prime Archivist') card('Auric Evenhand') card('Cabra Mauler') card('Twinblades Skirmisher') sk('Protection') sk('Essence Binder') sk('Empower Spell')

@@ -1,0 +1,1 @@
+act_('artillerist_8') C.buf={} S('epher',10,true,'player1',0.5)

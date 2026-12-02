@@ -1,0 +1,1 @@
+sk('Dual Spell') sk('Empower Spell') sk('Pinpoint') pick(2) go()

@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('deadeye_archer_4') ans()

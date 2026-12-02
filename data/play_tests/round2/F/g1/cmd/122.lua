@@ -1,0 +1,1 @@
+pick(2) send('decline') p(ans())

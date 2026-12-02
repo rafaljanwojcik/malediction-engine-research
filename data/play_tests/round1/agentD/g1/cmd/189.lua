@@ -1,0 +1,1 @@
+pick(3) C.buf={} ans()

@@ -1,0 +1,1 @@
+card('Demanifest') card('Twin Flames') p(State.legacies and C.ser(State.legacies) or '')

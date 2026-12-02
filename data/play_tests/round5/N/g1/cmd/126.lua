@@ -1,0 +1,1 @@
+local b for id,u in pairs(State.units) do if u.card_name=='Tarok Beast' then b=id end end p(b) local ok,r=pcall(Actions.validate_charge,'deployed_sigrith_andravos_6',b) p(ok,C.ser(r)) send({action='charge', target_id=b})

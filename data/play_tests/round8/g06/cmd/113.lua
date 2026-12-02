@@ -1,0 +1,1 @@
+try({{-12.6,1.3},{-12.8,1.0}}) for _,e in pairs(State.terrain_pieces) do if Terrain._has_skill(e,'Boosting') then p(e.position and e.position.x, e.position and e.position.z, Terrain.is_on_terrain('deployed_duskwood_prowler_7', e)) end end

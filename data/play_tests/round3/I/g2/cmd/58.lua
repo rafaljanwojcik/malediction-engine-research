@@ -1,0 +1,1 @@
+p(sk('Onslaught')) p(sk('Counterattack')) p(sk('Protection')) pick(1) go()

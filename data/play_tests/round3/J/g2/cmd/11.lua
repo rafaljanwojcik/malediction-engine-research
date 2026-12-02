@@ -1,0 +1,1 @@
+equip('Feral Gauntlets','twinblades_skirmisher_5') ans()

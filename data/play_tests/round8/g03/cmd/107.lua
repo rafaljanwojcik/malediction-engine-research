@@ -1,0 +1,1 @@
+act_('vorendal') local v=Movement.validate_charge('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_bahig\'udjin_11') p(v.valid,v.reason) local w=Movement.validate_charge('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_gargoyle_9') p(w.valid,w.reason) ans()

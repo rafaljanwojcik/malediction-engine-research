@@ -1,0 +1,1 @@
+send({unit_id='deployed_warfront_commander_14'}) local pts={} for x=5,9,0.7 do for z=-1,4,0.7 do pts[#pts+1]={x,z} end end try(pts)

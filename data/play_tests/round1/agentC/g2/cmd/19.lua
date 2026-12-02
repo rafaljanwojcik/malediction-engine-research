@@ -1,0 +1,1 @@
+act_('gor') C.buf={} atk('gargoyle_2') C.buf={} atk('gargoyle_2') C.buf={} for i=#C.log-6,#C.log do p(C.log[i]) end ans()

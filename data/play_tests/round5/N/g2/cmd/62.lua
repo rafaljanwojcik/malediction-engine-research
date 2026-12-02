@@ -1,0 +1,1 @@
+card('Spell Plunder') show()

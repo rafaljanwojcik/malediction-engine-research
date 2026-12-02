@@ -1,0 +1,1 @@
+mv(6.2,4.6) C.buf={} atk('exemplar') go() show() ans()

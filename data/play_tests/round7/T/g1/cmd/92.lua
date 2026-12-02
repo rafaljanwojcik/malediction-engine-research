@@ -1,0 +1,1 @@
+act_('warfront') send({action='skill', skill_name='Battle Cry'}) send({target_id='deployed_knight_of_astaris_8'})

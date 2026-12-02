@@ -1,0 +1,1 @@
+send({card_name='Sigrith Andravos'}) ans()

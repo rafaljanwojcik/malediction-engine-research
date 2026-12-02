@@ -1,0 +1,1 @@
+card('Londriel, Spellwarden') card('Ark of Lamentation') p(State.players.player2.seeker_card, State.players.player2.legacy_card) card(State.players.player2.seeker_card) for _,s in ipairs({'Protection','Resistance','Empower Spell','Spell Strike','Riposte'}) do sk(s) end

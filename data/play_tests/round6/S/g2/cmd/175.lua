@@ -1,0 +1,1 @@
+local g="deployed_paxos_gorehorn_20" local t="deployed_warden's_lancer_6" local r={} for x=-9,5,0.25 do for z=-2,8,0.25 do local q=Movement.validate_charge_destination(g,t,{x,1.1,z}) if q.valid and dist({x,0,z},t)<2.45 then r[#r+1]=string.format("(%.2f,%.2f)%.2f",x,z,dist({x,0,z},t)) end end end p(#r, table.concat(r," "))

@@ -1,0 +1,1 @@
+pick(1) go() p(U('cabra_mauler_10') and U('cabra_mauler_10').damage)

@@ -1,0 +1,1 @@
+act_('warfront') try({{-0.4,-6.2},{-0.2,-6.0},{0,-5.6}}) p(dist('thundersteps_1','knight_of_astaris_6'))

@@ -1,0 +1,1 @@
+pick(1) go() card('Rites of Might') card('Winged Sandals') sk('Rend') sk('Regeneration') sk('Shield Wall')

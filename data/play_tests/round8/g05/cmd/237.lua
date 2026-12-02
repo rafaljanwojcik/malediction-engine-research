@@ -1,0 +1,1 @@
+card('Akhenzan Shieldmage') card('Fleshripper') show()

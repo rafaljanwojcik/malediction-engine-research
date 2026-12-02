@@ -1,0 +1,1 @@
+for _,n in ipairs({"Persist","Swarm","Clumsy","Death Throes","Energy Drain"}) do sk(n) end for _,n in ipairs({"Arcane","Boosting"}) do card(n) end p(ser(State.terrain_cards or "?"))

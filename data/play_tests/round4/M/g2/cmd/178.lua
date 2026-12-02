@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} send({target_id="deployed_muq'tovor,_bodybreaker_19"}) go()

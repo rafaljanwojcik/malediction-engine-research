@@ -1,0 +1,1 @@
+act_('thundersteps') dec() ans() try({{2.0,-2.5},{3,-3},{3.5,-2}})

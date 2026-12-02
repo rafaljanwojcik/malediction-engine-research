@@ -1,0 +1,1 @@
+pick(2) atk('bloodfrenzy_berserker_17') atk('bloodfrenzy_berserker_17') show()

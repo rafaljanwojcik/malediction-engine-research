@@ -1,0 +1,1 @@
+pick(2) p(C.ser({Endgame.can_claim_relic('deployed_spirit_shaman_10','husk_3')})) fin() go() show()

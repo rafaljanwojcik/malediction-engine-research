@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('polinore') C.buf={} p(C.ser(State.units['deployed_polinore,_prime_archivist_3'].stats)) try({{1,-2},{2,-2},{1.5,-1},{2,-1.5},{3,-1},{1.5,-2.6}})

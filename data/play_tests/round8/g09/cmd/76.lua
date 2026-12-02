@@ -1,0 +1,1 @@
+card('Akhenzan Shieldmage') p(dist('polinore','akhenzan'))

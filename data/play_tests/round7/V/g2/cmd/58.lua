@@ -1,0 +1,1 @@
+show() p(#State.players.player1.hand) local t={} for _,c in ipairs(State.players.player2.discard) do t[#t+1]=tostring(c.name or c) end p(table.concat(t,', ')) local t2={} for _,c in ipairs(State.players.player1.discard) do t2[#t2+1]=tostring(c.name or c) end p(table.concat(t2,', '))

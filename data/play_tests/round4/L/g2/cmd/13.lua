@@ -1,0 +1,1 @@
+p(C.ser({Endgame.can_claim_relic("deployed_warden's_lancer_4",'husk_2')})) act_('lancer_5') C.buf={} ans()

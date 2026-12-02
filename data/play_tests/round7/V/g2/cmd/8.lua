@@ -1,0 +1,1 @@
+card('Citadel Crossbowman') card('Warfront Commander') sk('Battle Cry') sk('Reload') sk('Ranged Expert') pl('Bloodfrenzy') go()

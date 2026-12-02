@@ -1,0 +1,1 @@
+card('Ring of Time') card('Trapjaw Chain') sk('Shield Wall') sk('Dash') p(dist('paxos_gorehorn_2','husk_1'))

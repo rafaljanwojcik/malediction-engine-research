@@ -1,0 +1,1 @@
+act_('warfront_commander_9') pl('Battle Cry') go()

@@ -1,0 +1,1 @@
+p(C.ser({Endgame.can_claim_relic('deployed_fleshripper_6','husk_1')}))

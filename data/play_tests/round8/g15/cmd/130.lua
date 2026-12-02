@@ -1,0 +1,1 @@
+send({target_id=[[deployed_sek'takar,_scarred_arsonist_13]]})

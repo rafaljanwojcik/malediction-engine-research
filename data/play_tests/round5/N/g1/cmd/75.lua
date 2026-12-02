@@ -1,0 +1,1 @@
+if mv(7,-2.8) then fin() end go()

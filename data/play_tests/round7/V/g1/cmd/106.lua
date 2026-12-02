@@ -1,0 +1,1 @@
+local h=State.husks['husk_5'] p(Endgame.husk_radius(h), Config.HUSK_CLAIM_RANGE, C.ser(h.position), C.ser(State.units['deployed_kar-mamok_8'].position)) p(Movement.is_within_position('deployed_kar-mamok_8', h.position, 1, Endgame.husk_radius(h)))

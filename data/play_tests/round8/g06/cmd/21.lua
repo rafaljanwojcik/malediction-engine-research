@@ -1,0 +1,1 @@
+card([[Guardian's Aegis]]) card('Fang of the Damned') card('Trapjaw Chain') card('Helm of Wrath')

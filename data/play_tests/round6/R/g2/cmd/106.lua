@@ -1,0 +1,1 @@
+p(U('lancer').damage, U('lancer').hp, U('akhenzan_shieldmage_13').damage) p(dist('deployed_akhenzan_shieldmage_13','deployed_warden\'s_lancer_4')) for k,v in pairs(C.auto) do p(k,v) end

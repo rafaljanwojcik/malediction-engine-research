@@ -1,0 +1,1 @@
+pick(1) go() card('Feral Gauntlets') pick(5) go() ans()

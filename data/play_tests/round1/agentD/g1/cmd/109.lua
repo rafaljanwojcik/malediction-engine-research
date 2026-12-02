@@ -1,0 +1,1 @@
+card('Thrice Murdered') pick(1) go() ans()

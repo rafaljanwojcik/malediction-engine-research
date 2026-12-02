@@ -1,0 +1,1 @@
+hold('battlecaster') go() act_('priest') C.buf={} R(-7,-6,5)

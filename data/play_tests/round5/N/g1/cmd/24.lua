@@ -1,0 +1,1 @@
+act_('warfront') mv(9.6,-9.4) fin() go() map()

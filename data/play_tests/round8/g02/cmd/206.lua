@@ -1,0 +1,1 @@
+send({action='attack', attack_type='ranged', target_id='deployed_epher,_the_setting_sun_18'}) go()

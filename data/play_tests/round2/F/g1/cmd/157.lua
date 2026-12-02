@@ -1,0 +1,1 @@
+pick(1) pl('thundersteps') send('decline') pl('Thunderous') p(ans())

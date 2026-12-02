@@ -1,0 +1,1 @@
+card('Sigrith Andravos') card('Thundersteps') card('Tarok Beast') card('Cabra Mauler') card("Muq'Tovor, Bodybreaker") sk('Inspire') sk('Battle Cry') sk('Pray') sk('Heal') sk('Counterattack') sk('Cleave')

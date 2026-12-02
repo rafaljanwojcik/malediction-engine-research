@@ -1,0 +1,1 @@
+local _,u=U('citadel_crossbowman_8') p('X8', u and u.health) card('Healing Light') act_('muq') dec() ans()

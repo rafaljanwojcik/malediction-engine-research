@@ -1,0 +1,1 @@
+p(reachable('tragedy_of_the_wronged_10')) p(try({{-8.0,-5.0},{-7.5,-4.0},{-9.3,-6.5}}))

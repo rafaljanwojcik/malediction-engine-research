@@ -1,0 +1,1 @@
+local uid='deployed_armored_revenant_5' local r=Movement.validate_move(uid,{8.1,1.1,-1.8}) p(Bot.hazard_cost(uid, State.units[uid].position, r.path, {8.1,1.1,-1.8})) r=Movement.validate_move(uid,{8.3,1.1,-1.0}) p(Bot.hazard_cost(uid, State.units[uid].position, r.path, {8.3,1.1,-1.0}))

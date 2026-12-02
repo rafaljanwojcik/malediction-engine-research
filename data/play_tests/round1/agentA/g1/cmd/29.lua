@@ -1,0 +1,1 @@
+p(dist('cabra_mauler_7','duskwood_prowler_4')) send({action='charge', target_id='deployed_duskwood_prowler_4'})

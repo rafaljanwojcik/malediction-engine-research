@@ -1,0 +1,1 @@
+send({target_id='deployed_warfront_commander_7'}) p(State.units.deployed_warfront_commander_7.health)

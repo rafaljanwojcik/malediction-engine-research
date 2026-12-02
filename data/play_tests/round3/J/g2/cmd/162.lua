@@ -1,0 +1,1 @@
+card('Somber Surrender') send({card_name='Cabra Mauler'}) ans()

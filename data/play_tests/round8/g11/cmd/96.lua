@@ -1,0 +1,1 @@
+act_('greed_9') ans() p(C.ser(Movement.charge_door_landing('deployed_tragedy_of_greed_9','deployed_deadeye_archer_8')))

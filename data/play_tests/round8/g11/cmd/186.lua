@@ -1,0 +1,1 @@
+for _,a in ipairs({'deployed_tragedy_of_the_wronged_15','deployed_brighthold_custodian_13','deployed_brighthold_custodian_10'}) do local ok,r=pcall(Movement.validate_charge,a,'deployed_deadeye_archer_8') local ok2,l=pcall(Movement.charge_door_landing,a,'deployed_deadeye_archer_8') p(a, C.ser(r), C.ser(l)) end map()

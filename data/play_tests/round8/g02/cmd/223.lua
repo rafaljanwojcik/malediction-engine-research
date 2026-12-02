@@ -1,0 +1,1 @@
+pl('activate deployed_sigrith') local pts={} for x=4,10,0.7 do for z=1,7,0.7 do pts[#pts+1]={x,z} end end try(pts)

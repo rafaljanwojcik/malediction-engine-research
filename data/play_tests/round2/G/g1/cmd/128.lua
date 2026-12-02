@@ -1,0 +1,1 @@
+pick(2) near('boneclaw_raider_11', 3)

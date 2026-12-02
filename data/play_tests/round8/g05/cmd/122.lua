@@ -1,0 +1,1 @@
+show() map() card('Entrap the Mind') card('Spirit Shaman')

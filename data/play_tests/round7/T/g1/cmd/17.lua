@@ -1,0 +1,1 @@
+sk("Andravon's Protection") sk('Divine Retribution') card("Storm's Eye") for _,s in ipairs(CARD_DB["Storm's Eye"].skills or {}) do sk(s.name) end

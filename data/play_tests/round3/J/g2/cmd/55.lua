@@ -1,0 +1,1 @@
+mv(-7.5,-3.0) fin() act_('twinblades_skirmisher_7') try({{-8.0,3.5},{-7.5,4.0},{-6.5,3.0}})

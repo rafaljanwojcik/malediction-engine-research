@@ -1,0 +1,1 @@
+mv(8.9,-7.0) C.buf={} atk('corpse_2') C.buf={} show()

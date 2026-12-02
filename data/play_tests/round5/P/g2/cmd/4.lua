@@ -1,0 +1,1 @@
+send("Hunter's Sense") go()

@@ -1,0 +1,1 @@
+act_('berserker_5') C.buf={} try({{7.6,10.6},{7.3,11},{7.0,11.5},{7.8,12.5},{7.2,12.3}}) p(Movement.to_inches(Movement.distance(State.units.deployed_bloodfrenzy_berserker_5.position,{9,1.1,12})))

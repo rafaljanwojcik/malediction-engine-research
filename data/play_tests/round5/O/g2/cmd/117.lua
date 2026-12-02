@@ -1,0 +1,1 @@
+mv(-0.5,5.0) C.buf={} atk('epher') go()

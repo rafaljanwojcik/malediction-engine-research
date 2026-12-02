@@ -1,0 +1,1 @@
+sk('Man-at-Arms') sk('Counterattack') sk('Soul Sacrifice') sk('Decaying') sk('Riposte') sk('Rend') sk('Inspire') sk('Pray') card('Endless Rage')

@@ -1,0 +1,1 @@
+grid(-14,-9,-12,-8,0.5,"griza,_lingering_wound_11")

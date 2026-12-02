@@ -1,0 +1,1 @@
+pick(1) fin() go() show() ans()

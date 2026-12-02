@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play4/M/two.lua') two('deployed_vorendal,_the_dreadheart_3',5.3,0.6,2.2) two('deployed_duskwood_prowler_4',5.3,0.6,2.2) two('deployed_dead-at-arms_17',5.3,0.6,2.2)

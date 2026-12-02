@@ -1,0 +1,1 @@
+mv(11.2,-10.4) fin() p(dist('armored_revenant_13','husk_1'))

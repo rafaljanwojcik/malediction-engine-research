@@ -1,0 +1,1 @@
+send("Disciple of Anush-Vah") go()

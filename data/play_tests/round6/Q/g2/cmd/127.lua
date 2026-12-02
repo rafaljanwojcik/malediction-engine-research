@@ -1,0 +1,1 @@
+atk("auric") C.buf={} fin() go()

@@ -1,0 +1,1 @@
+equip("Hunter's Bow", 'polinore')

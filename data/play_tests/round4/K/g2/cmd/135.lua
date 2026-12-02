@@ -1,0 +1,1 @@
+act_('in\'gor') atk('fleshripper_12') go() ans()

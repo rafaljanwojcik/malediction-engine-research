@@ -1,0 +1,1 @@
+atk("auric") ans() p(State.players.player1.mastery, State.players.player2.mastery)

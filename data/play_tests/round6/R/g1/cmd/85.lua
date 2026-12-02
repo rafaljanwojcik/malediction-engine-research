@@ -1,0 +1,1 @@
+show() send({action='legacy', button_id='runefold'}) ans()

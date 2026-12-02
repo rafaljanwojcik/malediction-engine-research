@@ -1,0 +1,1 @@
+mv(-6.5,0) fin() go() ans() show()

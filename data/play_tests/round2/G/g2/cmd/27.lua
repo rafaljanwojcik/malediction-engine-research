@@ -1,0 +1,1 @@
+card('Stitched Corpse') card('Duplicate') card('Spellbound Gargoyle') card('Spellbound Bahig\039udjin')

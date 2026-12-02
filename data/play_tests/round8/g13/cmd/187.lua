@@ -1,0 +1,1 @@
+card('Thrice Murdered') card('Tempest Scepter')

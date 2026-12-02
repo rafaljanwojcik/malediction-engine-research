@@ -1,0 +1,1 @@
+local u=State.units['deployed_tarok_beast_8'] local s=u.position for _,q in ipairs({{12.2,0.95},{12.5,1.5},{12.3,2},{14,0.2},{14,3.8},{12.8,2.8}}) do u.position={x=q[1],y=1.1,z=q[2]} p(q[1],q[2],C.ser(Endgame.can_claim_relic('deployed_tarok_beast_8','husk_3'))) end u.position=s

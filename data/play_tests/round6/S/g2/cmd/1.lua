@@ -1,0 +1,1 @@
+go() show(true) map() local t={} for _,c in ipairs(State.players.player2.deck) do t[c]=(t[c] or 0)+1 end p(C.ser(t)) local t2={} for _,c in ipairs(State.players.player1.deck) do t2[c]=(t2[c] or 0)+1 end p(C.ser(t2)) p(State.players.player2.seeker_card, State.players.player2.legacy_card, State.players.player1.seeker_card, State.players.player1.legacy_card)

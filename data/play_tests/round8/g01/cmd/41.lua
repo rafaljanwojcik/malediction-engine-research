@@ -1,0 +1,1 @@
+for _,d in ipairs({{13.4,1.1,-2.4},{13.2,1.1,-2.7},{13.6,1.1,-2.2}}) do local r=Movement.validate_charge_destination('deployed_bloodfrenzy_berserker_6','deployed_umberland_shade_2',d) p(d[1],d[3], r and r.valid, r and r.reason) end

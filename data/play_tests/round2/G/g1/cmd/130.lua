@@ -1,0 +1,1 @@
+for k,v in pairs(Movement) do if type(v)=='function' and (k:lower():find('radius') or k:lower():find('base')) then local ok,r=pcall(v,'deployed_virtahn_battlecaster_12') p(k,ok,r) end end

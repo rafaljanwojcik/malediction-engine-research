@@ -1,0 +1,1 @@
+pick(1) send({target_id='deployed_fleshripper_6'}) go()

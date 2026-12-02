@@ -1,0 +1,1 @@
+act_('dead-at') go() C.buf={} atk('woe-caster_shaman_12') go()

@@ -1,0 +1,1 @@
+pick(2) send('decline') pl('Pray') fin() pick(2) send('decline') pl('Pray') fin() show()

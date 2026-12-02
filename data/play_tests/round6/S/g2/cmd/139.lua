@@ -1,0 +1,1 @@
+p(State.units["deployed_warden's_lancer_5"].health, State.units[U("gorehorn")].health, #State.players.player2.hand, #State.players.player1.hand) for i=#C.log-8,#C.log do p(C.log[i]) end

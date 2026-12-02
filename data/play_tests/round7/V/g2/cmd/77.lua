@@ -1,0 +1,1 @@
+send('Thunderous Devastation') go()

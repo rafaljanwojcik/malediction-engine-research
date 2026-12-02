@@ -1,0 +1,1 @@
+pl('Thundersteps') pl('Tarok') pl('Cabra') pl('Farsight') p(ans())

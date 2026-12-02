@@ -1,0 +1,1 @@
+pick(1) go() send({action='skill',skill_name='Pray'}) go() fin() act_('sigrith') ans()

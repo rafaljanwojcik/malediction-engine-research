@@ -1,0 +1,1 @@
+send({targets={'deployed_twinblades_skirmisher_3','deployed_auric_evenhand_1'}}) show()

@@ -1,0 +1,1 @@
+sk('Witchcraft') sk('Single Minded') pick(1) go() ans()

@@ -1,0 +1,1 @@
+act_('shaman_10') send({action='spell', card_name='Heartstab Blast'}) ans()

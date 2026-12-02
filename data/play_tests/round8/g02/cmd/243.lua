@@ -1,0 +1,1 @@
+hold('armored_revenant_4') hold('knight_of_astaris_12') hold('knight_of_astaris_6') go()

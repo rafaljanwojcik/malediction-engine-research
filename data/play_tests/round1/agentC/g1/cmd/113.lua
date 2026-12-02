@@ -1,0 +1,1 @@
+TG={{12.6,-13.9},{9.6,-14.3},{3.5,-14.2},{12.4,-9}} dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play/agentC/g1/ing.lua')

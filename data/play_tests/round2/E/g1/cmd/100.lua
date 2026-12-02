@@ -1,0 +1,1 @@
+act_('armored_revenant_10') chg('thundersteps_1') go() show()

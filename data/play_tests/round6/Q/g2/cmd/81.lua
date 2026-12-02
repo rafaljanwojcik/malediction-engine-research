@@ -1,0 +1,1 @@
+mv(-10.2,-7.5) C.buf={} atk("cabra") ans()

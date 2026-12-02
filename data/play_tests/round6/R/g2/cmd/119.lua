@@ -1,0 +1,1 @@
+card('Virtahn Battlecaster') pick(1) go() ans()

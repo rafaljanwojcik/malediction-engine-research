@@ -1,0 +1,1 @@
+show() card('Runefold Acquisition') for i=math.max(1,#C.log-6),#C.log do p(C.log[i]) end

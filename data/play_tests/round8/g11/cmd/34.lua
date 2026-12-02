@@ -1,0 +1,1 @@
+card('Deadeye Archer') sk('Deadly Shot') sk('Ranged Only')

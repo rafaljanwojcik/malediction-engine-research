@@ -1,0 +1,1 @@
+pick(1) C.buf={} local v='deployed_stitched_corpse_9' p(C.ser(Movement.validate_charge(v,'deployed_uncaged_experiment_6'))) ans() local _,n=U('nariev,_master_of_the_grotesque_8') p(n.exhausted)

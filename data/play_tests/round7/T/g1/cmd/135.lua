@@ -1,0 +1,1 @@
+local A={10.0,6.7} local R={10.1,5.2} for x=7,13.5,0.25 do for z=3,9.5,0.25 do local da=math.sqrt((x-A[1])^2+(z-A[2])^2) local dr=math.sqrt((x-R[1])^2+(z-R[2])^2) if da<=2.45 and da>=1.5 and dr<=2.75 and dr>=1.8 and not Movement.base_obstacle_reason({x,1.1,z},0.89) then p(x,z,da,dr) end end end

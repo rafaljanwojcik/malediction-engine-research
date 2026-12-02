@@ -1,0 +1,1 @@
+send({action='skill', skill_name='Battle Cry'}) send({target_id='deployed_armored_revenant_12'}) ans()

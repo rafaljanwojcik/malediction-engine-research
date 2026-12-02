@@ -1,0 +1,1 @@
+local c={{-3.6,3.6},{-3.4,4.0},{-3.2,4.4},{-3.8,3.3}} p(try(c)) for _,pt in ipairs(c) do shot('conclave','twinblades_skirmisher_5',pt[1],pt[2]) end

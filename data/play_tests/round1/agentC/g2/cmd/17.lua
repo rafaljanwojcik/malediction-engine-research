@@ -1,0 +1,1 @@
+send({card_name='Bloodfrenzy Berserker'}) C.buf={} pl('done staging') ans()

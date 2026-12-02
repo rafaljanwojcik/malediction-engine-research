@@ -1,0 +1,1 @@
+mv(-9.2,10.0) p(Endgame.can_claim_relic("deployed_knight_of_astaris_10","husk_2")) fin() go()

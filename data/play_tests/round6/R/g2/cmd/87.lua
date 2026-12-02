@@ -1,0 +1,1 @@
+mv(-5.5,-2) send({action='skill', skill_name='Pray'}) ans()

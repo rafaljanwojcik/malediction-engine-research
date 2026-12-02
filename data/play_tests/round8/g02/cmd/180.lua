@@ -1,0 +1,1 @@
+p(sk('Ranged Expert')) p(card('Revalis Penitent').echo_cost) p(dist('citadel','revalis'))

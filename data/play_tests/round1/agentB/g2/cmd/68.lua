@@ -1,0 +1,1 @@
+atk('tragedy') go()

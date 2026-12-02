@@ -1,0 +1,1 @@
+card('Umbral Cloak') card('Spelleater Mask') pick(3) go()

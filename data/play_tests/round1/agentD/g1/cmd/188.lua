@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('vorendal') C.buf={} dec() P('vorendal') send({action='spell', card_name='Forced March'}) C.buf={} send({target_id='deployed_countess_morrida_umberland_1'}) C.buf={} ans()

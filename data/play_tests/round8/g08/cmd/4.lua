@@ -1,0 +1,1 @@
+show(true) ans() for k,v in pairs(State.players.player1 or {}) do end p(U('londriel') and 'u' or 'nou') card('Londriel Windcaller')

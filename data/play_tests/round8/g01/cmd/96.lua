@@ -1,0 +1,1 @@
+local u=State.units[U('umberland_shade_2')] local t=u.position p(t[1],t[2],t[3],t.x,t.z) local r=Movement.unit_radius and Movement.unit_radius(U('umberland_shade_2')) p('r',r) for _,o in ipairs({{13.856,1.1,-1.266},{13.9,1.1,-0.5},{13.5,1.1,-0.3}}) do local a,b=Movement.has_los_to_base(o,t,0.6) p(o[1],o[3], a, type(a)=='table' and (a.clear or a.has_los or a.valid), b) end

@@ -1,0 +1,1 @@
+act_('battlecaster') chg('Griza') go()

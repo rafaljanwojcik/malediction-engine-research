@@ -1,0 +1,1 @@
+pl('Sigrith') pl('Knight') pl('Knight') send({card_name='Citadel Crossbowman'}) ans()

@@ -1,0 +1,1 @@
+atk('fleshripper_12') go() show()

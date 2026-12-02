@@ -1,0 +1,1 @@
+local uid=State.current_activation.unit_id for _,q in ipairs({{-13,7},{-13.2,7.4},{-13.5,7.6},{-12.8,7.3},{-13.8,7.8},{-14,7.5}}) do local r=Movement.validate_move(uid,{q[1],1.1,q[2]}) local dx,dz=q[1]+12,q[2]-9 p(q[1],q[2],r.valid,r.reason,math.sqrt(dx*dx+dz*dz)) end

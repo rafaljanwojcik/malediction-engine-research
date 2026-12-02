@@ -1,0 +1,1 @@
+try({{-3.0,-7.0},{-3.3,-6.6},{-3.8,-6.8},{-2.5,-7},{-3,-6.3}}) p(C.ser(State.units[[deployed_sek'takar,_scarred_arsonist_13]].position)) p(C.ser(State.units['deployed_duskwood_prowler_7'].position))

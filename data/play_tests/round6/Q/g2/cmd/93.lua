@@ -1,0 +1,1 @@
+pick(2) C.buf={} send({position={-13.4,1.1,-8.6}, staged_idx=1}) go()

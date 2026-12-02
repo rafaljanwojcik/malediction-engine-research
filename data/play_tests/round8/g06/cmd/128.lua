@@ -1,0 +1,1 @@
+send({action='charge', destination={-4.5,1.1,4.5}, target_id='deployed_herald_of_salvation_10'})

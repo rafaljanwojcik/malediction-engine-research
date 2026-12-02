@@ -1,0 +1,1 @@
+send({card_name="Warden's Lancer"}) go()

@@ -1,0 +1,1 @@
+card("Primal Totem") card("Twinblades Skirmisher") card("Barter") card("Horned Helmet") show()

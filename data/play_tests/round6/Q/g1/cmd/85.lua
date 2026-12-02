@@ -1,0 +1,1 @@
+local r=Endgame.can_claim_relic("deployed_knight_of_astaris_10","husk_2") for k,v in pairs(r) do p(k,v) end p(dist("knight_of_astaris_10","husk_2"))

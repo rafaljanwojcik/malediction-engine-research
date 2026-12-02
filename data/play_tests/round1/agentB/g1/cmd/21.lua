@@ -1,0 +1,1 @@
+card('Umbral Cloak') card('Veilpiercer') card('Everlasting Heart') card('Vengeance and Retribution') pick(1) go()

@@ -1,0 +1,1 @@
+pick(6) atk('dead-at-arms_1') fin() go()

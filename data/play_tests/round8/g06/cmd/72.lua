@@ -1,0 +1,1 @@
+show() map() card('Herald of Salvation') sk([[Martyr's Blessing]]) sk('Flying')

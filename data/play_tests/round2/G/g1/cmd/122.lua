@@ -1,0 +1,1 @@
+for k,v in pairs(Endgame or {}) do if type(v)=='function' and (k:find('claim') or k:find('elig')) then p(k) end end

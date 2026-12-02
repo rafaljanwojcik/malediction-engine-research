@@ -1,0 +1,1 @@
+p(C.ser(State.players.player2.hand)) p(C.ser(State.players.player2.banish)) p(#State.players.player2.deck, State.players.player2.deck[1], State.players.player2.deck[2])

@@ -1,0 +1,1 @@
+card('Trample Through') local q=State.players.player2 p(q.echo, #q.hand, C.ser(q.discard), C.ser(q.banish)) for i=#C.log-12,#C.log do p(C.log[i]) end

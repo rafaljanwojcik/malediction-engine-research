@@ -1,0 +1,1 @@
+pick(1) pick(1) local r={} for x=0,8,0.5 do for z=-1,4,0.5 do local q=Movement.validate_move(U("uncaged_experiment_4"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.1f,%.1f)",x,z) end end end p(table.concat(r," "))

@@ -1,0 +1,1 @@
+for _,d in ipairs({{-13.5,5.0},{-13.6,4.5},{-12.0,4.0},{-11.5,4.5},{-11.0,3.5}}) do local r=Movement.validate_move('deployed_farsight_ambusher_15',{d[1],1.1,d[2]}) p(d[1],d[2],r.valid,r.reason,r.path_length or r.distance) end

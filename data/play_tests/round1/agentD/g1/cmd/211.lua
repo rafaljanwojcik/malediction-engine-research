@@ -1,0 +1,1 @@
+for i=#C.log-12,#C.log do if C.log[i] and C.log[i]:find('hade') then p(C.log[i]) end end pick(1) go() show()

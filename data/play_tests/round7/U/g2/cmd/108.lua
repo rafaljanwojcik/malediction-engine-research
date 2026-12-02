@@ -1,0 +1,1 @@
+act_('spirit') send({action='skill', skill_name='Heal'}) go() send({target_id='deployed_soulwhisperer_11'}) go()

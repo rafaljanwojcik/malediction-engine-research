@@ -1,0 +1,1 @@
+if mv(9.6,1.6) then fin() end go()

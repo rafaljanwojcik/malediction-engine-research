@@ -1,0 +1,1 @@
+card("Umberland Lantern") sk("Rend") sk("Pull") pick(1) go()

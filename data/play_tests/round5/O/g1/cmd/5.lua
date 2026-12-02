@@ -1,0 +1,1 @@
+for _,n in ipairs({'Dual Spell','Pinpoint','Runefold Acquisition','Molech\'s Augury','Counterattack','Reforge','Hammerhaft\'s Heritage','Caldera\'s Fist'}) do sk(n) end

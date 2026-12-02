@@ -1,0 +1,1 @@
+sk('Pinpoint') sk('Ambush') p(C.ser(State.units.deployed_farsight_ambusher_12.stats)) p(C.ser(State.units.deployed_armored_revenant_5.stats))

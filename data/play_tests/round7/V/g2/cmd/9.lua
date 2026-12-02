@@ -1,0 +1,1 @@
+send({card_name='Bloodfrenzy Berserker'}) go() pl('Muq') go() pl('Farsight') go()

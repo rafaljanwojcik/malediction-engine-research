@@ -1,0 +1,1 @@
+act_('artillerist') C.buf={} S('kinship',10,true,'player1') S('griza',10,true,'player1')

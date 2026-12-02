@@ -1,0 +1,1 @@
+card('Bloodfrenzy Berserker') sk('Berserk') sk('Bloodlust') map()

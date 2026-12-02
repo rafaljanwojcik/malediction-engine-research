@@ -1,0 +1,1 @@
+send({action="charge", destination={-8.5,1.1,9.5}}) ans()

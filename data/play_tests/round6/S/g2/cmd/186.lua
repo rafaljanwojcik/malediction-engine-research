@@ -1,0 +1,1 @@
+act_("sek") scan("deployed_sek'takar,_scarred_arsonist_17","deployed_valcarist_priest_16","ranged",6,3,4,0.5)

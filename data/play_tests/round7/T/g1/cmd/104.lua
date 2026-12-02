@@ -1,0 +1,1 @@
+send({action='attack', attack_type='ranged', target_id='deployed_boneclaw_raider_11'}) go()

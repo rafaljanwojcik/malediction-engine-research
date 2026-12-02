@@ -1,0 +1,1 @@
+send({action='charge', target_id='deployed_dead-at-arms_19'}) go() ans()

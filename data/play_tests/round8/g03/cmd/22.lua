@@ -1,0 +1,1 @@
+mv(12,-7.5) pick(1) go() show(false) ans()

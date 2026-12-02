@@ -1,0 +1,1 @@
+local v=U("vorendal") local r={} for x=3,8,0.25 do for z=-8,-3,0.25 do local q=Movement.validate_charge_destination(v,"deployed_knight_of_astaris_8",{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.2f,%.2f)",x,z) end end end p(table.concat(r," "))

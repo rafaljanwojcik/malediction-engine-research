@@ -1,0 +1,1 @@
+send({action='skill', skill_name='Heal'}) send({target_id='deployed_knight_of_astaris_12'}) ans()

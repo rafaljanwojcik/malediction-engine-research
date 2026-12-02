@@ -1,0 +1,1 @@
+fin() go() act_('warfront_commander_7') try({{-0.5,5.5},{-1,4.5},{0,6}})

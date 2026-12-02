@@ -1,0 +1,1 @@
+send({action='spell', card_name='Rites of Healing'}) ans()

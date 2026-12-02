@@ -1,0 +1,1 @@
+send({card_name='Great Shield'}) go() show()

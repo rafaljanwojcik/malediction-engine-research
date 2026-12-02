@@ -1,0 +1,1 @@
+send({action='skill', skill_name='Spirit Master'}) send({targets={'deployed_tragedy_of_the_wronged_8','deployed_valcarist_priest_7'}}) go()

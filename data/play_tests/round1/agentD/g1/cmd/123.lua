@@ -1,0 +1,1 @@
+for _,q in ipairs({{-12.3,7.5},{-10.5,10.5},{-9.6,10.3},{-11,11},{-8.5,10.8},{-10,9.8}}) do LOS('archer_8',q[1],q[2],'archer_14') LOS('archer_8',q[1],q[2],'shade_15') LOS('archer_8',q[1],q[2],'morrida') end

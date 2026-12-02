@@ -1,0 +1,1 @@
+act_('tarok_beast_13') dec() ans()

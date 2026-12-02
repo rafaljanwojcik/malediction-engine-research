@@ -1,0 +1,1 @@
+card('Polinore, Prime Archivist') card('Runefold Gauntlet') card('Countess Morrida Umberland') card('Soul-Stitcher') for _,c in ipairs({'Polinore, Prime Archivist','Runefold Gauntlet','Countess Morrida Umberland','Soul-Stitcher'}) do for _,s in ipairs(CARD_DB[c].skills or {}) do sk(s.name) end end sk('Pull')

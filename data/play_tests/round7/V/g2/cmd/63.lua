@@ -1,0 +1,1 @@
+p(Movement.base_radius_of('deployed_warfront_commander_3'), Movement.base_radius_of("deployed_muq'tovor,_bodybreaker_5")) try({{11.2,-2.0},{11.0,-1.5},{11.3,-2.4},{12.4,-2.7}})

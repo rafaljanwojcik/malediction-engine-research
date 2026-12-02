@@ -1,0 +1,1 @@
+act_('shieldmage') atk('thrice') go()

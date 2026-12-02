@@ -1,0 +1,1 @@
+act_('boneclaw') go() dec() go() C.buf={} try({{6,7.2},{3,6},{6.5,3}})

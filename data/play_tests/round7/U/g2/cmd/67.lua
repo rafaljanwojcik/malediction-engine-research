@@ -1,0 +1,1 @@
+act_('spirit') send({action='skill', skill_name='Heal'}) go()

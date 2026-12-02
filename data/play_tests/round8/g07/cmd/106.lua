@@ -1,0 +1,1 @@
+local m=U('mauler') for k,v in pairs(m) do p(k,type(v)=='table' and 'tbl' or tostring(v)) end

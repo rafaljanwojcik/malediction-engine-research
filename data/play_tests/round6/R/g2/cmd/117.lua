@@ -1,0 +1,1 @@
+act_('conclave_artillerist_15') atk('bloodfeast') show() ans()

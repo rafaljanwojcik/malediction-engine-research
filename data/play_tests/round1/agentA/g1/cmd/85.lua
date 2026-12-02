@@ -1,0 +1,1 @@
+pick(1) act_('exemplar_6') atk('dead')

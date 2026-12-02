@@ -1,0 +1,1 @@
+local m=State.units[U('mauler')] for _,pt in ipairs({{-6.8,-2.3},{-6.5,-2.0},{-7.0,-1.5},{-6.0,-2.5},{-7.5,-1.2}}) do local r=Movement.has_los_to_base({x=pt[1],y=1.1,z=pt[2]},m.position,0.6,{}) p(pt[1],pt[2],tostring(r.clear), Movement.to_inches(Movement.distance({x=pt[1],y=1.1,z=pt[2]},m.position))) end

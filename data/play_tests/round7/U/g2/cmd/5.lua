@@ -1,0 +1,1 @@
+for _,s in ipairs({'Soul Sacrifice','Spirit Master','Last Wail','Essence Burst','Distract','Reach','Sweep','Bestow Regeneration','Decaying','Noxious Fumes','Empower Healing','Jinx','Draining Presence','Phasing','Boosting'}) do sk(s) end

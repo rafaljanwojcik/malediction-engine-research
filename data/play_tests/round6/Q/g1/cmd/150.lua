@@ -1,0 +1,1 @@
+fin() C.buf={} hold("armored_revenant_11") C.buf={} hold("sigrith") C.buf={} hold("knight_of_astaris_7") go()

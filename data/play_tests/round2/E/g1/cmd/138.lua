@@ -1,0 +1,1 @@
+card('Answer the Call') pick(1) go()

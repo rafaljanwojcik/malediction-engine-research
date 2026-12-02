@@ -1,0 +1,1 @@
+card('Vengeance and Retribution') card('Everlasting Heart') pick(1) fin() go() show()

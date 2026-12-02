@@ -1,0 +1,1 @@
+for _,pid in ipairs({'deployed_paxos_gorehorn_11','deployed_paxos_gorehorn_13'}) do for _,t in ipairs({'deployed_vorendal,_the_dreadheart_3','deployed_dead-at-arms_2','deployed_stitched_corpse_12'}) do p(pid,t,C.ser({Movement.charge_door_landing(pid,t)}), C.ser(Movement.charge_landing_point(pid,t))) end end

@@ -1,0 +1,1 @@
+p(dist('deployed_sigrith_andravos_6','deployed_valcarist_priest_8'), dist('deployed_sigrith_andravos_6','deployed_warfront_commander_7'), C.ser(State.units.deployed_sigrith_andravos_6.stats)) pick(1) go()

@@ -1,0 +1,1 @@
+local r=Endgame.can_claim_relic('deployed_duskwood_prowler_7','husk_4') p(r.valid, r.reason)

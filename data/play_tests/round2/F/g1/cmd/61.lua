@@ -1,0 +1,1 @@
+chg('armored_revenant_13') p(ans())

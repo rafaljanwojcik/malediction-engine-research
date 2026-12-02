@@ -1,0 +1,1 @@
+pl('attack deployed_spirit_shaman_12')

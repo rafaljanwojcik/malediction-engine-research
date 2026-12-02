@@ -1,0 +1,1 @@
+card("Duplicate") p(State.players.player2.echo) show()

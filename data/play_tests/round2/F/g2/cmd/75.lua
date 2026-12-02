@@ -1,0 +1,1 @@
+pick(2) pl('Spirit Master') pl('sestinar') p(ans())

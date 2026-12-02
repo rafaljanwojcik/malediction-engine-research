@@ -1,0 +1,1 @@
+hold('gargoyle_5') go()

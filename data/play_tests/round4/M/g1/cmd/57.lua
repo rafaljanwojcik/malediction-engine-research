@@ -1,0 +1,1 @@
+mv(-1.5,10.5) C.buf={} fin() go() C.buf={} hold('prowler_11') go() C.buf={} act_('stitched_corpse_2') go() ans()

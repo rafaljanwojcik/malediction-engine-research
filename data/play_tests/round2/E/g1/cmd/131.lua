@@ -1,0 +1,1 @@
+pick(1) mv(4.6,1.9) p(Movement.rim_distance_position('deployed_warfront_commander_5',{x=4,y=1,z=0.9},0.5)) p(Movement.is_within('deployed_warfront_commander_5','deployed_thundersteps_1',1))

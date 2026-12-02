@@ -1,0 +1,1 @@
+local _,u=U("knight_of_astaris_10") for k,v in pairs(u) do if type(v)~="table" then p(k,v) end end p(ser(State.husks and State.husks[1] or "nohusks"))

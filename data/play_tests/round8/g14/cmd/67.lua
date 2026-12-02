@@ -1,0 +1,1 @@
+for _,id in ipairs({'knight_of_astaris_4','sigrith_andravos_1','valcarist_priest_3','valcarist_priest_9','warfront_commander_2'}) do local u=U(id) p(id, u.position and u.position.x, u.position and u.position.z, u.base_radius, u.radius) end

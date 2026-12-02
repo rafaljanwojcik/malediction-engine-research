@@ -1,0 +1,1 @@
+for _,s in ipairs({'Aura of Fortitude','Heal','Smite',"Andravon's Protection",'Divine Retribution','Relentless Surge','Brutal Charge'}) do sk(s) end for _,n in ipairs({'Citadel Crossbowman','Knight of Astaris','Valcarist Priest','Herald of Salvation','Rites of Might','Shield of Andravos','Enforce Balance'}) do card(n) end

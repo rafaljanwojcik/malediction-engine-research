@@ -1,0 +1,1 @@
+send({card_name='Farsight Ambusher'}) C.buf={} pl('Tarok') C.buf={} pl('done staging')

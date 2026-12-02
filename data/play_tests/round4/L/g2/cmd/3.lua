@@ -1,0 +1,1 @@
+for _,s in ipairs({'Spell Strike','Warding Insight',"Ark's Vision",'Soul Sacrifice','Spirit Master','Last Wail','Essence Burst','Resistance','Spell Immunity'}) do sk(s) end

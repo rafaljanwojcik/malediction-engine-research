@@ -1,0 +1,1 @@
+card('Auric Evenhand') card('Griza, Lingering Wound') card('Brighthold Custodian') card('Revalis Penitent') sk('Reforge') sk('Cleave') sk('Dash') sk('Devastate') sk('Spirit Master') sk('Distract') sk('Noxious Fumes') sk('Bestow Regeneration') show()

@@ -1,0 +1,1 @@
+card('Dead-at-Arms') card('Umberland Shade') sk('Persist') sk('Phasing') pick(1) pick(1) pick(1) pick(1)

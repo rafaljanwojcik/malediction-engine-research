@@ -1,0 +1,1 @@
+local u=State.units.deployed_bloodfrenzy_berserker_10 p(u and u.health, u and u.defeated, u and C.ser(u.position)) p(State.players.player1.mastery)

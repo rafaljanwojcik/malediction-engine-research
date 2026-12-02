@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} fin() go() C.buf={} act_('primal_totem_17') dec() pl('Pray') C.buf={} fin() go() C.buf={} hold('primal_totem_1') go()

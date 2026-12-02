@@ -1,0 +1,1 @@
+pick(1) act_('armored_revenant_6') atk('muq\'tovor,_bodybreaker_17') go() show()

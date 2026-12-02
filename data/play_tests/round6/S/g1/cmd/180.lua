@@ -1,0 +1,1 @@
+send({action="spell", card_name="Dark Bindings"}) send({target_id="deployed_knight_of_astaris_17"}) fin() go()

@@ -1,0 +1,1 @@
+card('Shield of Andravos')

@@ -1,0 +1,1 @@
+pick(1) go() send('decline') go() fin() go() show()

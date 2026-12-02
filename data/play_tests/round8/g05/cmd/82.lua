@@ -1,0 +1,1 @@
+show() p(U('londriel').stats.rng) p(dist('londriel','raptor'))

@@ -1,0 +1,1 @@
+send({card_name='Nariev, Master of the Grotesque'})

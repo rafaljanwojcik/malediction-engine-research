@@ -1,0 +1,1 @@
+card('Entrap the Mind') card('Soulwhisperer') p(sk('Curse'))

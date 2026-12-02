@@ -1,0 +1,1 @@
+local ok,r=pcall(Movement.charge_landing_point,'deployed_duskwood_prowler_4','deployed_nariev,_master_of_the_grotesque_8') p(C.ser(r)) send({action='charge', target_id='deployed_nariev,_master_of_the_grotesque_8'}) go()

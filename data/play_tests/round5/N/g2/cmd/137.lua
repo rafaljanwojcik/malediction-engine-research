@@ -1,0 +1,1 @@
+p(State.players.player2.mastery) atk('shade_15') fin() go()

@@ -1,0 +1,1 @@
+p(dist({-8.4,1.1,8.4},"stitched_corpse_12")) send({action="charge", destination={-8.4,1.1,8.4}}) ans()

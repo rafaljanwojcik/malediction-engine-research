@@ -1,0 +1,1 @@
+p(Movement.base_radius_of(State.units.deployed_armored_revenant_5)) for _,q in ipairs({{7.9,-0.6},{8.3,-1.0},{8.1,-1.8},{7.6,-0.2}}) do local ok,r=pcall(Movement.validate_move,'deployed_armored_revenant_5',{q[1],1.1,q[2]}) local dx,dz=q[1]-5.93,q[2]+1.37 p(q[1],q[2], r and r.valid, r and r.reason, math.sqrt(dx*dx+dz*dz)) end

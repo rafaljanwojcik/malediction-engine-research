@@ -1,0 +1,1 @@
+card('Call to Arms') card('Price of Devotion') show()

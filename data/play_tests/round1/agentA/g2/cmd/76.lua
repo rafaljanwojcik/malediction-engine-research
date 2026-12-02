@@ -1,0 +1,1 @@
+local id='deployed_spellbound_gargoyle_8' p(Bridge.get_base_radius(State.units[id].guid), Movement.is_within_position(id,{0,0,0},1,0.4), Movement.is_within_position('deployed_truestone_exemplar_10',{0,0,0},1,0.4), Movement.to_inches(Movement.distance(State.units[id].position,{0,0,0})))

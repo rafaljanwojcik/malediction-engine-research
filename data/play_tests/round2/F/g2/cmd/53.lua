@@ -1,0 +1,1 @@
+pick(3) atk('duskwood_prowler_9') p(ans())

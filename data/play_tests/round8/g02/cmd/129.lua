@@ -1,0 +1,1 @@
+fin() pl('activate deployed_armored_revenant_15') try({{7.6,8.9},{8.8,9.4},{6.3,8.4},{6.6,5.9},{6.0,7.0}})

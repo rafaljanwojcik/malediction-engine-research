@@ -1,0 +1,1 @@
+atk("revenant") p(State.units["deployed_armored_revenant_6"] and State.units["deployed_armored_revenant_6"].health)

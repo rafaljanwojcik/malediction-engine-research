@@ -1,0 +1,1 @@
+mv(-10.8,-1.5) pl("Battle Cry") pl("armored") ans()

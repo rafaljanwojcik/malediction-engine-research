@@ -1,0 +1,1 @@
+send({card_name='Rippling Potential'}) C.buf={} go() ans()

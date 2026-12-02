@@ -1,0 +1,1 @@
+mv(11.8,-1.5) fin() pl('activate deployed_warfront') try({{13.0,-2.2},{13.4,-1.2},{13.3,-0.5}})

@@ -1,0 +1,1 @@
+card('Shadow Shroud') card('Deadeye Archer') sk('Deadly Shot') sk('Ranged Only') card('Veilpiercer') sk('Witchcraft') sk('Overwatch') sk('Pinpoint')

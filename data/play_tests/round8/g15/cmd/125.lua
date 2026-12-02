@@ -1,0 +1,1 @@
+try({{-3.5,-6.4},{-3.6,-6.2},{-3.5,-6.0},{-3.7,-6.6}}) local s=State.units["deployed_sek'takar,_scarred_arsonist_13"] p(C.ser(s.position), s.base_radius)

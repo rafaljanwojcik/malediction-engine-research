@@ -1,0 +1,1 @@
+card('Veilpiercer') card('Tempest Scepter') card("Reaper's Edge") card('Fang of the Damned') sk('Flying') sk('Nimble') sk('Hit and Run') sk('Onslaught') sk('Reforge') sk('Man-at-Arms')

@@ -1,0 +1,1 @@
+p(Bridge.get_base_radius('husk02')) p(C.ser(Movement.validate_move('deployed_vorendal,_the_dreadheart_5',{-8.1,1.1,11.3}))) p(C.ser(Movement.validate_move('deployed_vorendal,_the_dreadheart_5',{-10.8,1.1,8.3})))

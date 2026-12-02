@@ -1,0 +1,1 @@
+for _,n in ipairs({"Umbral Cloak","Everlasting Heart","Martyr's Vexillum","Everkeep Reliquary"}) do card(n) end pick(1) ans()

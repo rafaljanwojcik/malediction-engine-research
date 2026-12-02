@@ -1,0 +1,1 @@
+card('Bloodfrenzy Berserker') card('Spirit Shaman') show()

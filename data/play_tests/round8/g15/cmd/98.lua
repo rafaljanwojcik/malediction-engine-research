@@ -1,0 +1,1 @@
+card('Goredrinker Axe') sk('Bombardment') sk('Recoil') show()

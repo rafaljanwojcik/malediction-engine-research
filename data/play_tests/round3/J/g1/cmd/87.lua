@@ -1,0 +1,1 @@
+act_('polinore,_prime_archivist_5') atk('stitched_corpse_2') ans()

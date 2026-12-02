@@ -1,0 +1,1 @@
+local u=State.units['deployed_tarok_beast_8'] p('tarok8 act') ans()

@@ -1,0 +1,1 @@
+local a=Movement.validate_charge('deployed_dead-at-arms_5','deployed_spellbound_devourer_1') p('DaA->Dev',a.valid,a.reason) local b=Movement.validate_charge('deployed_duskwood_prowler_7','deployed_spellbound_gargoyle_9') p('Pro->G9',b.valid,b.reason) local c=Movement.validate_charge('deployed_dead-at-arms_5','deployed_spellbound_gargoyle_9') p('DaA->G9',c.valid,c.reason)

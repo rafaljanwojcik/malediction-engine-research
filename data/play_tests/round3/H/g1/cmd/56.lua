@@ -1,0 +1,1 @@
+show() p(dist('cabra_mauler_10','warfront_commander_9')) p(dist('auric_evenhand_1','warfront_commander_9')) p(card('Call to Arms').ability_text)

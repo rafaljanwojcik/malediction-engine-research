@@ -1,0 +1,1 @@
+for _,e in pairs(State.terrain_pieces) do if Terrain._has_skill(e,'Boosting') then p(Terrain.is_on_terrain('deployed_duskwood_prowler_7', e)) end end

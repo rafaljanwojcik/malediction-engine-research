@@ -1,0 +1,1 @@
+card('Corpse Explosion') card('Price of Devotion') pl('Deadeye')

@@ -1,0 +1,1 @@
+pick(4) send({action='skill',skill_name='Battle Cry'}) send({target_id='deployed_valcarist_priest_7'}) send({destination={-6.8,1.1,-5.6}}) ans()

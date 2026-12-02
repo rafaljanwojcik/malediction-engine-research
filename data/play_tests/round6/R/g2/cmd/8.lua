@@ -1,0 +1,1 @@
+sk('Death Throes') sk('Dire') sk('Dash') send({card_name='Londriel, Spellwarden'}) send({card_name='Warden\'s Lancer'}) send({card_name='Conclave Artillerist'}) pick(1) ans()

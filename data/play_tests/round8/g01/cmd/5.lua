@@ -1,0 +1,1 @@
+send('Consume Carcass') go() ans()

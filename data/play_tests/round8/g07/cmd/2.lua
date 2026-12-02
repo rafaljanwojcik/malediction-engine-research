@@ -1,0 +1,1 @@
+for _,n in ipairs({'Akhenzan Shieldmage','Conclave Scholar','Amblis Transposition','Demanifest','Liastrum Stride','Spellbound Gargoyle',"Spellbound Bahig'udjin",'Polinore','Auric'}) do card(n) end

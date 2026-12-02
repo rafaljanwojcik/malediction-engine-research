@@ -1,0 +1,1 @@
+act_('thundersteps') go() dec() go() C.buf={} try({{7,5.5},{7.5,6.5},{6.8,7}})

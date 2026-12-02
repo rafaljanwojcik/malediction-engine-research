@@ -1,0 +1,1 @@
+act_('warfront') send({action='skill', skill_name='Battle Cry'})

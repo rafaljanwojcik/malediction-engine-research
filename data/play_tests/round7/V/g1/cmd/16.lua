@@ -1,0 +1,1 @@
+pick(1) go() act_('prowler') go() try({{-3,-14.3},{-2.5,-14.5},{-2.2,-13.2},{-1,-12.6},{0.5,-13.5}}) p(dist('duskwood_prowler_6','husk_4'))

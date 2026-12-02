@@ -1,0 +1,1 @@
+send({action='move', destination={9.0,1.1,7.0}}) atk('dead-at-arms_1') go()

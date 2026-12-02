@@ -1,0 +1,1 @@
+pick(1) C.buf={} fin() C.buf={} go() C.buf={} hold('tarok_beast_13') C.buf={} go() C.buf={} hold('primal_totem_1') go() show() map()

@@ -1,0 +1,1 @@
+card('Death Undone') card('Liastrum Stride') card('Valcarist Priest') card('Conclave Artillerist') card('Runefold Ward') card('Resonant Guard') card('Londriel') card('Ingor')

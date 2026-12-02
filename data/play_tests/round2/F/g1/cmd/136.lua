@@ -1,0 +1,1 @@
+chg('knight_of_astaris_10') chg('citadel_crossbowman_2') chg('sigrith_andravos_1') p(try({{6.0,12.5},{5.5,11.8},{7.0,13.0},{4.5,10.8}})) p(reachable('thundersteps_19'))

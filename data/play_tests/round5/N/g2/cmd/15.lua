@@ -1,0 +1,1 @@
+mv(2,-12.4) p(dist('deployed_boneclaw_raider_5','husk_3')) fin() go()

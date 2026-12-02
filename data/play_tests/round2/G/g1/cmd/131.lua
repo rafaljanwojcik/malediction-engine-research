@@ -1,0 +1,1 @@
+p(Movement.base_in_bounds('deployed_virtahn_battlecaster_10'), dist('virtahn_battlecaster_10','virtahn_battlecaster_12')) fin()

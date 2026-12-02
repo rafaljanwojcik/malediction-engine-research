@@ -1,0 +1,1 @@
+act_('conclave') send({action='spell', card_name='Liastrum Stride'}) go()

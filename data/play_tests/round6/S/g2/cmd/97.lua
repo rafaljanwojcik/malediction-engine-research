@@ -1,0 +1,1 @@
+local k=U("kar-mamok") for _,q in ipairs({{8,5},{9,5},{10,4},{7,4},{6,8},{9,6.5},{11,9.5},{8.5,9}}) do p(q[1],q[2],C.ser(Movement.validate_move(k,{q[1],1.1,q[2]})).."") end

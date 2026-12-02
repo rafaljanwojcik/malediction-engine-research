@@ -1,0 +1,1 @@
+atk('disgraced_kinship_8') atk('disgraced_kinship_8') ans()

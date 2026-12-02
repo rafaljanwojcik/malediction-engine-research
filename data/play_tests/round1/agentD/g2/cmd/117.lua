@@ -1,0 +1,1 @@
+card('Rogarth, the Breaker') card('Horned Helmet') card('Feral Gauntlets') card('Tempest Scepter') card('Ring of Vitality') show()

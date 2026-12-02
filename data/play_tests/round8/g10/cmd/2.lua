@@ -1,0 +1,1 @@
+card('Telekinesis') card('Disembody') card('Sacred Prayerbook') card('Deadeye Archer') card('Curse of Lethargy') card('Writhing Pain') card('Spell Plunder')

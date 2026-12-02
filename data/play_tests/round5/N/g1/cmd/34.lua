@@ -1,0 +1,1 @@
+act_('revenant') try({{8.5,-1.5},{9,-1},{9.5,-0.5},{8.5,-1}}) p(dist('deployed_armored_revenant_5','husk_3'))

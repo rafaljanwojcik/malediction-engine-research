@@ -1,0 +1,1 @@
+show() map() card('Boneclaw Raider') card('Adrenaline Rush')

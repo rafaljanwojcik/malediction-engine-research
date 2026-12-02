@@ -1,0 +1,1 @@
+for _,q in ipairs({{6.6,1.4},{7.3,1.0},{7.9,0.2},{8.2,-0.5},{6,1.6}}) do local ok,r=pcall(Movement.validate_move,'deployed_sigrith_andravos_6',{q[1],1.1,q[2]}) local dx,dz=q[1]-5.9,q[2]+1.4 p(q[1],q[2], r and r.valid, r and r.reason, math.sqrt(dx*dx+dz*dz)) end p(C.ser(State.units.deployed_thundersteps_1.position))

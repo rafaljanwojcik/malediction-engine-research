@@ -1,0 +1,1 @@
+send({action='spell', card_name='Entrap the Mind'}) ans()

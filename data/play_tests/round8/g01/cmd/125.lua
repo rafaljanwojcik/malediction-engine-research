@@ -1,0 +1,1 @@
+act_('thundersteps') pick(1) local ok={} for x=-14.0,-5.0,0.5 do for z=1.0,8.0,0.5 do local d=math.sqrt((x+7.6)^2+(z-11.2)^2) if d<=7.9 then local r=Movement.validate_move('deployed_thundersteps_5',{x,1.1,z}) if r and r.valid then ok[#ok+1]=x..','..z..'('..string.format('%.1f',d)..')' end end end end p(#ok, table.concat(ok,' '))

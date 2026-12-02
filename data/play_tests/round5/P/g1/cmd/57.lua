@@ -1,0 +1,1 @@
+card('Forced March') pick(1) go()

@@ -1,0 +1,1 @@
+show() card('Call to Arms') p(C.log[#C.log-3], C.log[#C.log-2], C.log[#C.log-1], C.log[#C.log])

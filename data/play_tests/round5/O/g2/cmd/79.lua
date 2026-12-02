@@ -1,0 +1,1 @@
+for _,d in ipairs({{7.2,8.4},{7.0,8.6},{7.5,8.0},{6.9,8.9}}) do p(d[1],d[2],C.ser(Movement.validate_charge_destination('deployed_virtahn_battlecaster_4','deployed_epher,_the_setting_sun_1',{d[1],1.1,d[2]}))) end p(C.ser(State.players.player2.hand))

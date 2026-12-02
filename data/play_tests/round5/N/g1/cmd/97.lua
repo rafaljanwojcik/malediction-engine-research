@@ -1,0 +1,1 @@
+if mv(7.3,1.0) then send({action='spell', card_name='Rites of Might'}) end

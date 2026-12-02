@@ -1,0 +1,1 @@
+for _,n in ipairs({'Akhenzan Shieldmage','Virtahn Battlecaster','Resonant Guard','Death Undone','Rewrite Destiny','Liastrum Stride','Warden\039s Lancer','Londriel'}) do card(n) end

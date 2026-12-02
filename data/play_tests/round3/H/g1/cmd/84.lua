@@ -1,0 +1,1 @@
+mv(-8.3,5.5) fin() act_('knight_of_astaris_6')

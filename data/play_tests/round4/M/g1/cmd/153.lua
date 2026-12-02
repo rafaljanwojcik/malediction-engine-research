@@ -1,0 +1,1 @@
+act_('prowler_4') go() C.buf={} mv(4.0,6.5) C.buf={} mv(7.45,2.75) C.buf={} send({action='spell', card_name='Corpse Explosion'}) go() C.buf={} send({target_id='deployed_duskwood_prowler_4'}) go() show()

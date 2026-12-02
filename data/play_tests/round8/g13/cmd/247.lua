@@ -1,0 +1,1 @@
+sk('Shield Wall') card([[Guardian's Aegis]]) card('Reversion')

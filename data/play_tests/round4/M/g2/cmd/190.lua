@@ -1,0 +1,1 @@
+act_('mauler_14') go() dec() go() C.buf={} ans()

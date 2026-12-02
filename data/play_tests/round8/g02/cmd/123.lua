@@ -1,0 +1,1 @@
+send({destination={7.86,1.1,3.868}}) fin() go()

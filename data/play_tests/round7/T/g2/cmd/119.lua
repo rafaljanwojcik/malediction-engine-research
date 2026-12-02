@@ -1,0 +1,1 @@
+local ok,r=pcall(Movement.validate_move,'deployed_momentum_weaver_8',{13.3,1.1,-2.6}) p(C.ser(r)) local ok2,r2=pcall(Movement.validate_move,'deployed_momentum_weaver_8',{12.5,1.1,-3.2}) p(C.ser(r2))

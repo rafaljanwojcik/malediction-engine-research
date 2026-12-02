@@ -1,0 +1,1 @@
+local c=CARD_DB["Rogarth, the Breaker"] p(c.echo_cost) p(CARD_DB["Astaris Battlemaster"].echo_cost) act_("disgraced_kinship_16") C.buf={} send({action="skill", skill_name="Onslaught"}) ans()

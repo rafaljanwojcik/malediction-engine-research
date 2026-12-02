@@ -1,0 +1,1 @@
+send({distract=false}) go() p(ans()) show()

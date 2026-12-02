@@ -1,0 +1,1 @@
+card('Amblis Transposition') p(State.players.player2.echo)

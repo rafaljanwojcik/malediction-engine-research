@@ -1,0 +1,1 @@
+act_('artillerist_15') C.buf={} atk('epher') go()

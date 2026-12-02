@@ -1,0 +1,1 @@
+local ids={'deployed_duskwood_prowler_2','deployed_duskwood_prowler_7','deployed_vorendal,_the_dreadheart_1'} local ts={'deployed_kar-mamok_5','deployed_woe-caster_shaman_6',(U('uncaged'))} for _,s in ipairs(ids) do for _,t in ipairs(ts) do local ok,r=pcall(Movement.validate_charge,s,t) p(s,t,ok and (r and (tostring(r.valid)..' '..tostring(r.reason))) or tostring(r)) end end

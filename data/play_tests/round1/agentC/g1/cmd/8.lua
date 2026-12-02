@@ -1,0 +1,1 @@
+sk('Curse') sk('Necromancy') sk('Flying') sk('Clumsy') sk('Heal') sk('Regeneration') p(C.ser(State.players.player1.legacy)) p(C.ser(State.players.player2.legacy))

@@ -1,0 +1,1 @@
+sk('Pinpoint') sk('Shield Wall') sk('Berserk') pick(1)

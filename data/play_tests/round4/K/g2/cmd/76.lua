@@ -1,0 +1,1 @@
+send({action='spell', card_name='Adrenaline Rush'}) send({target_id='deployed_bloodfeast_raptor_11'}) ans()

@@ -1,0 +1,1 @@
+local v='deployed_stitched_corpse_12' for _,t in ipairs({'deployed_uncaged_experiment_6','deployed_kar-mamok_7'}) do p(t, C.ser(Movement.validate_charge(v,t)), C.ser({Movement.charge_door_landing(v,t)})) end

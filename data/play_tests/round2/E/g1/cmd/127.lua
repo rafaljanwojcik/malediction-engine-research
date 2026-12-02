@@ -1,0 +1,1 @@
+p(Movement.base_radius_of(State.units['deployed_thundersteps_1']), Movement.base_radius_of(State.units['deployed_herald_of_salvation_16']), Movement.base_radius_of(State.units['deployed_warfront_commander_5'])) p(Movement.rim_distance_position('deployed_herald_of_salvation_16',{x=4,y=1,z=0.9}, 0.5))

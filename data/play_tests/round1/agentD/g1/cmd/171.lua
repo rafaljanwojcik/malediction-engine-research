@@ -1,0 +1,1 @@
+LOS('vorendal',2.1,0.3,'shade_11') LOS('vorendal',2.1,0.3,'fleshripper') LOS('dead-at-arms_7',1.4,-1.4,'shade_11') D('vorendal','shade_11')

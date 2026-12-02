@@ -1,0 +1,1 @@
+send({targets={'deployed_umberland_shade_4','deployed_deadeye_archer_3'}}) atk('umberland_shade_4') go() show()

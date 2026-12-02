@@ -1,0 +1,1 @@
+p(C.ser({Endgame.can_claim_relic('deployed_knight_of_astaris_7','husk_5')})) p(C.ser({Endgame.can_claim_relic('deployed_herald_of_salvation_15','husk_5')}))

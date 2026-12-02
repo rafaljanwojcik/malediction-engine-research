@@ -1,0 +1,1 @@
+if mv(10.5,-10.8) then pl('Pray') end

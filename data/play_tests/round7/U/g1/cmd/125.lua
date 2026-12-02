@@ -1,0 +1,1 @@
+mv(-12.4,2.0) go() atk('twinblades_skirmisher_4') go()

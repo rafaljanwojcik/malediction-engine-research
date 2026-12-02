@@ -1,0 +1,1 @@
+card('Conclave Artillerist') card('Bloodfrenzy Berserker') sk('Pray') sk('Heal') pick(1)

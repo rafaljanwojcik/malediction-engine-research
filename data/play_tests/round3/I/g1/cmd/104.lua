@@ -1,0 +1,1 @@
+hold('tarok_beast_14') go() hold('boneclaw_raider_6') go() hold('boneclaw_raider_11') go() hold('primal_totem_7') go()

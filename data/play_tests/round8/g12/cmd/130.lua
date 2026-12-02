@@ -1,0 +1,1 @@
+card([[Caldera's Fist]]) sk([[Caldera's Fist]]) sk('Accuracy') sk('Rend')

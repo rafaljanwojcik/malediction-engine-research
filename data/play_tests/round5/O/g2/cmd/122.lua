@@ -1,0 +1,1 @@
+mv(0.2,-0.5) C.buf={} fin() go() act_('shieldmage') C.buf={} R(5,4,5,0.5)

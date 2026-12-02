@@ -1,0 +1,1 @@
+for i=#C.log-8,#C.log do p(C.log[i]) end p(State.players.player1.mastery, State.players.player2.mastery) p(State.units['deployed_stitched_corpse_12'] and 'alive' or 'dead')

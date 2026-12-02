@@ -1,0 +1,1 @@
+act_("warden's_lancer_3") send({action='charge', destination={-11.16,1.1,8.15}}) go()

@@ -1,0 +1,1 @@
+act_("nariev") mv(10.5,10.0) atk("lancer_5") fin() go()

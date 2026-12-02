@@ -1,0 +1,1 @@
+p(C.ser(State.units['deployed_woe-caster_shaman_6'].position)) try({{-9.1,-8.4},{-8.3,-8.2},{-7.6,-7.2},{-7.8,-7.9},{-8.6,-8.5},{-9.6,-8.5}})

@@ -1,0 +1,1 @@
+atk('corpse') go() atk('dead-at-arms_15') go() show()

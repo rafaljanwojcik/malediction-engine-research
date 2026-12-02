@@ -1,0 +1,1 @@
+pick(1) atk('scholar_10')

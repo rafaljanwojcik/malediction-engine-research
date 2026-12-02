@@ -1,0 +1,1 @@
+pick(2) C.buf={} pl('Priest') C.buf={} pl('done staging')

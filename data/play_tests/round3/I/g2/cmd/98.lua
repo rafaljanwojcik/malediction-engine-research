@@ -1,0 +1,1 @@
+act_('stitched_corpse_3') go() send({action='spell', card_name='Brutal Outburst'}) go() send({target_id='deployed_armored_revenant_7'}) go()

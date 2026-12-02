@@ -1,0 +1,1 @@
+for _,n in ipairs({'Warding Insight','Relentless Surge','Unstoppable Rush','Runefold Acquisition','Hammerhaft\'s Heritage','Andravon\'s Protection'}) do sk(n) end p(State.players.player1.legacy, State.players.player2.legacy)

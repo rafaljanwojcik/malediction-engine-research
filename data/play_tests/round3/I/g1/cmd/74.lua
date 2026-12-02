@@ -1,0 +1,1 @@
+p(card('Cabra Mauler')) p(card('Tarok Beast')) p(card('Woe-Caster Shaman')) send({card_name='Cabra Mauler'}) go() send({card_name='Tarok Beast'}) go() pick(1) go()

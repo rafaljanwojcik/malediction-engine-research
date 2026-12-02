@@ -1,0 +1,1 @@
+for _,d in ipairs({{2.5,4.0},{2,3.8},{3,4.2},{1.8,3.2}}) do local ok,r,r2=pcall(Movement.validate_charge_destination,'deployed_dead-at-arms_1','deployed_woe-caster_shaman_12',{d[1],1.1,d[2]}) p(d[1],d[2],ok,C.ser(r),C.ser(r2)) end

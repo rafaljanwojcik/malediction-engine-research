@@ -1,0 +1,1 @@
+pl('activate deployed_citadel') send({action='spell', card_name='Answer the Call'}) ans()

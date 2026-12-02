@@ -1,0 +1,1 @@
+pick(1) go() for _,n in ipairs({'Everkeep Reliquary','Ring of Time'}) do card(n) for _,s in ipairs(CARD_DB[n].skills or {}) do sk(s.name) end end

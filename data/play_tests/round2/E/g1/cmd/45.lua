@@ -1,0 +1,1 @@
+pick(1) pl('Revenant') pl('done') ans()

@@ -1,0 +1,1 @@
+act_('twinblades') send({action='spell',card_name='Endless Rage'}) ans()

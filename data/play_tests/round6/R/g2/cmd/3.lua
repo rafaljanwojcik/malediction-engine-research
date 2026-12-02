@@ -1,0 +1,1 @@
+card('Londriel, Spellwarden') for k,v in pairs(CARD_DB) do if v.card_type=='seeker' then p(k) end end sk('Spell Strike') sk('Heal') sk('Pray')

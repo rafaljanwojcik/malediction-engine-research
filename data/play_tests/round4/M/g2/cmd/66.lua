@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} act_('thundersteps') go() dec() go() C.buf={} atk('revenant') go()

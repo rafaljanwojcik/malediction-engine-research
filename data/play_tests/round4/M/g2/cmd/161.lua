@@ -1,0 +1,1 @@
+local a=State.current_activation.unit_id p(C.ser(State.units[a].position)) for _,tg in ipairs({'deployed_knight_of_astaris_4','deployed_herald_of_salvation_12'}) do local ok,x,y=pcall(Movement.charge_door_landing,a,tg) p(tg,C.ser(x),C.ser(y)) end local ok,r=pcall(Movement.validate_move,a,{-3.5,1.1,-2}) p(C.ser(r))

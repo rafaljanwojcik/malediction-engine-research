@@ -1,0 +1,1 @@
+equip('Great Shield','deployed_armored_revenant_5') go()

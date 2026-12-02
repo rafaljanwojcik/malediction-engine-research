@@ -1,0 +1,1 @@
+pick(1) go() atk('paxos_gorehorn_8') go()

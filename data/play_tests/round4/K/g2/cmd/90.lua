@@ -1,0 +1,1 @@
+pick(5) atk('fleshripper_12') go() fin() go() show()

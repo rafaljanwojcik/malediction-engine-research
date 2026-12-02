@@ -1,0 +1,1 @@
+local _,c=U("stitched_corpse_12") p(c.health) grid(-10,-6,11,14,0.5,"husk_5")

@@ -1,0 +1,1 @@
+local v='deployed_dead-at-arms_1' local t='deployed_reckless_researcher_15' for _,q in ipairs({{-7.4,0.6},{-8.2,0.2},{-9.4,0.6},{-9.6,1.4},{-8.6,3.2},{-8.2,3.4}}) do p(q[1],q[2],C.ser(Movement.validate_charge_destination(v,t,{q[1],1.1,q[2]})), dist({q[1],1,q[2]},'vorendal,_the_dreadheart_3')) end

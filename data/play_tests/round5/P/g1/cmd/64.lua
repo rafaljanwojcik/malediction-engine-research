@@ -1,0 +1,1 @@
+local uid='deployed_dead-at-arms_2' for _,q in ipairs({{-7.3,2.7},{-7.0,2.4},{-6.6,2.4},{-7.5,2.2},{-8,2.4}}) do local ok,r=pcall(Movement.validate_move,uid,{q[1],1.1,q[2]}) p(q[1],q[2],r and r.valid, r and r.reason, dist({q[1],1.1,q[2]},'paxos_gorehorn_14')) end p(C.ser(Engagement and Engagement.RADIUS)) local _,u=U('paxos_gorehorn_14') p(u.health)

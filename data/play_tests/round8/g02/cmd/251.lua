@@ -1,0 +1,1 @@
+act_('knight_of_astaris_6') send({action='spell', card_name='Enforce Balance'}) go()

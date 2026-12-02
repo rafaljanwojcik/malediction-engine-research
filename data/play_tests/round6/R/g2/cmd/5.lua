@@ -1,0 +1,1 @@
+sk('Death\'s Whisper') pick(1) go() ans()

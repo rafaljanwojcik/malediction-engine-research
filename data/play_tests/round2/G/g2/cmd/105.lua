@@ -1,0 +1,1 @@
+pick(2) p(C.ser(State.players.player1.hand)) fin() 

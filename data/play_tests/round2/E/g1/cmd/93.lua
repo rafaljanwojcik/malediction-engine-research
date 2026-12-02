@@ -1,0 +1,1 @@
+act_('armored_revenant_13') atk('primal_totem_14') go() ans()

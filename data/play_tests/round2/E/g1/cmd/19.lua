@@ -1,0 +1,1 @@
+act_('priest') mv(-8.6,-11.6) send({action='skill',skill_name='Pray'}) go() show()

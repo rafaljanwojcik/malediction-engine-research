@@ -1,0 +1,1 @@
+mv(-5.6,2.1) atk('deadeye_archer_3') p(ans())

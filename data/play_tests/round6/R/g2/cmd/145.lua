@@ -1,0 +1,1 @@
+pick(1) go() pick(1) act_('conclave_artillerist_6') ans()

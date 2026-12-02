@@ -1,0 +1,1 @@
+local v='deployed_vorendal,_the_dreadheart_3' local t='deployed_paxos_gorehorn_14' p(C.ser(Movement.validate_charge(v,t))) p(C.ser(Movement.charge_landing_point(v,t)))

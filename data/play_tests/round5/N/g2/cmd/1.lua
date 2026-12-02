@@ -1,0 +1,1 @@
+go() show(true) card('Ingor') card('Morrida') p(State.players.player2.seeker_card, State.players.player2.legacy_card, State.players.player1.seeker_card, State.players.player1.legacy_card)

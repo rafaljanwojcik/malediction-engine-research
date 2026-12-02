@@ -1,0 +1,1 @@
+card('Twin Flames') pick(1) go() show()

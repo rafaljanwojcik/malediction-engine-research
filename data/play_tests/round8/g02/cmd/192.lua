@@ -1,0 +1,1 @@
+p(card('Rites of Might')) p(card('Shield of Andravos'))

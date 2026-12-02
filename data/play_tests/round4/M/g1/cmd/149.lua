@@ -1,0 +1,1 @@
+act_('dead-at-arms_17') go() C.buf={} mv(7.4,3.4) C.buf={} mv(6.35,-1.25) go() p(C.ser(State.units['deployed_dead-at-arms_17'].position))

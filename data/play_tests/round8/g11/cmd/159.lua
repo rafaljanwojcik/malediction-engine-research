@@ -1,0 +1,1 @@
+send({action='skill', skill_name='Spirit Master'})

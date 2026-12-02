@@ -1,0 +1,1 @@
+pick(4) go() local _,u=U('citadel_crossbowman_8') p('X8', u and u.health)

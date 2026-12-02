@@ -1,0 +1,1 @@
+local id=State.current_activation.unit_id p(ser and 1) local _,t=U("tragedy") p(t.position.x, t.position.z) grid(-11,-8,-8,-5,0.25,"cabra_mauler_13")

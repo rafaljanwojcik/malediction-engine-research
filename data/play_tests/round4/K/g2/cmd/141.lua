@@ -1,0 +1,1 @@
+mv(-10.2,1.6) p(C.ser({Endgame.can_claim_relic('deployed_boneclaw_raider_18','husk_5')})) fin() go() show()

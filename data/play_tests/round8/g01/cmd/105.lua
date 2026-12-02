@@ -1,0 +1,1 @@
+act_('primal_totem') pick(1) pick(1) pick(1) show()

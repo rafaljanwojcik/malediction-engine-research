@@ -1,0 +1,1 @@
+pick(2) C.buf={} p(State.units['deployed_astaris_battlemaster_9'].stats.spd) try({{-4.9,2.3},{-4.6,2.2},{-5.2,2.3},{-3.9,2.1}})

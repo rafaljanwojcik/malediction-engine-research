@@ -1,0 +1,1 @@
+for _,id in ipairs({"deployed_knight_of_astaris_8","deployed_knight_of_astaris_9","deployed_herald_of_salvation_15"}) do local u=State.units[id] p(id,u.health,C.ser(u.position), Movement.base_radius_of and Movement.base_radius_of(u)) end for i=#C.log-40,#C.log-15 do p(C.log[i]) end

@@ -1,0 +1,1 @@
+try({{2.17,-8.02},{2.15,-8.0}}) p(Placement and Placement.HUSK_BASE_RADIUS) p(Movement.base_radius_of(State.husks.husk_1))

@@ -1,0 +1,1 @@
+sk('Noxious Fumes') sk('Decaying') sk('Bestow Regeneration') pick(1) C.buf={} ans()

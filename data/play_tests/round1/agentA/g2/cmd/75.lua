@@ -1,0 +1,1 @@
+p(Placement.HUSK_BASE_RADIUS, Config.HUSK_CLAIM_RANGE) local id=U('gargoyle_8') p(id, Bridge.get_base_radius(State.units[id].guid), Movement.is_within_position(id,{0,0,0},Config.HUSK_CLAIM_RANGE,Placement.HUSK_BASE_RADIUS), Movement.is_within_position('deployed_truestone_exemplar_10',{0,0,0},Config.HUSK_CLAIM_RANGE,Placement.HUSK_BASE_RADIUS))

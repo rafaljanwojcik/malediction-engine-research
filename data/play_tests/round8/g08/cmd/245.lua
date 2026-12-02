@@ -1,0 +1,1 @@
+send({action='charge', destination={8.9,1.1,-0.4}, target_id='deployed_bloodfrenzy_berserker_19'})

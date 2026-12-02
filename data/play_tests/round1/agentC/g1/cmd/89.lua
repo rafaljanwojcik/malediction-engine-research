@@ -1,0 +1,1 @@
+show() card('Entrap the Mind')

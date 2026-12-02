@@ -1,0 +1,1 @@
+card('Boneclaw Raider') pl('Boneclaw') pl('Tarok') pl('done staging') p(ans())

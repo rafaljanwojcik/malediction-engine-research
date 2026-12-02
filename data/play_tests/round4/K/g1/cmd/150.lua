@@ -1,0 +1,1 @@
+for i=1,10 do if C.pending and C.pending.decision.type=='action_select_unit' then C.buf={} pick(1) dec() fin() go() end end show()

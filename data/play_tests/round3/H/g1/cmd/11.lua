@@ -1,0 +1,1 @@
+pick(1) go() p(sk('Pray')) p(sk('Battle Cry')) p(card('Enforce Balance'))

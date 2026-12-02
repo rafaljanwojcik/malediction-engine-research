@@ -1,0 +1,1 @@
+local a=State.current_activation.unit_id local okh,h=pcall(Bot.hazard_cost,a,State.units[a].position,nil,{-9.25,1.1,-4.5}) p('haz',h) send({action='charge', destination={-9.25,1.1,-4.5}}) go()

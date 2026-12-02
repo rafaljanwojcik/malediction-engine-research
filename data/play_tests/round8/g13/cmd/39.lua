@@ -1,0 +1,1 @@
+for k,v in pairs(State.terrain or {}) do p(k, type(v)=='table' and (v.name or '')..' '..tostring(v.x)..','..tostring(v.z)..' '..tostring(v.size)) end

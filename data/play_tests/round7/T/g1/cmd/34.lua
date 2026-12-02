@@ -1,0 +1,1 @@
+act_('priest') pl('Pray') p(State.players.player1.echo) try({{-5,-8.8},{-4.5,-8.5},{-5.5,-9}})

@@ -1,0 +1,1 @@
+local pos=State.units['deployed_tarok_beast_17'].position p(pos[1],pos[3]) local q=Movement.validate_charge_destination('deployed_tarok_beast_17','deployed_dead-at-arms_1',{pos[1],1.1,pos[3]}) for k,v in pairs(q) do p(k,tostring(v)) end

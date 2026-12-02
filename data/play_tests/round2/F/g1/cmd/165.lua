@@ -1,0 +1,1 @@
+atk('herald_of_salvation_22') fin() go() show()

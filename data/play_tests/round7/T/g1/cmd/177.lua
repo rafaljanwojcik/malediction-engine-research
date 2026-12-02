@@ -1,0 +1,1 @@
+pick(1) fin() go() act_('knight_of_astaris_8') try({{6.5,-4.5},{6,-4}})

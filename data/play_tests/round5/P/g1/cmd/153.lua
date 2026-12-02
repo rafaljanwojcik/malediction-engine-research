@@ -1,0 +1,1 @@
+card('Dark Bindings') pick(1) go()

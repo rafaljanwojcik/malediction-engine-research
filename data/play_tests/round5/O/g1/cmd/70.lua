@@ -1,0 +1,1 @@
+pick(1) C.buf={} fin() C.buf={} act_('shieldmage') C.buf={} R(-12,-1,6)

@@ -1,0 +1,1 @@
+p(Bridge.get_base_radius('husk05'), Bridge.get_base_radius(State.husks.husk_5.guid)) pick(1) go() ans()

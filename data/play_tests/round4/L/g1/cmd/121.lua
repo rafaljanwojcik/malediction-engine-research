@@ -1,0 +1,1 @@
+mv(6.0,7.3) C.buf={} fin() C.buf={} act_('primal_totem_4') C.buf={} pl('Pray') C.buf={} fin()

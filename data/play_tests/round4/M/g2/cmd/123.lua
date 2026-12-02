@@ -1,0 +1,1 @@
+card('Unstoppable Rush') pick(1) go()

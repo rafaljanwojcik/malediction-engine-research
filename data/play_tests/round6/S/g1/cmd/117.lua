@@ -1,0 +1,1 @@
+atk("knight_of_astaris_8")

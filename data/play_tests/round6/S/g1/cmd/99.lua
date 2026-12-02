@@ -1,0 +1,1 @@
+for _,q in ipairs({{5.0,-5.2},{5.2,-4.6},{4.8,-3.0},{5.3,-3.9},{8.0,-1.0}}) do p(q[1],q[2],C.ser(Movement.validate_move("deployed_dead-at-arms_2",{q[1],1.1,q[2]}))) end

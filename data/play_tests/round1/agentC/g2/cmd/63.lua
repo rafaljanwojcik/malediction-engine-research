@@ -1,0 +1,1 @@
+mv(1.7,0.5,true) C.buf={} p(State.units.deployed_boneclaw_raider_12.health) ans()

@@ -1,0 +1,1 @@
+send({action='skill', skill_name='Onslaught'}) C.buf={} send({targets={'deployed_thrice_murdered_16','deployed_thrice_murdered_16','deployed_thrice_murdered_16'}}) go() show()

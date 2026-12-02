@@ -1,0 +1,1 @@
+local _,m=U("countess") p("before", m.health) pick(1) local _,m2=U("countess") p("after", m2 and m2.health) ans()

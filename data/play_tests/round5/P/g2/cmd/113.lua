@@ -1,0 +1,1 @@
+for _,v in ipairs({'deployed_bloodfrenzy_berserker_2','deployed_tarok_beast_19','deployed_tarok_beast_3','deployed_thundersteps_4','deployed_tarok_beast_13'}) do for _,t in ipairs({'deployed_herald_of_salvation_12','deployed_citadel_crossbowman_8'}) do p(v,t,C.ser(Movement.validate_charge(v,t).valid), C.ser({Movement.charge_door_landing(v,t)})) end end

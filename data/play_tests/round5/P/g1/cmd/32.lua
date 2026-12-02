@@ -1,0 +1,1 @@
+reachable('kar-mamok') reachable('paxos') card('Paxos Gorehorn') card('Goredrinker Axe')

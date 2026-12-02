@@ -1,0 +1,1 @@
+mv(-13.8,-2.5) C.buf={} p(Bridge.get_base_radius(State.units['deployed_paxos_gorehorn_6'].guid)) try({{-13.7,-1.2},{-13.0,-1.0},{-12.6,-0.4}})

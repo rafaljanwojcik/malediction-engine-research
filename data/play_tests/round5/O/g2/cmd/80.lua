@@ -1,0 +1,1 @@
+local ok={} for a=0,31 do local an=a*math.pi/16 for _,r in ipairs({2.1,2.6}) do local x,z=8.7+r*math.cos(an),9.7+r*math.sin(an) local v=Movement.validate_charge_destination('deployed_virtahn_battlecaster_4','deployed_epher,_the_setting_sun_1',{x,1.1,z}) if v.valid then ok[#ok+1]=string.format('(%.2f,%.2f)',x,z) end end end p(table.concat(ok,' '))

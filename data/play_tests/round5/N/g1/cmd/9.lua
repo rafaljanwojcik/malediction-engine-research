@@ -1,0 +1,1 @@
+card('Winged Sandals') sk('Wild Strike') sk('Knockback') sk('Protection') sk('Pray') sk('Ranged Expert') sk('Reload') pick(1) pick(1) pick(1) 

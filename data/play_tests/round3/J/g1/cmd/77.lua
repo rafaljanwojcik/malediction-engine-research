@@ -1,0 +1,1 @@
+act_('spellbound_devourer_10') chg('dead-at-arms_14') ans()

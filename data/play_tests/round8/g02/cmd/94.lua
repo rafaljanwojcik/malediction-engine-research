@@ -1,0 +1,1 @@
+pl('I go first') act_('valcarist') pl('skill Pray') show()

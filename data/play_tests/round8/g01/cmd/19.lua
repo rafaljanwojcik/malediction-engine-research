@@ -1,0 +1,1 @@
+card('Tarok Beast') card('Cabra Mauler') card('Retribution') sk('Swarm') sk('Knockback') sk('Persist') sk('Phasing') sk('Deadly Shot') card('Disembody')

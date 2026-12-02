@@ -1,0 +1,1 @@
+card('Auric Evenhand') card('Liena, Who Dreams') pick(1) go() show()

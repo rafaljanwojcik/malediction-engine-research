@@ -1,0 +1,1 @@
+try({{3.2,-5.4},{2.5,-5.5},{2.0,-6.0}}) for _,q in ipairs({{3.2,-5.4},{2.5,-5.5},{2.0,-6.0}}) do p(q[1],q[2], Movement.has_los_to_base and C.ser({pcall(Movement.has_los_to_base,{x=q[1],y=1.1,z=q[2]},{x=-5.395,y=1.1,z=-6.244},0.75)})) end

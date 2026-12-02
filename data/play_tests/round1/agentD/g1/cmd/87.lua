@@ -1,0 +1,1 @@
+pl('archer_14') C.buf={} atk('corpse_13') C.buf={} show() ans()

@@ -1,0 +1,1 @@
+sk('Devastate') sk('Berserk') sk('Counterattack') sk('Cleave') sk('Dash') sk('Nimble') sk('Riposte') sk('Knockback')

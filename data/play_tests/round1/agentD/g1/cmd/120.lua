@@ -1,0 +1,1 @@
+mv(-8.4,13.7) C.buf={} fin() go() sk('Energy Drain') show()

@@ -1,0 +1,1 @@
+mv(5.5,3.5) send({action="skill", skill_name="Bombardment"}) send({target_id="deployed_valcarist_priest_16"})

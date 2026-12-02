@@ -1,0 +1,1 @@
+pick(2) send({position={-10.468,1.1,-12.887}, staged_idx=1}) send({position={-12.3,1.1,-10.9}, staged_idx=1}) go() p(ans()) show()

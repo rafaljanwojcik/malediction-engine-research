@@ -1,0 +1,1 @@
+p(C.ser(Endgame._find_valid_claims('player2'))) act_('londriel') C.buf={} R(-14,0,6)

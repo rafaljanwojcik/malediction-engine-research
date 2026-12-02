@@ -1,0 +1,1 @@
+act_('fleshripper') send({action='charge', destination={-7.36,1.1,2.4}}) go()

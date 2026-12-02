@@ -1,0 +1,1 @@
+pick(3) go() pick(1) go()

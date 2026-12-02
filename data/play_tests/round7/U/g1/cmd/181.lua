@@ -1,0 +1,1 @@
+act_('valcarist') gsearch(-10,2,-8,3,0.5,{'primal_totem_15'})

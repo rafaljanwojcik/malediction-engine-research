@@ -1,0 +1,1 @@
+fin() card('Muq\'Tovor, Bodybreaker') sk('Wild Strike') go() ans()

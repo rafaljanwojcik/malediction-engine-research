@@ -1,0 +1,1 @@
+pick(1) go() show() p(C.ser(State.deployment_zones or State.zones))

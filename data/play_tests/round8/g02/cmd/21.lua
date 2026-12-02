@@ -1,0 +1,1 @@
+pick(1) mv(11.6,-8.2) fin() go() show() ans()

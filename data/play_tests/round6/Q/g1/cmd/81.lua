@@ -1,0 +1,1 @@
+fin() C.buf={} act_("sigrith") C.buf={} grid(-12,-9,-1,3,0.5,"fleshripper_1")

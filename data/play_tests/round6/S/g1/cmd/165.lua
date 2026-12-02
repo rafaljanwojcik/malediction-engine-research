@@ -1,0 +1,1 @@
+p(State.units["deployed_citadel_crossbowman_13"].health) scan("deadeye_archer_10","citadel_crossbowman_13","ranged",7,-1,4,0.5) p("--") scan("deadeye_archer_10","knight_of_astaris_17","ranged",7,-1,4,0.5)

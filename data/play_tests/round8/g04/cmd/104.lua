@@ -1,0 +1,1 @@
+local t=Terrain.get_terrain_at('deployed_truestone_exemplar_12') p(t and #t, t and t[1] and t[1].card_name) p(Terrain.get_terrain_with_skill('deployed_truestone_exemplar_12','Boosting') and 'boost' or 'no') p(Movement.get_speed and Movement.get_speed('deployed_truestone_exemplar_12'))

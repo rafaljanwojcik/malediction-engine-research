@@ -1,0 +1,1 @@
+reachable('raider_11') local uid=State.current_activation.unit_id p(C.ser(State.units[uid].position)) local r=Movement.validate_move(uid,{-9.95,1.1,1.0}) p(C.ser(r))

@@ -1,0 +1,1 @@
+act_('gateway') p(try({{-6.9,0.9},{-7.0,1.1},{-6.8,1.3},{-7.2,1.6}})) for _,pt in ipairs({{-6.9,0.9},{-7.0,1.1},{-6.8,1.3},{-7.2,1.6}}) do shot('gateway','primal_totem_15',pt[1],pt[2],'melee') end

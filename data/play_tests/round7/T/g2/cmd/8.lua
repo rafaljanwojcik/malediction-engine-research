@@ -1,0 +1,1 @@
+pick(1) send({card_name='Momentum Weaver'}) pl('Gargoyle') pl('Gargoyle') pl('Bahig') p(State.players.player2.echo)

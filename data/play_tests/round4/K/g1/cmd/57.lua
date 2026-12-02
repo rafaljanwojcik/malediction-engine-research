@@ -1,0 +1,1 @@
+pick(1) act_('sigrith') send({action='skill', skill_name='Smite'}) ans()

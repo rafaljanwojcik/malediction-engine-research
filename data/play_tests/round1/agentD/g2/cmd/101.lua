@@ -1,0 +1,1 @@
+local r=Endgame.can_claim_relic('deployed_nariev,_master_of_the_grotesque_5','husk_5') for k,v in pairs(r) do p(k,tostring(v)) end

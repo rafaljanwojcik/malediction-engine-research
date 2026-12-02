@@ -1,0 +1,1 @@
+send('decline') mv(12.5,-12) mv(14,-14) fin() go()

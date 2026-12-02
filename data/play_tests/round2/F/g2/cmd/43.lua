@@ -1,0 +1,1 @@
+card([[Echo of Sarstan]]) send('Deadly Bargain') go() p(ans())

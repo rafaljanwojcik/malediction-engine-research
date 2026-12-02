@@ -1,0 +1,1 @@
+card('Sigrith') card('Warfront Commander') card('Valcarist Priest') card('Answer the Call') card('Healing Light') card('Great Shield') card('Thundersteps')

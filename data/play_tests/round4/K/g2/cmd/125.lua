@@ -1,0 +1,1 @@
+card('Soulwhisperer') card('Boneclaw Raider') pick(1) pl('Soulwhisperer') pl('done staging') ans()

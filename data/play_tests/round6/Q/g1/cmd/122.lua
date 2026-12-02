@@ -1,0 +1,1 @@
+card("Ring of Time") card("Boots of Celerity") pick(1) go()

@@ -1,0 +1,1 @@
+act_('berserker_6') C.buf={} ans()

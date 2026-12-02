@@ -1,0 +1,1 @@
+for _,n in ipairs({"twinblades_skirmisher_12","twinblades_skirmisher_4","twinblades_skirmisher_8","disgraced_kinship_15"}) do local _,u=U(n) p(n,u.health) end

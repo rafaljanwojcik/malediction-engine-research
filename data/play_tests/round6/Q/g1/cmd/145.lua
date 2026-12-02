@@ -1,0 +1,1 @@
+fin() C.buf={} act_("citadel_crossbowman_15") C.buf={} spots("countess",8,-8,-2,-5,6,0.5)

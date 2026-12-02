@@ -1,0 +1,1 @@
+mv(4.5,-2.2) atk('battlecaster') go()

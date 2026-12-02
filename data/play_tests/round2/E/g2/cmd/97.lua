@@ -1,0 +1,1 @@
+mv(-4.8,6.9) atk('kar-mamok_1') go() show()

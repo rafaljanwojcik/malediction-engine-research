@@ -1,0 +1,1 @@
+send({target_id='deployed_vorendal,_the_dreadheart_6'}) go() ans() p(Movement.validate_charge('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_devourer_1').reason)

@@ -1,0 +1,1 @@
+local pl=State.players.player2 p(pl.seeker_card, pl.legacy_card) card(pl.seeker_card) card(pl.legacy_card) local d,s={},{} for _,c in ipairs(pl.deck or {}) do local n=type(c)=='table' and (c.name or c.card_name) or tostring(c) if not s[n] then s[n]=true d[#d+1]=n end end p(table.concat(d,', '))

@@ -1,0 +1,1 @@
+mv(-4.3,8.5) atk('dead-at-arms_2') go()

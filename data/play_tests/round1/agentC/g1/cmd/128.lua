@@ -1,0 +1,1 @@
+fin() go() act_('necro') C.buf={} send('decline') C.buf={} try({{13,-13.2},{12.9,-12.9},{10.5,-12.6}})

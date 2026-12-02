@@ -1,0 +1,1 @@
+card('In\'Gor, the Spiritbound') sk('Devastate') sk('Wild Strike') sk('Berserk')

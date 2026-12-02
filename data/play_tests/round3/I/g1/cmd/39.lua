@@ -1,0 +1,1 @@
+mv(6.3,-0.3) go() atk('paxos_gorehorn_8') go()

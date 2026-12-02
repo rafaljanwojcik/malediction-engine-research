@@ -1,0 +1,1 @@
+local A={11.9,11.1} for x=9.5,14.5,0.25 do for z=8.5,14.5,0.25 do local da=math.sqrt((x-A[1])^2+(z-A[2])^2) if da<=2.45 and da>=1.5 then local ok,r=pcall(Movement.validate_move,'deployed_armored_revenant_12',{x,1.1,z}) if ok and r and r.valid then p(x,z,da,r.path_inches) end end end end

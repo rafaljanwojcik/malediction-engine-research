@@ -1,0 +1,1 @@
+send({card_name='Valcarist Priest'}) pick(1) send({position={-4.6,1.1,-6.4}, staged_idx=1}) go() ans()

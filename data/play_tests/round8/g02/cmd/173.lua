@@ -1,0 +1,1 @@
+pl('activate deployed_knight_of_astaris_16') try({{5.0,8.5},{5.4,8.4},{4.6,8.3}})

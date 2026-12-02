@@ -1,0 +1,1 @@
+p(U('duskwood').stats.spd, Movement.get_stat and Movement.get_stat('deployed_duskwood_prowler_7','spd')) p(StatMods and StatMods.get and StatMods.get('deployed_duskwood_prowler_7','spd'))

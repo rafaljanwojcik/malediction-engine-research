@@ -1,0 +1,1 @@
+send({position={0.9,1.1,-2.6},staged_idx=1}) go() for id,u in pairs(State.units) do if id:find('lancer') then p(id,C.ser(u.position)) end end

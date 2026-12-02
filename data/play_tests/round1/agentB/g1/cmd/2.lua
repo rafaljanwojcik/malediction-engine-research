@@ -1,0 +1,1 @@
+card('Griza') card('Tragedy of the Wronged') card('Dilemma of Fate') card('Rush of Salvation') card('Echo of Sarstan') card('Brighthold Custodian') card('Revalis Penitent') card('Deadly Bargain')

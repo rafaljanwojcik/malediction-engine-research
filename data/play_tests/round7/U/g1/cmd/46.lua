@@ -1,0 +1,1 @@
+shot('conclave','twinblades_skirmisher_4',-2.2,-5.2) shot('conclave','twinblades_skirmisher_4',-2.6,-4.7) shot('conclave','twinblades_skirmisher_5',-2.2,-5.2) shot("warden's_lancer_2",'twinblades_skirmisher_4',-6,0) p(Combat.ranged_eligibility(U("warden's_lancer_2")).rng)

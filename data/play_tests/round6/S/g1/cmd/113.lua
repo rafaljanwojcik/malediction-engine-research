@@ -1,0 +1,1 @@
+scan("dead-at-arms_1","knight_of_astaris_8","ranged",6.3,0,5,0.5)

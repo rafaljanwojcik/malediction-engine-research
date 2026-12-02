@@ -1,0 +1,1 @@
+mv(3,-10.5) try({{7.0,-13.6},{6.8,-13.4},{7.3,-13.9}}) sk('Rend') card('Consume Carcass') card("Muq'Tovor, Bodybreaker")

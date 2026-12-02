@@ -1,0 +1,1 @@
+card('Horned Helmet') card('Truestone Exemplar') card('Astaris Battlemaster') sk('Rally') sk('Mystic Reverberation') sk('Shielded') sk('Pinpoint')

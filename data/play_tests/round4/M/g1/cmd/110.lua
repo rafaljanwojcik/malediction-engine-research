@@ -1,0 +1,1 @@
+show() for _,a in ipairs({'deployed_vorendal,_the_dreadheart_3','deployed_duskwood_prowler_4','deployed_stitched_corpse_9'}) do for _,t in ipairs({'deployed_uncaged_experiment_10','deployed_woe-caster_shaman_13','deployed_kar-mamok_7'}) do local ok,r,r2=pcall(Movement.charge_door_landing,a,t) p(a,t,C.ser(r),C.ser(r2)) end end

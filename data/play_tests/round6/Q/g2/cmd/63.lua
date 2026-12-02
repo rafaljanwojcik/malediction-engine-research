@@ -1,0 +1,1 @@
+equip("Umberland Lantern","disgraced_kinship_15") go()

@@ -1,0 +1,1 @@
+p(C.ser(Movement.validate_move('deployed_londriel,_spellwarden_6',{-1.5,1.1,6.9}))) p(C.ser(LoS and LoS.has_los and LoS.has_los({-1.5,1.1,6.9},'deployed_griza,_lingering_wound_3')))

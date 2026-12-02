@@ -1,0 +1,1 @@
+act_('astaris_battlemaster_14') pl('Onslaught') ans()

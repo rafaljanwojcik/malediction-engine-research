@@ -1,0 +1,1 @@
+card('Unstoppable Rush') card('Hunter''s Sense') p(ans())

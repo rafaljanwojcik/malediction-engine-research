@@ -1,0 +1,1 @@
+for i=1,#C.log do local s=C.log[i] if s:find('Guardian') or s:find('Gateway') then p(i,s) end end

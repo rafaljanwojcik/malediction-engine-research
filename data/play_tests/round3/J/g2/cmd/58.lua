@@ -1,0 +1,1 @@
+card('Rogarth, the Breaker') sk('Dash') sk('Cleave') sk('Devastate') card('Astaris Battlemaster') card('Cabra Mauler') card('Disgraced Kinship')

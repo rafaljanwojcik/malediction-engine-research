@@ -1,0 +1,1 @@
+card('Revalis Penitent') sk('Noxious Fumes') sk('Bestow Regeneration') sk('Decaying')

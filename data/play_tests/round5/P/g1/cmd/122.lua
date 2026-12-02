@@ -1,0 +1,1 @@
+fin() C.buf={} go() C.buf={} act_('disciple_of_anush-vah_10') try({{-8.6,6.6},{-8.3,6.6},{-7.6,6.5}}) p(dist({-8.3,1,6.6},'husk_5'))

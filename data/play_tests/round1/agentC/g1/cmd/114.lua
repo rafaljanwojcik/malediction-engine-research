@@ -1,0 +1,1 @@
+act_('shade_7') C.buf={} send('decline') C.buf={} try({{9.4,-14.3},{9.0,-14.3}})

@@ -1,0 +1,1 @@
+for i=math.max(1,#C.log-40),#C.log do if not C.log[i]:find('OPP',1,true) then p(C.log[i]) end end card('Uncaged Experiment') for _,t in pairs(State.terrain or {}) do end

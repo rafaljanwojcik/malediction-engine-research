@@ -1,0 +1,1 @@
+card('Griza, Lingering Wound') card('Ihreniv') card('Rush of Salvation') card('Tragedy of Greed') card('Brighthold Custodian') card('Tear of Gold') card('Dilemma of Fate') card('Tragedy of the Wronged') card('Umberland Lantern')

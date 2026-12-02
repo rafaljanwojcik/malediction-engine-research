@@ -1,0 +1,1 @@
+for _,n in ipairs({'Trapjaw Chain','Vengeance and Retribution','Fang of the Damned','Spelleater Mask',"Reaper's Edge"}) do card(n) end

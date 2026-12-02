@@ -1,0 +1,1 @@
+pick(1) go() send('decline') go() try({{3.0,6.0},{2.5,5.5}})

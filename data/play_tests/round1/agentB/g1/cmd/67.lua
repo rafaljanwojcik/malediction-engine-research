@@ -1,0 +1,1 @@
+for id,u in pairs(State.units) do p(id, Bridge.get_base_radius(u.guid)) end p(C.game.base_radius_of('Disgraced Kinship'))

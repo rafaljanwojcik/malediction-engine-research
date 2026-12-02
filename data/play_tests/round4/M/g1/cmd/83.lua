@@ -1,0 +1,1 @@
+act_('dead-at') go() C.buf={} ans() local ok,r,r2=pcall(Movement.charge_door_landing,'deployed_dead-at-arms_1','deployed_woe-caster_shaman_12') p(ok,C.ser(r),C.ser(r2))

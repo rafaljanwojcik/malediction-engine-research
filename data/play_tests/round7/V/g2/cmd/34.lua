@@ -1,0 +1,1 @@
+mv(-9.841,8.106) go() p(Movement.base_radius_of('deployed_bloodfrenzy_berserker_6')) try({{-10.5,9.6},{-10.7,10.2},{-11.2,10.6},{-12,11},{-13.2,10.6},{-13.8,9.8}})

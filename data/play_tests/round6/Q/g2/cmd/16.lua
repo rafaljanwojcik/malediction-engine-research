@@ -1,0 +1,1 @@
+card("Tragedy of the Wronged")

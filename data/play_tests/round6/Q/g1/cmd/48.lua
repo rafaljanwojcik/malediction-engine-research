@@ -1,0 +1,1 @@
+card("Armored Revenant") sk("Deadly Shot") sk("Ranged Only") sk("Resistance") sk("Regeneration") sk("Teleport")

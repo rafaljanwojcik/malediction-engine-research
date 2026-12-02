@@ -1,0 +1,1 @@
+act_('sigrith') send({action='skill', skill_name='Smite'}) send({target_id="deployed_muq'tovor,_bodybreaker_14"}) go() show()

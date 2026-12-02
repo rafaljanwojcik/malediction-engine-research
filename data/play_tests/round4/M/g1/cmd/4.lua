@@ -1,0 +1,1 @@
+sk('Aura of Fear') sk('Onslaught') sk('Regeneration') for k,v in pairs(CARD_DB) do if k:find('Liena') or k:find('Vorendal') then p(k) end end pick(1) go() ans()

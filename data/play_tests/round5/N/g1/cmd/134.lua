@@ -1,0 +1,1 @@
+act_('knight') atk('tarok') go()

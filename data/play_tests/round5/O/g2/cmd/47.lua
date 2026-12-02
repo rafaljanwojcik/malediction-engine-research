@@ -1,0 +1,1 @@
+local g=State.units.deployed_gateway_guardian_10 p(C.ser(g.position), Movement.base_radius_of(g), g.guid) local r=Movement.validate_move('deployed_londriel,_spellwarden_3',{-7,1.1,1.1}) p(C.ser(r))

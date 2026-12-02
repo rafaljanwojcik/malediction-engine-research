@@ -1,0 +1,1 @@
+p('husk r', Endgame.husk_radius and Endgame.husk_radius()) for id,u in pairs(State.units) do p(id, Movement.base_radius_of(id)) end p(C.ser(Endgame._find_valid_claims and Endgame._find_valid_claims('player1')))

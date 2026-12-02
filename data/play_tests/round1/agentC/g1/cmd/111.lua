@@ -1,0 +1,1 @@
+atk('berserker_17') C.buf={} atk('berserker_17') C.buf={} fin() go()

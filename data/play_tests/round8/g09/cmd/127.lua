@@ -1,0 +1,1 @@
+for _,q in ipairs({{7.4,-11.0},{4.6,-8.6},{4.0,-9.0},{3.5,-8.0},{5.0,-8.2},{1.6,-7.4}}) do p(q[1],q[2]) los(q,'weaver',true,0.59) los(q,[[spellbound_bahig'udjin_5]],true,0.59) los(q,'scholar',true,0.59) end

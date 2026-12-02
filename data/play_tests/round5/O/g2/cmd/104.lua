@@ -1,0 +1,1 @@
+mv(1.0,2.2) C.buf={} atk('greed') go()

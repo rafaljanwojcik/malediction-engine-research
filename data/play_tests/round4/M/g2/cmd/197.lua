@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} hold('totem') go() C.buf={} ans()

@@ -1,0 +1,1 @@
+for _,n in ipairs({'Mystic Reverberation','Shielded','Call Spellbound','Swap Spellbound','Nimble','Single Minded'}) do sk(n) end p(dist('dead-at-arms_1','husk_2'))

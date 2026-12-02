@@ -1,0 +1,1 @@
+act_('soulwhisperer') hsearch(-7,-3,-4,0,0.5,{'disgraced_kinship_17'})

@@ -1,0 +1,1 @@
+for k,v in pairs(CARD_DB) do if k:find('Thunder') or k:find('Sigrith') then card(k) end end for _,n in ipairs({'Bloodfrenzy Berserker','Retribution','Tarok Beast','Primal Totem','Adrenaline Rush'}) do card(n) end

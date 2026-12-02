@@ -1,0 +1,1 @@
+act_("knight_of_astaris_7") C.buf={} grid(-10,-7,-1,2,0.5,"armored_revenant_11")

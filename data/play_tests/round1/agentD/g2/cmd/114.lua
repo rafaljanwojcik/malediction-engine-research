@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} atk('exemplar') go() show()

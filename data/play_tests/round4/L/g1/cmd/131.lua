@@ -1,0 +1,1 @@
+card('Ring of Vitality') p(C.ser(State.players.player1.deck)) local n=0 for _,c in ipairs(State.players.player1.deck) do p(c) end

@@ -1,0 +1,1 @@
+send('Astaris Battlemaster') go()

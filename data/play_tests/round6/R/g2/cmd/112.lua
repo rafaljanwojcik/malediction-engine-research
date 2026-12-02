@@ -1,0 +1,1 @@
+act_('londriel') atk('bloodfeast') ans()

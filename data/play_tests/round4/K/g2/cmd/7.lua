@@ -1,0 +1,1 @@
+for _,n in ipairs({'Curse','Necromancy','Persist','Swarm','Deadly Shot','Ranged Only'}) do sk(n) end pl("In'Gor") pl('Fleshripper') pl('Spirit Shaman') pl('done staging') ans()

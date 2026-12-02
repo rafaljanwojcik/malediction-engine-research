@@ -1,0 +1,1 @@
+pl('activate deployed_citadel_crossbowman_1281062') atk('epher') go()

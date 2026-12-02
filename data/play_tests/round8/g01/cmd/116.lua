@@ -1,0 +1,1 @@
+card('Guardian\'s Aegis') card('Tempest Scepter') card('Fang of the Damned') sk('Resistance')

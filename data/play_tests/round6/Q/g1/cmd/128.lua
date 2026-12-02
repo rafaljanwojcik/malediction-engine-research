@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_("warfront_commander_18") C.buf={} atk("umberland") ans()

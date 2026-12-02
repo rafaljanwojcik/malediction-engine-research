@@ -1,0 +1,1 @@
+pick(3) atk('shade_3') go()

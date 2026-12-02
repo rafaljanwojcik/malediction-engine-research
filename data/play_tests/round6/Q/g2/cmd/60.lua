@@ -1,0 +1,1 @@
+send("Dilemma of Fate") go() show()

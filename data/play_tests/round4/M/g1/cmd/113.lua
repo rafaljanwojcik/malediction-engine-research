@@ -1,0 +1,1 @@
+ans() local ok,r=pcall(Movement.validate_move,State.current_activation.unit_id,{6,1.1,4}) p(C.ser(r))

@@ -1,0 +1,1 @@
+mv(7.6,4.8) C.buf={} p(C.ser({Endgame.can_claim_relic("deployed_warden's_lancer_16",'husk_5')})) go()

@@ -1,0 +1,1 @@
+send({overwatch=false}) go() p(State.players.player1.mastery, State.players.player2.mastery)

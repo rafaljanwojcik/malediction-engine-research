@@ -1,0 +1,1 @@
+p(mv(4.5,-2.5)) fin() go() C.buf={} act_('berserker') go() dec() go() C.buf={} try({{5,0},{6,-1},{4.5,1}})

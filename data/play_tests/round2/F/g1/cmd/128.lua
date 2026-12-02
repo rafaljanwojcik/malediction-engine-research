@@ -1,0 +1,1 @@
+atk('valcarist_priest_3') fin() go() show()

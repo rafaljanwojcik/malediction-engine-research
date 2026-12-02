@@ -1,0 +1,1 @@
+try({{7.3,-12.6},{5.5,-13},{4.8,-12.8},{3.8,-12.3}}) p(Movement and Movement.base_radius and 1) for k,u in pairs(State.units) do p(k, u.base_size, u.base_radius) end

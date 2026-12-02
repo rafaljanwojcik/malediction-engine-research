@@ -1,0 +1,1 @@
+p(State.units[U("woe-caster_shaman_2")] and State.units[U("woe-caster_shaman_2")].health) p(State.players.player1.mastery, State.players.player2.mastery)

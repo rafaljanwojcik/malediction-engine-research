@@ -1,0 +1,1 @@
+pick(1) go() pl('I go') go() act_('herald_of_salvation_18')

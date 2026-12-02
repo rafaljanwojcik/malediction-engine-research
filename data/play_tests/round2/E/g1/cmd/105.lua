@@ -1,0 +1,1 @@
+pick(1) send({target_id='deployed_valcarist_priest_7'}) pick(3) fin() go() show()

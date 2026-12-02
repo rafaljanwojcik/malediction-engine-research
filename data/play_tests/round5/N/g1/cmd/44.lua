@@ -1,0 +1,1 @@
+send('decline') p(C.pending and C.pending.decision.type)

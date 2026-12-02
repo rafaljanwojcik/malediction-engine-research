@@ -1,0 +1,1 @@
+p(Endgame.husk_radius(State.husks.husk_4), Config.HUSK_CLAIM_RANGE, Movement.get_base_radius and Movement.get_base_radius('deployed_duskwood_prowler_7'))

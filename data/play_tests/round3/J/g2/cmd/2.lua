@@ -1,0 +1,1 @@
+card('Auric Evenhand') card('Twinblades Skirmisher') card('Feral Gauntlets') card('Ring of Vitality') card('Valorous Command') card('Call to Arms') card('Barter') card('Primal Totem')

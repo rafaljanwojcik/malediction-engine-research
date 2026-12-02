@@ -1,0 +1,1 @@
+act_('knight_of_astaris_8') send({action='spell', card_name='Rites of Might'})

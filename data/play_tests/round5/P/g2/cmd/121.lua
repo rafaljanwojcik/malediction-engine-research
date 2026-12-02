@@ -1,0 +1,1 @@
+act_('farsight') dec() ans()

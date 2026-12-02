@@ -1,0 +1,1 @@
+act_('researcher') C.buf={} dec() ans()

@@ -1,0 +1,1 @@
+mv(-6.9,-3.0) send({action='skill',skill_name='Heal'}) ans()

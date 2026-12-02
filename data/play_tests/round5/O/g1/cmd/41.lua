@@ -1,0 +1,1 @@
+p(L(12,-0.3,'auric')) p(C.ser(Combat and Combat.effective_range and Combat.effective_range('deployed_momentum_weaver_4'))) for k,v in pairs(Combat) do if tostring(k):find('range') then p(k) end end

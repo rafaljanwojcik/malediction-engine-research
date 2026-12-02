@@ -1,0 +1,1 @@
+pick(4) C.buf={} pick(1) show() map()

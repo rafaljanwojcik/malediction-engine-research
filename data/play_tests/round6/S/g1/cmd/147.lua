@@ -1,0 +1,1 @@
+p(C.ser(Movement.validate_move(U("dead-at-arms_1"),{7.5,1.1,-0.5}))) p(C.ser(State.units[U("dead-at-arms_1")].stats)) p(C.ser(Movement.validate_move(U("dead-at-arms_1"),{9.0,1.1,0.5})))

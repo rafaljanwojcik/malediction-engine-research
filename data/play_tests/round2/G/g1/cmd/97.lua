@@ -1,0 +1,1 @@
+pick(1) atk('in\039gor')

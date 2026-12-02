@@ -1,0 +1,1 @@
+pick(1) C.buf={} pick(#C.answers) go() show() ans()

@@ -1,0 +1,1 @@
+atk('thrice') go() atk('thrice') go() fin() go() show()

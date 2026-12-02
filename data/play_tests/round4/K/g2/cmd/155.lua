@@ -1,0 +1,1 @@
+p(State.units.deployed_deadeye_archer_3.owner, State.units.deployed_deadeye_archer_3._entrapped_true_owner) p(C.ser(State.current_activation.granted_actions))

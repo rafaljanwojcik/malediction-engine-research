@@ -1,0 +1,1 @@
+pl('Battle Cry') send({target_id='deployed_armored_revenant_5'})

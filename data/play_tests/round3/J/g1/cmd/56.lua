@@ -1,0 +1,1 @@
+fin() act_('spellbound_devourer_10') ans()

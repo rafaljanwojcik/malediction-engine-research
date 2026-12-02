@@ -1,0 +1,1 @@
+pl('Kar-Mamok') C.buf={} pl('Nariev') C.buf={} pl('Paxos') C.buf={} pl('done staging') C.buf={} send({position={-12,1.1,-12}, staged_idx=1}) C.buf={} send({position={-10.3,1.1,-14}, staged_idx=1}) C.buf={} send({position={-14,1.1,-10.3}, staged_idx=1}) C.buf={} go() show() ans()

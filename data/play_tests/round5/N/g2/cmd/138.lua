@@ -1,0 +1,1 @@
+act_('in') atk('shade_15') go()

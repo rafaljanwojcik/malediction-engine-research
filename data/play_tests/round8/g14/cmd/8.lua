@@ -1,0 +1,1 @@
+card([[In'Gor, the Spiritbound]]) sk('Curse') sk('Essence Binder') sk('Pinpoint')

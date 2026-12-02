@@ -1,0 +1,1 @@
+pl('Pray') C.buf={} pl('Pray') go()

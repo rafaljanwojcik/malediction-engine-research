@@ -1,0 +1,1 @@
+mv(5.5,-6.0) C.buf={} mv(12.2,0.95) C.buf={} p(C.ser(Endgame.can_claim_relic('deployed_tarok_beast_6','husk_3'))) fin() go()

@@ -1,0 +1,1 @@
+p(U('knight').health, State.players.player1.echo) mv(-3,-7.5) try({{-1,-8.5},{-0.5,-9},{-1.5,-9}})

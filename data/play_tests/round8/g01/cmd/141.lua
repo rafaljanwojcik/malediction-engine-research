@@ -1,0 +1,1 @@
+local r=Movement.validate_charge('deployed_tarok_beast_17','deployed_dead-at-arms_1') p(r.valid,r.reason) local ok={} for x=11.5,14.0,0.1 do for z=-5.0,-3.0,0.1 do local q=Movement.validate_charge_destination('deployed_tarok_beast_17','deployed_dead-at-arms_1',{x,1.1,z}) if q and q.valid then ok[#ok+1]=string.format('%.1f,%.1f',x,z) end end end p(#ok, table.concat(ok,' '))

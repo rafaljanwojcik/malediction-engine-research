@@ -1,0 +1,1 @@
+for _,n in ipairs({[[Warden's Lancer]],'Gateway Guardian','Conclave Artillerist','Resonant Guard','Akhenzan Shieldmage','Virtahn Battlecaster','Valcarist Priest','Neutralizing Ward','Rewrite Destiny','Reversion','Death Undone'}) do card(n) end sk('Warding Insight') sk([[Ark's Vision]]) sk('Spell Immunity')

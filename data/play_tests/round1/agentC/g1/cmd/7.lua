@@ -1,0 +1,1 @@
+card('Countess Morrida Umberland') sk('Energy Drain') sk('Phasing') sk('Deadly Shot') sk('Persist') sk('Swarm') sk('Resistance') sk("Death's Whisper") sk('Essence Binder') sk('Death Throes') sk('Dire') sk('Battle Cry') p(C.ser(State.legacy or State.players.player1.legacy))

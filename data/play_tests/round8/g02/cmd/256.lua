@@ -1,0 +1,1 @@
+mv(7.5,10.0) atk('tragedy_of_the_wronged') go()

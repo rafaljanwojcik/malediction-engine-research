@@ -1,0 +1,1 @@
+send({action='spell', card_name='Twin Flames'}) send({targets={'deployed_boneclaw_raider_13','deployed_tarok_beast_12'}}) ans()

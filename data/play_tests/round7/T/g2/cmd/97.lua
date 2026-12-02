@@ -1,0 +1,1 @@
+act_('gargoyle_5') local A={8.9,5.6} for x=6,12,0.5 do for z=3,9,0.5 do local d=math.sqrt((x-A[1])^2+(z-A[2])^2) if d>=1.25 and d<=2.1 then local ok,r=pcall(Movement.validate_move,'deployed_spellbound_gargoyle_5',{x,1.1,z}) if ok and r and r.valid then p(x,z,d) end end end end

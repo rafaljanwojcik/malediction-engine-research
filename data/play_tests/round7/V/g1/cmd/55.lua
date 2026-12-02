@@ -1,0 +1,1 @@
+send({card_name='deployed_duskwood_prowler_11'}) go() p(U('uncaged').hp, U('uncaged').health)

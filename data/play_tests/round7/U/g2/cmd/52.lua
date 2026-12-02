@@ -1,0 +1,1 @@
+send({target_id='deployed_tragedy_of_greed_3'}) go()

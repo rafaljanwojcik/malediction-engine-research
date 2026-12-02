@@ -1,0 +1,1 @@
+equip('Feral Gauntlets', 'auric')

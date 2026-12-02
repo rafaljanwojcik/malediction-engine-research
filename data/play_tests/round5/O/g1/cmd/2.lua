@@ -1,0 +1,1 @@
+for _,n in ipairs({'Polinore','Liastrum Stride','Demanifest','Liastrum Discharge','Twin Flames','Conclave Scholar','Momentum Weaver','Auric'}) do card(n) end p(C.ser(State.players.player1.legacy)) p(C.ser(State.players.player2.legacy))

@@ -1,0 +1,1 @@
+local t=State.units[U('umberland_shade_2')].position local a=Movement.has_los_to_base({13.856,1.1,-1.266},t,0.6) for k,v in pairs(a) do p(k,tostring(v)) end

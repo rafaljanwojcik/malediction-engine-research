@@ -1,0 +1,1 @@
+mv(-12.8,7.3) local uid=State.current_activation.unit_id p(Movement.is_within_position(uid,{-12,1.15,9},1, 0.5)) fin() go()

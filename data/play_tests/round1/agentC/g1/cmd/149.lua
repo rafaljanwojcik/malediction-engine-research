@@ -1,0 +1,1 @@
+act_('necro') C.buf={} send('decline') C.buf={} atk('raptor') C.buf={} for i=#C.log-3,#C.log do p(C.log[i]) end ans()

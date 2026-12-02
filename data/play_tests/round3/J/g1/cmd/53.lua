@@ -1,0 +1,1 @@
+hold('spellbound_gargoyle_7') go() show()

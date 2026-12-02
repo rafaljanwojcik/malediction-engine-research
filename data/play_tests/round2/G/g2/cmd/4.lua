@@ -1,0 +1,1 @@
+for _,s in ipairs({'Curse','Necromancy','Call the Fallen','Soul Tethering'}) do sk(s) end pick(1)

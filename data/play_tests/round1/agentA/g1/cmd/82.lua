@@ -1,0 +1,1 @@
+pl('Truestone') pl('done staging') send({position={-7.6,1.1,-3.7}, staged_idx=1})

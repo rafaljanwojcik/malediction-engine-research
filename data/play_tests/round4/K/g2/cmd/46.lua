@@ -1,0 +1,1 @@
+mv(8.4,8.1) send({action='spell', card_name='Adrenaline Rush'}) ans()

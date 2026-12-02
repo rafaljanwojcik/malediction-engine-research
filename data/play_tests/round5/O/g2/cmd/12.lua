@@ -1,0 +1,1 @@
+p(C.ser({Endgame.can_claim_relic('deployed_virtahn_battlecaster_4','husk_2')})) p(dist('virtahn_battlecaster_4','husk_2'))

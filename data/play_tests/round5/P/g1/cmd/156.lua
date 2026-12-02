@@ -1,0 +1,1 @@
+card('Woe-Caster Shaman') card("Sek'Takar, Scarred Arsonist") p(dist('vorendal,_the_dreadheart_18','woe-caster_shaman_20') , dist('vorendal,_the_dreadheart_18','kar-mamok_7')) for k in pairs(State.units) do p(k) end

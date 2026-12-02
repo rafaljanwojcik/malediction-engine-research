@@ -1,0 +1,1 @@
+mv(-7.0,11.0,true) p(C.ser({Endgame.can_claim_relic(U("woe-caster_shaman_2"),"husk_5")}), State.units[U("woe-caster_shaman_2")].health) fin() go()

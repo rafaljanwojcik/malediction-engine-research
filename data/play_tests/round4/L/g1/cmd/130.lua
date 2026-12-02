@@ -1,0 +1,1 @@
+sk('Runefold Acquisition') sk("Molech's Augury") p(C.ser(State.players.player2.discard)) p(C.ser(State.players.player2.banish)) card('Spellbound Devourer') p(C.ser(State.legacy_used or State.players.player2.legacy_state))

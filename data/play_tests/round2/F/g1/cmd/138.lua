@@ -1,0 +1,1 @@
+atk('citadel_crossbowman_2') p(ans())

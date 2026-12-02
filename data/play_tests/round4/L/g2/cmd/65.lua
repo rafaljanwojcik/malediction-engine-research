@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('lancer_5') C.buf={} ans()

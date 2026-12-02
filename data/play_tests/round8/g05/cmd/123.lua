@@ -1,0 +1,1 @@
+local u=U('londriel') for k,v in pairs(u) do if type(v)~='table' then p(k..'='..tostring(v)) end end p(ser(u.stats))

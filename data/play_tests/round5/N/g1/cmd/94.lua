@@ -1,0 +1,1 @@
+for _,id in ipairs({'deployed_thundersteps_1','deployed_sigrith_andravos_6','deployed_warfront_commander_7'}) do local ok,r=pcall(Movement.get_base_radius,id) p(id, ok and r, C.ser(State.units[id].base_size or State.units[id].base_radius)) end p(Movement.get_base_radius)

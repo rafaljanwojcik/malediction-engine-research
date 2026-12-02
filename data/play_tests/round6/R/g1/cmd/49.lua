@@ -1,0 +1,1 @@
+card('Spellbound Bahig\'udjin') sk('Accuracy') sk('Defense') sk('Speed')

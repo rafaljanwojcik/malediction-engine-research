@@ -1,0 +1,1 @@
+card('Valcarist Priest') card('Resonant Guard') sk('Pray')

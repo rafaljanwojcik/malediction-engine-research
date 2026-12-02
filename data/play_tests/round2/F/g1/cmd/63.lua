@@ -1,0 +1,1 @@
+p(try({{6.8,10.8},{5.6,12.4},{6.0,11.3},{7.4,10.6}})) p(U('tarok_beast_5').radius, U('armored_revenant_13').radius)

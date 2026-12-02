@@ -1,0 +1,1 @@
+card('Rogarth, the Breaker') card("Guardian's Aegis") p(C.ser(State.players.player2.discard)) p(C.ser(State.players.player2.banish))

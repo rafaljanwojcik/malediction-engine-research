@@ -1,0 +1,1 @@
+act_('commander_7') pl('Battle Cry')

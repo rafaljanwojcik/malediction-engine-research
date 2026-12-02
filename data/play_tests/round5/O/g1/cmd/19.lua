@@ -1,0 +1,1 @@
+mv(5,-4) C.buf={} fin() C.buf={} act_('polinore') C.buf={} try({{10,-6},{9.5,-6.5},{10.5,-6}})

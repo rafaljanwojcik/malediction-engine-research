@@ -1,0 +1,1 @@
+hold('valcarist_priest_5') go()

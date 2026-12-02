@@ -1,0 +1,1 @@
+pick(1) pl('done staging') send({position={13.8,1.1,-1.9}, staged_idx=1}) ans()

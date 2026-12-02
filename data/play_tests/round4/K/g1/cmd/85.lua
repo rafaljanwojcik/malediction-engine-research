@@ -1,0 +1,1 @@
+act_('sigrith') send({action='skill', skill_name='Smite'}) send({target_id='deployed_bloodfrenzy_berserker_11'}) go() show()

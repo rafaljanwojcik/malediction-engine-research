@@ -1,0 +1,1 @@
+fin() hold('warfront_commander_9') hold('knight_of_astaris_12') go()

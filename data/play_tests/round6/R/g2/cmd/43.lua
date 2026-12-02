@@ -1,0 +1,1 @@
+pick(1) send({action='skill', skill_name='Heal'}) send({target_id='deployed_conclave_artillerist_7'}) ans() show()

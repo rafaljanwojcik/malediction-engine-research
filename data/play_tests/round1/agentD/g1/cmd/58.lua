@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.hand,3)) p(C.ser(C.answers[1].value,3))

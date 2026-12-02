@@ -1,0 +1,1 @@
+card('Gateway Guardian') card('Runefold Ward')

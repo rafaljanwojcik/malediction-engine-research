@@ -1,0 +1,1 @@
+mv(11,0) go() ans() p(Endgame and 'y' or 'n')

@@ -1,0 +1,1 @@
+for k,v in pairs(Config.DEPLOYMENT_CORNERS) do local s='' if type(v)=='table' then for a,b in pairs(v) do s=s..tostring(a)..'='..tostring(b)..' ' end end p(k, s) end

@@ -1,0 +1,1 @@
+local uid='deployed_duskwood_prowler_7' for _,q in ipairs({{0,-5},{0.5,-5.2},{-0.5,-5.5},{0.5,-4.6},{1,-5}}) do local ok,r=pcall(Movement.validate_move,uid,{q[1],1.1,q[2]}) local okh,h,st=pcall(Bot.hazard_cost,uid,State.units[uid].position,r and r.path,{q[1],1.1,q[2]}) p(q[1],q[2],r and r.valid and ('ok '..tostring(r.path_inches)) or C.ser(r),'haz',tostring(h),tostring(st)) end

@@ -1,0 +1,1 @@
+p(mv(-6.5,-12,true)) local a=State.current_activation.unit_id local t={} for x=-12.5,-7,0.25 do for z=-15,-11,0.25 do local d=math.sqrt((x+10.25)^2+(z+13.5)^2) if d<2.4 then local ok,r=pcall(Movement.validate_move,a,{x,1.1,z}) if ok and r.valid then t[#t+1]=x..','..z end end end end p(#t,table.concat(t,' '))

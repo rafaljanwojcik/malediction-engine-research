@@ -1,0 +1,1 @@
+send({target_id='deployed_auric_evenhand_5', confirmed=true}) p(State.pending_decision and State.pending_decision.type) show()

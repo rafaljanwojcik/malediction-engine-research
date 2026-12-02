@@ -1,0 +1,1 @@
+act_('knight_of_astaris_8') try({{5.5,-8.5},{6,-8.8}})

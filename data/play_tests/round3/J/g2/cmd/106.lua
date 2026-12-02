@@ -1,0 +1,1 @@
+act_('astaris_battlemaster_14') ans() try({{4.8,3.6},{5.0,4.4},{4.6,2.6}})

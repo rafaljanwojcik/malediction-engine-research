@@ -1,0 +1,1 @@
+local k=U('kar'); local t=U('polinore'); p(C.ser(Movement.validate_charge(k,t))) for _,q in ipairs({{0.58,3.15},{-0.2,3.6},{1.0,2.6},{0.0,3.0}}) do p(q[1],q[2],C.ser(Movement.validate_charge_destination(k,t,{q[1],1.1,q[2]}))) end

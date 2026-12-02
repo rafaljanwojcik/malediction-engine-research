@@ -1,0 +1,1 @@
+send({destination={-10.8,1.1,-12.2}}) go()

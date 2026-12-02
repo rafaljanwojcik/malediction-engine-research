@@ -1,0 +1,1 @@
+hold('warfront_commander_7') go()

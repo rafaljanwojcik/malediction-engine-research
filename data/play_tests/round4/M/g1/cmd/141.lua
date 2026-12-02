@@ -1,0 +1,1 @@
+act_('vorendal') go() C.buf={} mv(1.7,3.9) C.buf={} mv(5.35,2.15) go()

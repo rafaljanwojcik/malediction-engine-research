@@ -1,0 +1,1 @@
+local t={} for k,v in pairs(State.players.player1) do t[#t+1]=k..'='..type(v) end p(table.concat(t,' ')) card('Vorendal, the Dreadheart') card('Liena, Who Dreams')

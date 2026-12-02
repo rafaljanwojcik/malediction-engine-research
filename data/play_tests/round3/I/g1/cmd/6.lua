@@ -1,0 +1,1 @@
+send({card_name='Thundersteps'}) go() send({card_name='Bloodfrenzy Berserker'}) go() send({card_name='Boneclaw Raider'}) go() send({card_name='Primal Totem'}) go() ans()

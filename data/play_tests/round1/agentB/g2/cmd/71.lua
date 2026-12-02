@@ -1,0 +1,1 @@
+act_('gateway') atk('griza') go()

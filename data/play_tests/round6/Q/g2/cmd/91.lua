@@ -1,0 +1,1 @@
+card("Tragedy of Greed") card("Ring of Vitality")

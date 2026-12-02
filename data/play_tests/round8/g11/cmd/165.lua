@@ -1,0 +1,1 @@
+for _,a in ipairs({'deployed_brighthold_custodian_10','deployed_brighthold_custodian_13'}) do local ok,r=pcall(Movement.validate_charge,a,'deployed_deadeye_archer_8') local ok2,l=pcall(Movement.charge_door_landing,a,'deployed_deadeye_archer_8') p(a, C.ser(r), C.ser(l), Combat.effective_stat(a,'spd')) end

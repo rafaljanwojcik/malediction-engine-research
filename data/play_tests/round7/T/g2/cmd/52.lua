@@ -1,0 +1,1 @@
+card('Conclave Scholar') for _,s in ipairs(CARD_DB['Conclave Scholar'].skills or {}) do sk(s.name) end p(C.ser(State.players.player2.discard), C.ser(State.players.player1.discard))

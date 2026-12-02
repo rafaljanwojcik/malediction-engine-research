@@ -1,0 +1,1 @@
+card('Unstoppable Rush') sk('Swarm') sk('Rally') sk('Clumsy') send({card_name='Answer the Call'}) go()

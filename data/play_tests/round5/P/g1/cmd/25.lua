@@ -1,0 +1,1 @@
+pick(1) C.buf={} pl('Stitched') C.buf={} pl('done staging') go()

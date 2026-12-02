@@ -1,0 +1,1 @@
+pick(1) atk('boneclaw_raider_7')

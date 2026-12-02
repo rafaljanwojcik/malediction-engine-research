@@ -1,0 +1,1 @@
+pick(2) go() send({action='spell',card_name='Valorous Command'}) send({target_id='deployed_rogarth,_the_breaker_13'}) go() ans()

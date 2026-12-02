@@ -1,0 +1,1 @@
+card('Helm of Wrath') card('Spelleater Mask')

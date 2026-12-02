@@ -1,0 +1,1 @@
+card("Rites of Healing") fin() go()

@@ -1,0 +1,1 @@
+G('auric',16,false)

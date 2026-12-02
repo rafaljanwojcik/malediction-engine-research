@@ -1,0 +1,1 @@
+send({action='spell', card_name='Heartstab Blast'}) send({target_id='deployed_spirit_shaman_7'}) go() show()

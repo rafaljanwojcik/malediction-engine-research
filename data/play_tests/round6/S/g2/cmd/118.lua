@@ -1,0 +1,1 @@
+act_("shaman") mv(9,5) fin() go()

@@ -1,0 +1,1 @@
+pl('claim Vengeance') go() show()

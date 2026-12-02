@@ -1,0 +1,1 @@
+hold('sigrith_andravos_4') hold('citadel_crossbowman_23') hold('citadel_crossbowman_16') hold('armored_revenant_22') hold('knight_of_astaris_6') go()

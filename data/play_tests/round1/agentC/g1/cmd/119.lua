@@ -1,0 +1,1 @@
+act_('dead-at') C.buf={} send('decline') ans()

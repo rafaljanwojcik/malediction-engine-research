@@ -1,0 +1,1 @@
+local uid=State.current_activation.unit_id for k=0,15 do local a=k*math.pi/8 local x,z=-14+1.6*math.cos(a), 0+1.6*math.sin(a) local r=Movement.validate_move(uid,{x,1.1,z}) p(string.format('%.2f %.2f',x,z), r.valid and ('ok '..r.path_inches) or r.reason) end

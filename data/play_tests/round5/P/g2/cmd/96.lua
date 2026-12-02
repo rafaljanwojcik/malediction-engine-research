@@ -1,0 +1,1 @@
+act_('farsight') dec() ans() try({{7,-2},{6.5,-1}})

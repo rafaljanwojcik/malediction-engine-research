@@ -1,0 +1,1 @@
+p(State.units['deployed_boneclaw_raider_7'].health) atk('boneclaw_raider_7')

@@ -1,0 +1,1 @@
+card('Helm of Wrath') pick(5) go()

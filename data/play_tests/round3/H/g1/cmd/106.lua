@@ -1,0 +1,1 @@
+act_('valcarist_priest_13') pl('Pray') try({{-5.5,8},{-6,8.5},{-5,7.5}})

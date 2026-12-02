@@ -1,0 +1,1 @@
+card("Andravon's Protection") p(C.ser(U('revenant'))) local _,u=U('revenant') p(u and u.health)

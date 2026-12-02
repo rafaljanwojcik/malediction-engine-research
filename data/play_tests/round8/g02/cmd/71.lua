@@ -1,0 +1,1 @@
+pl('activate deployed_valcarist') try({{12.8,-3.6},{13.0,-3.2},{12.4,-4.0}})

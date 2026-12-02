@@ -1,0 +1,1 @@
+mv(-10.2,11.4) fin() hold('spellbound_gargoyle_7') go()

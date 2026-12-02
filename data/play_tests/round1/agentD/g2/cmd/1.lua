@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play/agentD/h.lua') go() show(true) map() p(State.players.player1.seeker_card, State.players.player1.legacy_card, State.players.player2.seeker_card, State.players.player2.legacy_card)

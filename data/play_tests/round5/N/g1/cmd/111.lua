@@ -1,0 +1,1 @@
+act_('priest') atk('thundersteps') go()

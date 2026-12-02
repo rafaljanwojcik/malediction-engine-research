@@ -1,0 +1,1 @@
+act_('disciple_of_anush-vah_13') go()

@@ -1,0 +1,1 @@
+pick(1) C.buf={} pl("done staging") C.buf={} send({position={-8.6,1.1,-11.3}, staged_idx=1}) go()

@@ -1,0 +1,1 @@
+pick(2) pick(1) local d=C.pending.decision p(d.type) if d.type=='action_granted_choose' then atk('mauler_3') end

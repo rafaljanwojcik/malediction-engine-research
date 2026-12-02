@@ -1,0 +1,1 @@
+act_('warfront') chg('tarok_beast_2') go() ans()

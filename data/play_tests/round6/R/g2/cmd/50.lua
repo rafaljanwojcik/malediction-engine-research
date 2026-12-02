@@ -1,0 +1,1 @@
+send({targets={'deployed_conclave_artillerist_7','deployed_conclave_artillerist_6'}}) ans() show()

@@ -1,0 +1,1 @@
+mv(4.5,10.0) atk("priest_18") fin() go()

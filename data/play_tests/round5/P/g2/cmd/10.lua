@@ -1,0 +1,1 @@
+act_('primal_totem_1') ans()

@@ -1,0 +1,1 @@
+act_('dead-at-arms_1') go() C.buf={} send({action='charge', destination={5.307,1.1,0.577}}) go()

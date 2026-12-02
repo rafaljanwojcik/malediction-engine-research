@@ -1,0 +1,1 @@
+sk('Pull') sk('Range') sk('Accuracy') card('Twin Flames') card("Hunter's Bow") card('Momentum Weaver') card('Spellbound Gargoyle') sk('Nimble') sk('Pinpoint') sk('Essence Binder') sk('Melee Expert') p(C.ser(U and select(2,U('primal_totem_4')).health))

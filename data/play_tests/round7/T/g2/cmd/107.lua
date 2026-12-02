@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.discard)) p(C.ser(State.players.player1.banished or State.players.player1.banish)) p(C.ser(State.players.player2.discard))

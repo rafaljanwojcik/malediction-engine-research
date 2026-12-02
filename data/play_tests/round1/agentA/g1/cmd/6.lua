@@ -1,0 +1,1 @@
+card('Auric Evenhand') sk('Ironclad') sk('Protection') sk('Shield Wall') sk('Knockback') sk('Wild Strike') sk('Rend') card('Vorendal, the Dreadheart') sk('Aura of Fear') sk('Onslaught') sk('Ambush') sk('Curse') sk('Essence Binder') sk('Persist') sk('Swarm')

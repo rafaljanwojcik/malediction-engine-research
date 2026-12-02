@@ -1,0 +1,1 @@
+send({card_name='Warfront Commander'}) pick(1) ans()

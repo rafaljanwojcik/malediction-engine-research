@@ -1,0 +1,1 @@
+card('Horned Helmet') show()

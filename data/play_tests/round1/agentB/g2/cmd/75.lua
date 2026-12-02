@@ -1,0 +1,1 @@
+act_('lancer') atk('griza') go()

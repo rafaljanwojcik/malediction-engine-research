@@ -1,0 +1,1 @@
+send({card_name='Gift of Flesh'}) go()

@@ -1,0 +1,1 @@
+local u=U("knight_of_astaris_10") local f=U("fleshripper_1") for z=3,7,0.5 do for x=-11.5,-8.5,0.5 do local r=Movement.validate_move(u.id or "deployed_knight_of_astaris_10",{x=x,y=1.1,z=z}) if r and r.valid then p(x,z, math.sqrt((x-f.position.x)^2+(z-f.position.z)^2)) end end end

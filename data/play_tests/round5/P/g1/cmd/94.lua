@@ -1,0 +1,1 @@
+local pts={} for _,q in ipairs({{-8.6,3.4},{-8.0,3.6},{-9.0,3.4},{-6.6,1.2},{-6.8,0.6},{-7.0,0.2},{-8.0,-0.2},{-9.6,0.4},{-6.4,1.8}}) do pts[#pts+1]=q end try(pts) for _,q in ipairs(pts) do p(q[1],q[2],dist({q[1],1,q[2]},'reckless_researcher_15')) end

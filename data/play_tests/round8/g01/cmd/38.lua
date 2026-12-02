@@ -1,0 +1,1 @@
+for _,t in ipairs({'deployed_umberland_shade_2','deployed_dead-at-arms_1','deployed_deadeye_archer_4','deployed_countess_morrida_umberland_3','deployed_umberland_shade_7'}) do local r=Movement.validate_charge('deployed_bloodfrenzy_berserker_6',t) p(t, r and r.valid, r and r.reason) end

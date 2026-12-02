@@ -1,0 +1,1 @@
+local v=Movement.validate_charge('deployed_vorendal,_the_dreadheart_6','deployed_spellbound_devourer_1') p(v and v.valid, v and v.reason, U('vorendal').stats and U('vorendal').stats.spd)

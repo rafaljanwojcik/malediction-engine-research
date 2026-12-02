@@ -1,0 +1,1 @@
+pick(1) go() act_('fleshripper_13') atk('archer_8') go()

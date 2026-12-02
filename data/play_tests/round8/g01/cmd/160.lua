@@ -1,0 +1,1 @@
+mv(-13.6,5.3) local ok={} for x=-14.5,-6.0,0.5 do for z=8.0,14.5,0.5 do local r=Movement.validate_move('deployed_farsight_ambusher_15',{x,1.1,z}) if r and r.valid then ok[#ok+1]=x..','..z end end end p(#ok, table.concat(ok,' '))

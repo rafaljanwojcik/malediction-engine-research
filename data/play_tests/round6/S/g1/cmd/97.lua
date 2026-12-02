@@ -1,0 +1,1 @@
+send({action="spell", card_name="Forced March"}) send({target_id="deployed_valcarist_priest_11"})

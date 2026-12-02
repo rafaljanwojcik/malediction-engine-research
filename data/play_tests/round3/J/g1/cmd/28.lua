@@ -1,0 +1,1 @@
+act_('spellbound_bahig\'udjin_6') try({{1.9,-9.8},{1.5,-9.0}})

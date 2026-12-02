@@ -1,0 +1,1 @@
+pick(1) go() local uid=State.current_activation.unit_id for _,d in ipairs({1.6}) do for k=0,15 do local a=k*math.pi/8 local x,z=5.0+d*math.cos(a),1.5+d*math.sin(a) local ok,r=pcall(Movement.validate_move,uid,{x,1.1,z}) p(string.format('%.2f %.2f',x,z), r and r.valid, r and r.reason) end end

@@ -1,0 +1,1 @@
+card('Curse of Lethargy') show()

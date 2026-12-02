@@ -1,0 +1,1 @@
+for _,n in ipairs({'Sigrith','Armored Revenant','Warfront Commander','Ward of Valcaris','Great Shield','Healing Light','Answer the Call','Thundersteps'}) do card(n) end p(C.ser(State.players.player1.legacy)) p(C.ser(State.players.player1.seeker))

@@ -1,0 +1,1 @@
+for id,h in pairs(State.husks or {}) do p(id, C.ser(h.position), tostring(h.active)) end

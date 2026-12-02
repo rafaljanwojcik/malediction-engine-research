@@ -1,0 +1,1 @@
+send({targets={'deployed_virtahn_battlecaster_10',"deployed_warden's_lancer_2"}}) go()

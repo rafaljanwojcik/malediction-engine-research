@@ -1,0 +1,1 @@
+local R={x=-0.6,y=1.1,z=5.0} for _,o in ipairs({{-9.7,-2.8},{-7.6,-1.5},{-8,-3.3}}) do local r=Movement.has_los_to_base({x=o[1],y=1.1,z=o[2]}, R, 1.18) p(o[1],o[2], r.clear) end p(Movement.base_radius_of(State.units['deployed_nariev,_master_of_the_grotesque_13']))

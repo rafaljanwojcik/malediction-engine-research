@@ -1,0 +1,1 @@
+send({card_name="Epher, the Setting Sun"}) C.buf={} pl("Brighthold") C.buf={} pl("Revalis") C.buf={} pl("done staging") C.buf={} ans()

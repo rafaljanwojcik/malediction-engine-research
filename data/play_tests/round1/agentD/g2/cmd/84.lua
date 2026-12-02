@@ -1,0 +1,1 @@
+for i=#C.log-16,#C.log do if C.log[i] then p(C.log[i]) end end card('Endless Rage')

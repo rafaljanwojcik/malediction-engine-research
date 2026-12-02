@@ -1,0 +1,1 @@
+card("Dreadheart's Presence") card('Rebounding Throw') card('Astaris Battlemaster') card('Veilpiercer') card('Everlasting Heart') card("Guardian's Aegis")

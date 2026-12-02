@@ -1,0 +1,1 @@
+mv(-2.41,9.62) C.buf={} p(C.ser({Endgame.can_claim_relic('deployed_virtahn_battlecaster_9','husk_5')})) fin()

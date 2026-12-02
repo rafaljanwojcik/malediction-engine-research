@@ -1,0 +1,1 @@
+pick(1) C.buf={} pl('Pray') C.buf={} fin()

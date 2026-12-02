@@ -1,0 +1,1 @@
+for _,id in ipairs({'deployed_vorendal,_the_dreadheart_5','deployed_herald_of_salvation_10','deployed_dead-at-arms_11','deployed_knight_of_astaris_3','deployed_duskwood_prowler_7'}) do p(id, Movement.base_radius_of(State.units[id])) end

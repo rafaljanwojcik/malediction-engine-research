@@ -1,0 +1,1 @@
+p(dist("knight_of_astaris_8","dead-at-arms_3")) p(C.ser(Engagement and Engagement.get_engaged_enemies and Engagement.get_engaged_enemies("deployed_dead-at-arms_3")))

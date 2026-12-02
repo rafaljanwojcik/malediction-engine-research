@@ -1,0 +1,1 @@
+sk('Rally') sk('Pray') sk('Clumsy') p(C.ser(State.units.deployed_thundersteps_1.stats)) p(C.ser(State.players.player1.legacy or State.players.player1.legacies))

@@ -1,0 +1,1 @@
+mv(-3.5,-3.0) send({action='skill',skill_name='Pray'}) fin() act_('crossbow') try({{-5,-2.5},{-5.5,-2}})

@@ -1,0 +1,1 @@
+p(C.ser({Endgame.can_claim_relic('deployed_truestone_exemplar_1','husk_1')})) p(C.ser({Endgame.can_claim_relic('deployed_astaris_battlemaster_2','husk_3')}))

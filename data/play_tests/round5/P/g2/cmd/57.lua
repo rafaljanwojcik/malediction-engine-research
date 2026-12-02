@@ -1,0 +1,1 @@
+local v='deployed_tarok_beast_13' local t='deployed_citadel_crossbowman_9' p(C.ser(Movement.validate_charge(v,t)), C.ser({Movement.charge_door_landing(v,t)}))

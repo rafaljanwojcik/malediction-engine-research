@@ -1,0 +1,1 @@
+send({action='move',destination={4.6,1.1,8.3}}) go()

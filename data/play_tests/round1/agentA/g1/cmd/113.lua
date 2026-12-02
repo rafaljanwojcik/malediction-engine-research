@@ -1,0 +1,1 @@
+p(State.players.player2.mastery, State.players.player1.mastery) for i=math.max(1,#C.log-15),#C.log do p(C.log[i]) end

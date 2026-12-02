@@ -1,0 +1,1 @@
+fin() act_('conclave_artillerist_6') try({{-1.5,-2.5},{-0.5,-3},{0,-4.5}})

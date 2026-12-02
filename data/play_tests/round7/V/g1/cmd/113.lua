@@ -1,0 +1,1 @@
+for _,m in ipairs({'LoS','LineOfSight','Terrain','Combat','Movement'}) do local t=_G[m] if t then for k,v in pairs(t) do if type(v)=='function' and (k:lower():find('los') or k:lower():find('sight')) then p(m..'.'..k) end end end end

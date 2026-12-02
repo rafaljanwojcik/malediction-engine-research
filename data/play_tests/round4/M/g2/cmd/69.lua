@@ -1,0 +1,1 @@
+show() for k,v in pairs(CARD_DB) do if k:find('Andravon') then card(k) end end

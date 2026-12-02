@@ -1,0 +1,1 @@
+try({{4.5,5.0},{5,3},{3.5,5},{4,3}}) local _,r=pcall(Movement.validate_move,'deployed_tarok_beast_3',{3.5,1.1,3.5}) p(C.ser(r.path))

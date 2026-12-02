@@ -1,0 +1,1 @@
+card('Tarok Beast') send({card_name='Momentum Weaver'}) pick(1) ans()

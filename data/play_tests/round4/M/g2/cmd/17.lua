@@ -1,0 +1,1 @@
+local done_=false for x=9.5,14,0.5 do for z=-14,-9.5,0.5 do if not done_ and (x-15)^2+(z+15)^2<=30 then C.buf={} send({position={x,1.1,z},staged_idx=1}) if U('thundersteps') then p('placed at',x,z) done_=true end end end end go()

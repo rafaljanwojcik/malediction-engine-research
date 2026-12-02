@@ -1,0 +1,1 @@
+show() map() for i=#C.log-40,#C.log do if C.log[i] and (C.log[i]:find('echo') or C.log[i]:find('Echo')) then p(i, C.log[i]) end end

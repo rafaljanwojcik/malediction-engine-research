@@ -1,0 +1,1 @@
+card('Shadow Shroud') send({card_name='Price of Devotion'}) go() show() ans()

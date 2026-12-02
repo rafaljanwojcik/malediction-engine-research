@@ -1,0 +1,1 @@
+act_("nariev") scan("nariev","valcarist_priest_16","ranged",7,8,5,0.5) p("--") scan("nariev","valcarist_priest_18","ranged",7,8,5,0.5)

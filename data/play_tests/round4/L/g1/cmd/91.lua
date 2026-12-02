@@ -1,0 +1,1 @@
+pick(2) card('Horned Helmet') sk('Cleave') sk('Dash') sk('Devastate')

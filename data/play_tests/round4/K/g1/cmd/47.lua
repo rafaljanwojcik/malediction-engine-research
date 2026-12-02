@@ -1,0 +1,1 @@
+act_('knight_of_astaris_7') ans()

@@ -1,0 +1,1 @@
+card('Veilpiercer') card('Helm of Wrath') card('Umbral Cloak') card('Ring of Time') card("Reaper's Edge")

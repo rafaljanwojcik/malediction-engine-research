@@ -1,0 +1,1 @@
+act_('tarok') pick(1) local pts={} for x=9.5,14.0,0.5 do for z=-1.5,1.5,0.5 do pts[#pts+1]={x,z} end end try(pts)

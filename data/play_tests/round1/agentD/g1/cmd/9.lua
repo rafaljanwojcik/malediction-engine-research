@@ -1,0 +1,1 @@
+card('Heartlock') p(State.players.player2.legacy_card) card(State.players.player2.legacy_card) for _,n in ipairs({'Price of Devotion','Forced March','Corpse Explosion','Disciple of Anush-Vah','Dreadheart''s Presence'}) do card(n) end

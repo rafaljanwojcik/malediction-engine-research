@@ -1,0 +1,1 @@
+card('Umbral Cloak') card('Tempest Scepter') card('Vengeance and Retribution') card('Trapjaw Chain')

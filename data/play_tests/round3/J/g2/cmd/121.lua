@@ -1,0 +1,1 @@
+p(U('tragedy_of_the_wronged_12') and U('tragedy_of_the_wronged_12').damage) show()

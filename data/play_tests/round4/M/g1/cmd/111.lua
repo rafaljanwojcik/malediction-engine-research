@@ -1,0 +1,1 @@
+local t={} for x=2.5,7,0.25 do for z=-4.5,-0.5,0.25 do local ok,r=pcall(Movement.validate_charge_destination,'deployed_vorendal,_the_dreadheart_3','deployed_uncaged_experiment_10',{x,1.1,z}) if ok and r and r.valid then local d=math.sqrt((x-4.8)^2+(z+2.7)^2) if d<2.3 then t[#t+1]=x..','..z end end end end p(table.concat(t,' '))

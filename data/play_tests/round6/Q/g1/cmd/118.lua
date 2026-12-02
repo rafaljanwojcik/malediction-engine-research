@@ -1,0 +1,1 @@
+card("Telekinesis") act_("priest") C.buf={} pl("Pray") C.buf={} fin() go()

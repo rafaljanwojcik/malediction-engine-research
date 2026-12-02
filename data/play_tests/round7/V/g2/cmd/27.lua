@@ -1,0 +1,1 @@
+pick(1) go() for _,n in ipairs({'Tempest Scepter','Fang of the Damned','Helm of Wrath'}) do card(n) end

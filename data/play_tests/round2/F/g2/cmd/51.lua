@@ -1,0 +1,1 @@
+mv(-8.9,1.2) atk('duskwood_prowler_9') fin() go() show()

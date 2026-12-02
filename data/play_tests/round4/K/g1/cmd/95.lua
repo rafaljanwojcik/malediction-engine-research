@@ -1,0 +1,1 @@
+card('Rites of Might') pick(1) go() show()

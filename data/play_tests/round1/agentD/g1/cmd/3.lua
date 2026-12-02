@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.seeker,2)) p(C.ser(State.players.player1.legacy,2)) sk('Persist') sk('Swarm') sk('Deadly Shot') sk('Ambush') sk('Nimble') sk('Ranged Only')

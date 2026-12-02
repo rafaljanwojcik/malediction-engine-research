@@ -1,0 +1,1 @@
+local h for _,x in pairs(State.husks or {}) do if x.id=='husk_1' or _=='husk_1' then h=x end end p(C.ser(h and h.position)) p(Movement.is_within_position('deployed_fleshripper_6', h.position, Config.HUSK_CLAIM_RANGE, Placement.HUSK_BASE_RADIUS or 0.4))

@@ -1,0 +1,1 @@
+for _,n in ipairs({"knight_of_astaris_10","fleshripper_1","sigrith","armored","deadeye","countess"}) do local id,u=U(n) p(n, Movement.base_radius_of(u)) end p(ser and "" or "") local h=Endgame.get_active_husks() for k,v in pairs(h) do p(k, type(v)) end

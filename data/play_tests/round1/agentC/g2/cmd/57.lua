@@ -1,0 +1,1 @@
+send({card_name='Heartstab Blast'}) C.buf={} fin() go()

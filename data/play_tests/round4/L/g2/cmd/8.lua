@@ -1,0 +1,1 @@
+pick(1) C.buf={} send({card_name="Warden's Lancer"}) C.buf={} send({card_name="Warden's Lancer"}) C.buf={} pl('done staging')

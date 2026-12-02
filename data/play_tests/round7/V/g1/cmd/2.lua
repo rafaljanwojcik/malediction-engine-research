@@ -1,0 +1,1 @@
+for _,n in ipairs({'Vorendal','Disciple of Anush-Vah','Duskwood Prowler','Forced March','Corpse Explosion','Shadow Shroud','Brutal Outburst','Liena'}) do card(n) end

@@ -1,0 +1,1 @@
+sk('Soul Sacrifice') sk('Spirit Master') sk('Last Wail') sk('Essence Burst') sk('Jinx') sk('Distract') sk('Riposte') sk('Empower Healing') sk('Draining Presence') sk('Phasing') card('Vorendal, the Dreadheart') card('Heartlock') sk('Aura of Fear') sk('Onslaught') sk('Regeneration')

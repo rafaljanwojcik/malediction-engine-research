@@ -1,0 +1,1 @@
+for _,n in ipairs({"Soul Sacrifice","Spirit Master","Man-at-Arms","Reforge","Counterattack"}) do sk(n) end

@@ -1,0 +1,1 @@
+atk('cabra_mauler_14') go()

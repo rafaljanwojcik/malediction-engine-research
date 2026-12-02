@@ -1,0 +1,1 @@
+pick(1) go() C.buf={} act_('berserker_16') go() dec() go() C.buf={} ans()

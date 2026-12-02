@@ -1,0 +1,1 @@
+act_('soulwhisperer_19') atk('thrice') go() atk('thrice') go() show()

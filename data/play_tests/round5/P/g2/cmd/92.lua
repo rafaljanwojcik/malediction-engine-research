@@ -1,0 +1,1 @@
+pick(1) C.buf={} send({target_id='deployed_farsight_ambusher_14'}) go()

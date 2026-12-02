@@ -1,0 +1,1 @@
+local s=State.units['deployed_umberland_shade_2'] p(s.position and s.position.x, s.position and s.position.z, s.base_radius, s.radius) for _,o in ipairs({{13.856,1.1,-1.266},{13.9,1.1,-0.5},{13.5,1.1,-0.3}}) do p(o[1],o[3], Movement.has_los_to_base(o,{s.position.x,1.1,s.position.z},0.6)) end

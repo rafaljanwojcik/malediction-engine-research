@@ -1,0 +1,1 @@
+card('Fleshripper') pick(1) go() ans() show()

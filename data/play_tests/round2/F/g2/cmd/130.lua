@@ -1,0 +1,1 @@
+C.auto['damage_absorb']=false pl('griza') p(ans())

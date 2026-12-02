@@ -1,0 +1,1 @@
+pl('I go first') act_('priest') mv(12.9,-8.6) pl('Pray') show()

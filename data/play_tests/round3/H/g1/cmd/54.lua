@@ -1,0 +1,1 @@
+pick(1) act_('warfront_commander_9') atk('twinblades_skirmisher_3') go() show()

@@ -1,0 +1,1 @@
+pick(1) go() p(Movement.base_radius_of('deployed_citadel_crossbowman_8')) local h for _,x in pairs(State.husks or {}) do end p(C.ser(State.husks and State.husks['husk_4']))

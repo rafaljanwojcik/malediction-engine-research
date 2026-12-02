@@ -1,0 +1,1 @@
+p(State.units['deployed_kar-mamok_8'].health) pick(1) go()

@@ -1,0 +1,1 @@
+try({{-1.0,-5.8},{-1.2,-6.2},{-1.4,-5.4},{-0.8,-5.2}}) p(C.ser(State.units.deployed_thundersteps_1.base_radius)) p(Movement and Movement.base_radius and Movement.base_radius('deployed_thundersteps_1'))

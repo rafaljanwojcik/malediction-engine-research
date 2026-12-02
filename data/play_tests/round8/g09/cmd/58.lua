@@ -1,0 +1,1 @@
+los('nariev','polinore') los('nariev','scholar') los('nariev','gargoyle_spellbound') for _,q in ipairs({{-5.5,-1.5},{-6.5,-1.0},{-5.0,-0.5}}) do p(q[1],q[2]) los(q,'polinore',false,0.59) end

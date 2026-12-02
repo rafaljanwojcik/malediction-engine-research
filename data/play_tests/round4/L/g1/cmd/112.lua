@@ -1,0 +1,1 @@
+try({{-6.3,4.7},{-6.2,4.3},{-6.4,3.9},{-6.0,5.0}}) p(C.ser(State.units['deployed_polinore,_prime_archivist_6'].base_radius), C.ser(State.units['deployed_rogarth,_the_breaker_12'].base_radius))

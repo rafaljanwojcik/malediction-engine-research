@@ -1,0 +1,1 @@
+local a=U('prowler_2') local b=U('prowler_7') local v=U('vorendal') local k=U('kar-mamok') local w=U('woe-caster') local x=U('uncaged') for _,s in ipairs({a,b,v}) do for _,t in ipairs({k,w,x}) do local ok,r=pcall(Movement.validate_charge,s,t) p(s,t,ok and (r and (tostring(r.valid)..' '..tostring(r.reason))) or tostring(r)) end end

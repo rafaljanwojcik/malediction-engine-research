@@ -1,0 +1,1 @@
+send({card_name='Consume Carcass'}) p(ans())

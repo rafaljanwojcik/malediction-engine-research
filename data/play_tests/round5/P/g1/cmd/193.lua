@@ -1,0 +1,1 @@
+fin() go() for i=1,40 do if not C.pending then break end C.buf={} pick(1) end C.buf={} go() show() for i=#C.log-15,#C.log do p(C.log[i]) end

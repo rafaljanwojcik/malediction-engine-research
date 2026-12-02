@@ -1,0 +1,1 @@
+act_('archer_15') C.buf={} send('decline') C.buf={} atk('berserker_17') atk('berserker_17') p(State.units.deployed_bloodfrenzy_berserker_17 and State.units.deployed_bloodfrenzy_berserker_17.health)

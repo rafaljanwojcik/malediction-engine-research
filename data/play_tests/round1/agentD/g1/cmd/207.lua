@@ -1,0 +1,1 @@
+for x=-6,0,0.2 do for z=4,10,0.2 do local ok,r=pcall(Movement.validate_charge_destination,'deployed_sestinar,_the_silent_18','deployed_dead-at-arms_19',{x,1.1,z}) if ok and r and r.valid then local d=math.sqrt((x+2.6)^2+(z-6.9)^2) if d<2.6 then p(x,z,d) end end end end

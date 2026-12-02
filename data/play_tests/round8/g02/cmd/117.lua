@@ -1,0 +1,1 @@
+pl('activate deployed_warfront_commander_14') try({{8.6,2.4},{9.0,1.5},{8.0,2.0},{7.5,2.8},{9.5,0.5}})

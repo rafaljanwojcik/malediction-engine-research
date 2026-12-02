@@ -1,0 +1,1 @@
+act_('tarok_beast_13') dec() C.buf={} atk('knight') go() C.buf={} atk('knight') go() local _,u=U('knight_of_astaris_16') p('K', u and u.health)

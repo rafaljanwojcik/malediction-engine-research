@@ -1,0 +1,1 @@
+card('In\'Gor, the Spiritbound') sk('Spell Immunity') p(#State.players.player2.deck) local t={} for _,c in ipairs(State.players.player2.deck) do t[c]=(t[c] or 0)+1 end for k,v in pairs(t) do p(k,v) end

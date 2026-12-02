@@ -1,0 +1,1 @@
+card("Martyr's Vexillum") pick(3) go() show()

@@ -1,0 +1,1 @@
+act_("epher") C.buf={} grid(-14,-11,-11,-8,0.5,"tragedy_of_the_wronged_14")

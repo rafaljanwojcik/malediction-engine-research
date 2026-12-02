@@ -1,0 +1,1 @@
+act_("shaman") scan("woe-caster_shaman_2","valcarist_priest_16","ranged",2,4,5,0.5)

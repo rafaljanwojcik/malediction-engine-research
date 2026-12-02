@@ -1,0 +1,1 @@
+send({card_name='Cabra Mauler'}) go() C.buf={} send({card_name='Primal Totem'}) go() C.buf={} pl('done staging') go()

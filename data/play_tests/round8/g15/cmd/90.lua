@@ -1,0 +1,1 @@
+card('Forced March') sk('Frenzied') sk('Single Minded') sk('Overwhelm') card('Reckless Researcher') card('Nariev, Master of the Grotesque') sk('Call Spellbound') sk('Swap Spellbound')

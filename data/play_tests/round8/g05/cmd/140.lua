@@ -1,0 +1,1 @@
+card('Bloodfrenzy Berserker') sk('Battle Cry') sk('Hit and Run') card('Resonant Guard') show()

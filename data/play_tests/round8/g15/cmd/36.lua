@@ -1,0 +1,1 @@
+card('Vengeance and Retribution') card('Everkeep Reliquary') card('Boots of Celerity') card('Helm of Wrath') card([[Reaper's Edge]])

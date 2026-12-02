@@ -1,0 +1,1 @@
+send('decline') mv(-10.0,-6.0) fin() go() p(ans()) show()

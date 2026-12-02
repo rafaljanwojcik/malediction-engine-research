@@ -1,0 +1,1 @@
+act_('armored_revenant_6') ans()

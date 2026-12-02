@@ -1,0 +1,1 @@
+for i=#C.log-16,#C.log do p(C.log[i]) end sk('Ranged Expert') sk('Reload') card('Guardian\'s Aegis') sk('Martyr\'s Blessing') sk('Protection') sk('Battle Cry')

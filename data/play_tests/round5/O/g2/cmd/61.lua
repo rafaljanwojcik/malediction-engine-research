@@ -1,0 +1,1 @@
+mv(-5,-0.5) C.buf={} pl('Pray') go() show()

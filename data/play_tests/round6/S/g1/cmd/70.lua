@@ -1,0 +1,1 @@
+pick(1) go() act_("dead-at-arms_2") send({action="spell", card_name="Death's Call"})

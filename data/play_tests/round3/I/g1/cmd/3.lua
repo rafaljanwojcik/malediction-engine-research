@@ -1,0 +1,1 @@
+p(card('Retribution')) p(card('Consume Carcass')) p(card('Thundersteps')) p(card('Boneclaw Raider')) p(card('Bloodfrenzy Berserker'))

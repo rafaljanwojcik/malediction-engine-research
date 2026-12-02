@@ -1,0 +1,1 @@
+act_("armored") C.buf={} atk("fleshripper_1") ans()

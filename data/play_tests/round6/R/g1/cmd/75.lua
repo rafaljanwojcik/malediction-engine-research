@@ -1,0 +1,1 @@
+card('Hunter\'s Bow') sk('Counterattack') sk('Riposte')

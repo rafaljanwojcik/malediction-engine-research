@@ -1,0 +1,1 @@
+pick(1) C.buf={} send({card_name='Virtahn Battlecaster'}) C.buf={} send({card_name='Valcarist Priest'}) C.buf={} p(C.pending.decision.type) pl('done staging')

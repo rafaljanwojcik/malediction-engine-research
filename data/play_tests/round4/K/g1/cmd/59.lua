@@ -1,0 +1,1 @@
+p(C.ser(State.players.player2.legacy_cards or State.players.player2.legacy)) p(C.ser(State.players.player1.legacy_cards or State.players.player1.legacy))

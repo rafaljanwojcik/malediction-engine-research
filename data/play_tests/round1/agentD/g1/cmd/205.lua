@@ -1,0 +1,1 @@
+p(C.ser(Movement.validate_charge('deployed_sestinar,_the_silent_18','deployed_dead-at-arms_19'),3)) p(C.ser(Movement.charge_landing_point('deployed_sestinar,_the_silent_18','deployed_dead-at-arms_19'),3))

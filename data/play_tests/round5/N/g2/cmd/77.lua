@@ -1,0 +1,1 @@
+local uid=State.current_activation.unit_id local out={} for x=-15,-5 do for z=-4,9 do local r=Movement.validate_move(uid,{x,1.1,z}) if r.valid then out[#out+1]=x..','..z end end end p(table.concat(out,' ')) p(C.ser(State.units['deployed_boneclaw_raider_11'].position), C.ser(State.units.deployed_spirit_shaman_7.position))

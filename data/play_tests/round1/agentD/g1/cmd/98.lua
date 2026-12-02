@@ -1,0 +1,1 @@
+fin() go() act_('archer') C.buf={} dec() ans()

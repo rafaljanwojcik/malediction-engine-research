@@ -1,0 +1,1 @@
+sk('Relentless Surge') sk('Brutal Charge') sk('Berserk') sk('Devastate') sk('Cleave') sk('Wild Strike') sk('Inspire') sk('Pray') sk('Rally') sk('Curse') sk('Necromancy')

@@ -1,0 +1,1 @@
+local a,b=U('polinore'); local c,d=U('akhenzan'); p(dist(a,c), Movement.base_radius_of(d))

@@ -1,0 +1,1 @@
+pick(1) go() p(dist('boneclaw_raider_11','uncaged_experiment_2')) try({{8.8,13.6},{9.2,13.8},{8.4,12.4}})

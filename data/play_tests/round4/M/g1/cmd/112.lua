@@ -1,0 +1,1 @@
+act_('vorendal') go() C.buf={} local t={} for x=3,7.5,0.25 do for z=1,6,0.25 do local d=math.sqrt((x-4.5)^2+(z-3.1)^2) if d<2.2 then local ok,r=pcall(Movement.validate_move,State.current_activation.unit_id,{x,1.1,z}) if ok and r.valid then t[#t+1]=x..','..z end end end end p(table.concat(t,' '))

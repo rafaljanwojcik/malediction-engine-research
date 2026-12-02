@@ -1,0 +1,1 @@
+card('Endless Rage') card('Feral Gauntlets') card('Truestone Exemplar') card('Cabra Mauler') card('Barter') card('Auric')

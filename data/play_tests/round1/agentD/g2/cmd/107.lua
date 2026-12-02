@@ -1,0 +1,1 @@
+pick(2) go() C.buf={} ans() P('skirmisher')

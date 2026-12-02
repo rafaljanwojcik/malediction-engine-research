@@ -1,0 +1,1 @@
+p(C.ser((function() local t={} for k,u in pairs(State.units) do if u.owner=='player1' then t[#t+1]=k end end return t end)())) equip('Horned Helmet','cabra_mauler_14')

@@ -1,0 +1,1 @@
+dofile('C:/Users/<user>/AppData/Local/Temp/claude/5027a96b8090c445/0c7310fd-d241-4b92-b85b-4eba412b2f03/scratchpad/play7/U/my.lua') shot('artillerist','skirmisher_4',-2.2,-5.2) shot('artillerist','skirmisher_4',-2.0,-5.0) shot('artillerist','skirmisher_5',-2.2,-5.2) shot("lancer_2",'skirmisher_4',0,0) p(Combat.ranged_eligibility(U("lancer_2")).rng)

@@ -1,0 +1,1 @@
+mv(-10.0,-3.2) C.buf={} atk('shade_4') C.buf={} go() show()

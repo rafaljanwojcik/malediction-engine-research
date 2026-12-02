@@ -1,0 +1,1 @@
+send('Gateway Guardian') go() ans()

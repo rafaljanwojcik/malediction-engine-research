@@ -1,0 +1,1 @@
+hold('archer') go() C.buf={} show()

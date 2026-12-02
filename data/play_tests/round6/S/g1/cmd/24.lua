@@ -1,0 +1,1 @@
+mv(10.8,2.0) p(C.ser({Endgame.can_claim_relic("deployed_dead-at-arms_2","husk_3")})) p(C.ser({Endgame.can_claim_relic("deployed_dead-at-arms_1","husk_1")}))

@@ -1,0 +1,1 @@
+pick(1) go() p(dist('armored_revenant_6','muq\'tovor,_bodybreaker_17')) show()

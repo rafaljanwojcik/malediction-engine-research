@@ -1,0 +1,1 @@
+atk('valcarist_priest_3') p(ans())

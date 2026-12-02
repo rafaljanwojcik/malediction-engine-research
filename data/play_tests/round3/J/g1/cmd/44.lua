@@ -1,0 +1,1 @@
+card('Curse of Lethargy') pick(1) go()

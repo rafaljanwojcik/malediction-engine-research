@@ -1,0 +1,1 @@
+equip('Umberland Lantern', 'tragedy_of_greed_7')

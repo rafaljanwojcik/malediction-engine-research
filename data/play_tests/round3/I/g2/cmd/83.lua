@@ -1,0 +1,1 @@
+p(card('Forced March')) p(card('Corpse Explosion')) p(card('Everlasting Heart')) p(card('Herald of Salvation'))

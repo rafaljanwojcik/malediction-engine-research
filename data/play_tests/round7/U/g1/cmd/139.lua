@@ -1,0 +1,1 @@
+pick(1) go() shot('londriel','cabra_mauler_14') shot('londriel','primal_totem_15') for id in pairs(State.units) do p(id) end

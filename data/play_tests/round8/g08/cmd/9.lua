@@ -1,0 +1,1 @@
+show() card([[In'Gor, the Spiritbound]]) card('Fleshripper') card('Spirit Shaman')

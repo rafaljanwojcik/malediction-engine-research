@@ -1,0 +1,1 @@
+send('Rewrite Destiny') go()

@@ -1,0 +1,1 @@
+local q=State.players.player1 p('echo',q.echo,'hand',#q.hand, C.ser(q.discard))

@@ -1,0 +1,1 @@
+act_('revenant') atk('tarok') go()

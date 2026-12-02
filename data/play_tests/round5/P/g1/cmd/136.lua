@@ -1,0 +1,1 @@
+pick(1) C.buf={} go() C.buf={} atk('reckless') go() local _,u=U('reckless_researcher_15') p('R', u and u.health)

@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.seeker_zone or State.players.player1, 1)) pick(2) go()

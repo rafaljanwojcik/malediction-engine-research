@@ -1,0 +1,1 @@
+act_("shaman") local r={} for x=3,11,1 do for z=2,10,1 do local q=Movement.validate_move(U("shaman"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%d,%d)",x,z) end end end p(table.concat(r," "))

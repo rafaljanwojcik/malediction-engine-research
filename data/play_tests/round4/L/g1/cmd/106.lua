@@ -1,0 +1,1 @@
+for _,q in ipairs({{-7.0,3.6},{-6.9,3.8},{-6.7,3.7},{-7.1,3.9},{-6.6,4.0}}) do p(q[1],q[2], C.ser(Movement.validate_move('deployed_rogarth,_the_breaker_12',{q[1],1.1,q[2]})), dist('spellbound_gargoyle_13',{q[1],1.1,q[2]}), dist('polinore,_prime_archivist_6',{q[1],1.1,q[2]})) end

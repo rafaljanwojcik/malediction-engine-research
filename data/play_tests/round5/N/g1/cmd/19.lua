@@ -1,0 +1,1 @@
+act_('revenant') try({{9,-7},{8,-5},{8.5,-6.5}}) p(C.ser(C.pending.decision.type))

@@ -1,0 +1,1 @@
+card('Everlasting Heart') card('Helm of Wrath') card("Martyr's Vexillum") card('Vengeance and Retribution') pick(1) go()

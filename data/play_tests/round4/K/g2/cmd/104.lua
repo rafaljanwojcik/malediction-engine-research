@@ -1,0 +1,1 @@
+atk('shade_9') go() show()

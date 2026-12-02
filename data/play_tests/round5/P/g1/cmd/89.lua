@@ -1,0 +1,1 @@
+p(C.ser(State.players.player1.hand)) send('Shadow Shroud') go()

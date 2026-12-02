@@ -1,0 +1,1 @@
+act_("warden's_lancer_2") send({action='spell', card_name='Rewrite Destiny'}) go()

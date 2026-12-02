@@ -1,0 +1,1 @@
+hold('spirit_shaman_7')

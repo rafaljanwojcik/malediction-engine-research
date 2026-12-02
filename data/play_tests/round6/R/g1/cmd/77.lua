@@ -1,0 +1,1 @@
+card('Cabra Mauler') pick(2) ans()

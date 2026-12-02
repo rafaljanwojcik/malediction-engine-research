@@ -1,0 +1,1 @@
+card('Sacred Prayerbook') card([[Warden's Lancer]]) card('Gateway Guardian')

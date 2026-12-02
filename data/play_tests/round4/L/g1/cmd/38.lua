@@ -1,0 +1,1 @@
+equip('Feral Gauntlets','astaris_battlemaster_2')

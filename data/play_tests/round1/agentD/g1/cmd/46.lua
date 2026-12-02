@@ -1,0 +1,1 @@
+act_('dead-at-arms_7') C.buf={} dec() ans()

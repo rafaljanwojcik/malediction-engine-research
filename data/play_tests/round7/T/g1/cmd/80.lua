@@ -1,0 +1,1 @@
+card("Guardian's Aegis") for _,s in ipairs(CARD_DB["Guardian's Aegis"].skills or {}) do sk(s.name) end

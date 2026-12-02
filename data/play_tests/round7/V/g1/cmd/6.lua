@@ -1,0 +1,1 @@
+for _,n in ipairs({'Dreadful Command','Undying Will','Mystic Reverberation','Shielded','Swarm','Persist','Deadly Shot','Spell Strike','Clumsy','Resistance','Hit and Run','Ranged Only'}) do sk(n) end

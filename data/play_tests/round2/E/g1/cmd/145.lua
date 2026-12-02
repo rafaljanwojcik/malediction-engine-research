@@ -1,0 +1,1 @@
+pick(1) go() act_('armored_revenant_10') atk('thundersteps_1') go() atk('thundersteps_1') go() show()

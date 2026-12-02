@@ -1,0 +1,1 @@
+card('Auric') card('Twinblades Skirmisher') card('Barter') card('Call to Arms') card('Endless Rage') card('Feral Gauntlets') card('Ring of Vitality')

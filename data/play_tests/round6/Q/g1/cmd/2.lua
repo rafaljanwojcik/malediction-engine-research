@@ -1,0 +1,1 @@
+for _,n in ipairs({"Sigrith","Morrida","Valcarist Priest","Healing Light","Warfront Commander","Answer the Call","Ward of Valcaris","Knight of Astaris"}) do card(n) end

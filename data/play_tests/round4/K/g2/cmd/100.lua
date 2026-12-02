@@ -1,0 +1,1 @@
+send({target_id='deployed_cursehost_boar_14'}) go() show()

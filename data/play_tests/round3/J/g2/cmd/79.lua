@@ -1,0 +1,1 @@
+pick(2) pick(1) send({position={1.6,1.1,-2.0}, staged_idx=1}) ans()

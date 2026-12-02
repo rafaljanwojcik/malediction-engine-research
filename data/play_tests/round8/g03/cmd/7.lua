@@ -1,0 +1,1 @@
+pl('Vorendal') pl('Duskwood') pl('Dead-at-Arms') pl('Deadeye') go() ans()

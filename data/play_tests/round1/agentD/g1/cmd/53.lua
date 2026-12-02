@@ -1,0 +1,1 @@
+mv(-13.5,0.3) C.buf={} fin() C.buf={} hold('disciple') go() show()

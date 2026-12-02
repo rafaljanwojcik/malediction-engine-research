@@ -1,0 +1,1 @@
+for n,c in pairs(CARD_DB) do if n:find('Polinore') then card(n) end end sk('Pull') sk('Flying')

@@ -1,0 +1,1 @@
+pick(1) go() act_('ambusher_7') go() send('decline') go()

@@ -1,0 +1,1 @@
+pick(3) fin() go() act_('priest') try({{4,-4},{3.5,-4.3}})

@@ -1,0 +1,1 @@
+act_('vorendal') go() C.buf={} ans() local ok,r,r2=pcall(Movement.charge_door_landing,'deployed_vorendal,_the_dreadheart_3','deployed_nariev,_master_of_the_grotesque_8') p(ok,C.ser(r),C.ser(r2))

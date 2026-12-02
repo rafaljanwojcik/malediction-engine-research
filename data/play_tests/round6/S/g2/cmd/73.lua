@@ -1,0 +1,1 @@
+act_("kar-mamok") local r={} for x=4,10,0.5 do for z=3,9,0.5 do local q=Movement.validate_move(U("kar-mamok"),{x,1.1,z}) if q.valid then r[#r+1]=string.format("(%.1f,%.1f)",x,z) end end end p(table.concat(r," "))

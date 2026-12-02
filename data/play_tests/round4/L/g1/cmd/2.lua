@@ -1,0 +1,1 @@
+for _,n in ipairs({'Auric','Feral Gauntlets','Valorous Command','Truestone Exemplar','Astaris Battlemaster','Cabra Mauler','Rebounding Throw','Primal Totem','Polinore'}) do card(n) end p(C.ser(State.players.player1,-1)) p(C.ser(State.deploy_zones or Config and Config.DEPLOY_ZONES))

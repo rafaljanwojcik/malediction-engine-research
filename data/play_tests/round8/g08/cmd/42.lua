@@ -1,0 +1,1 @@
+show() map() card('Fang of the Damned')

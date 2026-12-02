@@ -1,0 +1,1 @@
+go() show(true) map() p(State.players.player2.seeker_card, State.players.player2.legacy_card, State.players.player1.seeker_card, State.players.player1.legacy_card) local t={} for _,c in ipairs(State.players.player2.deck or {}) do t[#t+1]=tostring(c.name or c) end table.sort(t) p(table.concat(t,', '))

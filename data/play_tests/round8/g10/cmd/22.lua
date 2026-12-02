@@ -1,0 +1,1 @@
+card('Tempest Scepter') card('Helm of Wrath') card([[Reaper's Edge]]) card('Boots of Celerity') card('Curse of Lethargy')

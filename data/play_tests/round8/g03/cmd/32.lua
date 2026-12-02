@@ -1,0 +1,1 @@
+card('Brutal Outburst') card('Dark Bindings') card('Polinore, Prime Archivist') card('Spellbound Gargoyle') card('Spellbound Devourer') card('Conclave Scholar')

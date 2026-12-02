@@ -1,0 +1,1 @@
+send({action='charge',destination={6.42,1.1,4.55}}) go()

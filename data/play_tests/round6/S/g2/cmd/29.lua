@@ -1,0 +1,1 @@
+mv(10.4,12.4) p(C.ser({Endgame.can_claim_relic(U("nariev"),"husk_1")})) fin() go()

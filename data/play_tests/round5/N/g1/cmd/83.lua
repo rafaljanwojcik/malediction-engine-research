@@ -1,0 +1,1 @@
+pick(1) if C.pending.decision.type=='action_select_skill_target' then send({target_id='deployed_warfront_commander_7'}) end fin() go()

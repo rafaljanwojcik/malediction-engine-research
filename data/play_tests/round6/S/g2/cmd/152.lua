@@ -1,0 +1,1 @@
+act_("kar-mamok") send({action="charge", destination={3.737,1.1,3.112}})

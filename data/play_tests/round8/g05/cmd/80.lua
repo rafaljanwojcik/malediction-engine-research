@@ -1,0 +1,1 @@
+card('Bloodfeast Raptor') card('Vengeance and Retribution') sk('Counterattack')

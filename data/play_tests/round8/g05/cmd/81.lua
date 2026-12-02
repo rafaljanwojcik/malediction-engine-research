@@ -1,0 +1,1 @@
+p(ser(U('londriel').stats)) p(U('londriel').range_bonus) p(dist('londriel','bloodfeast'))

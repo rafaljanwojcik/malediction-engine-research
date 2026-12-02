@@ -1,0 +1,1 @@
+act_('dead-at-arms_7') C.buf={} dec() atk('413657') C.buf={} atk('413657') C.buf={} show()

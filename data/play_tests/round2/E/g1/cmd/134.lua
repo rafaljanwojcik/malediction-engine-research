@@ -1,0 +1,1 @@
+pick(3) p(Movement.is_within('deployed_armored_revenant_6','deployed_cabra_mauler_11',1), Movement.is_within('deployed_armored_revenant_6','deployed_muq\'tovor,_bodybreaker_17',1)) ans()

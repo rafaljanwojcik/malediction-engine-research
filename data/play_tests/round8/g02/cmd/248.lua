@@ -1,0 +1,1 @@
+equip('Great Shield','knight_of_astaris_12') go()

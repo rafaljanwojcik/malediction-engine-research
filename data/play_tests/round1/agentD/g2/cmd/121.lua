@@ -1,0 +1,1 @@
+send({position={4.4,1.1,6.0}, staged_idx=1}) C.buf={} ans()

@@ -1,0 +1,1 @@
+pick(1) C.buf={} act_('muq') dec() C.buf={} atk('herald') go() C.buf={} atk('herald') go() local _,u=U('herald_of_salvation_12') p('H',u and u.health)

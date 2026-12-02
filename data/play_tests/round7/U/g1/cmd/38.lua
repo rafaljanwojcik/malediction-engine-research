@@ -1,0 +1,1 @@
+pick(1) go() p(ser and 1) local u=U("warden's_lancer_2") p(u and u.stats and u.stats.rng)

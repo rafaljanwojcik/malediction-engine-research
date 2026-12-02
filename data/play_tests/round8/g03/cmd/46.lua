@@ -1,0 +1,1 @@
+p(Movement.rim_distance_position('deployed_vorendal,_the_dreadheart_6', State.units['deployed_spellbound_gargoyle_2'].position, 0)) p(Movement.rim_distance_position('deployed_dead-at-arms_5', State.units['deployed_spellbound_gargoyle_2'].position, 0)) p(Movement.rim_distance_position('deployed_deadeye_archer_8', State.units['deployed_spellbound_gargoyle_2'].position, 0))

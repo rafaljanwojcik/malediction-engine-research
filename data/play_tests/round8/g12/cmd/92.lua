@@ -1,0 +1,1 @@
+card('Tempest Scepter') card('Vengeance and Retribution') ans()

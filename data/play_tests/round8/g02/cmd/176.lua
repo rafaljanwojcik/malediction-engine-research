@@ -1,0 +1,1 @@
+fin() pl('activate deployed_knight_of_astaris_12') try({{6.8,8.6},{6.9,8.3},{7.0,8.8}})

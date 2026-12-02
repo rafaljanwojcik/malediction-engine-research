@@ -1,0 +1,1 @@
+send({action='legacy', legacy_name='Runefold Acquisition'}) pl('Twin') send({targets={'deployed_cabra_mauler_7','deployed_truestone_exemplar_10'}}) show()

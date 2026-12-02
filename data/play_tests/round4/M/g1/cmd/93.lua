@@ -1,0 +1,1 @@
+mv(-1.5,14.2) C.buf={} fin() go() C.buf={} act_('stitched_corpse_2') go() ans()

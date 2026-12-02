@@ -1,0 +1,1 @@
+send(4) go() p(C.ser(State.units['deployed_herald_of_salvation_12'].position), State.units['deployed_herald_of_salvation_12'].health)

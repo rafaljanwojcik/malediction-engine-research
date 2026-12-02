@@ -1,0 +1,1 @@
+hold('knight_of_astaris_12') hold('warfront_commander_9') hold('warfront_commander_14') hold('armored_revenant_15') hold('armored_revenant_4') hold('sigrith') hold('valcarist_priest_7') go()

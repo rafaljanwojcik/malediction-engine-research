@@ -1,0 +1,1 @@
+mv(-7.5,-5.5) go() atk('primal_totem_15') go()

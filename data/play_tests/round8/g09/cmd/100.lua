@@ -1,0 +1,1 @@
+p(C.ser(Movement.validate_charge(U('kar'),U('weaver')))) chgscan('kar','weaver')

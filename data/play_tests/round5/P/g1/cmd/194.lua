@@ -1,0 +1,1 @@
+local s=1 for i=#C.log,1,-1 do if C.log[i]:find('vs Woe-Caster Shaman',1,true) then s=i break end end for i=s,#C.log do if not C.log[i]:find('die_roll',1,true) and not C.log[i]:find('table check',1,true) then p(C.log[i]) end end

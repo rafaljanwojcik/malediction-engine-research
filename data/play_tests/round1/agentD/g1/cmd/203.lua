@@ -1,0 +1,1 @@
+act_('sestinar') C.buf={} dec() ans()

@@ -1,0 +1,1 @@
+for uid,u in pairs(State.units) do p(uid, Bridge.get_base_radius(u.guid)) end try({{-9.7,-2.6},{-10.0,-3.2},{-9.8,-3.0}})

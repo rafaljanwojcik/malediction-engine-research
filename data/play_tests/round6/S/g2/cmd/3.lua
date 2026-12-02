@@ -1,0 +1,1 @@
+for _,n in ipairs({"Fevered Surge","Liastrum Transmuter","Mystic Reverberation","Shielded","Single Minded","Berserk","Recoil","Witchcraft","Call Spellbound","Swap Spellbound","Overwatch","Pinpoint","Frenzied","Overwhelm","Empower Spell","Spell Focus","Bombardment","Arcane","Hazardous"}) do sk(n) end

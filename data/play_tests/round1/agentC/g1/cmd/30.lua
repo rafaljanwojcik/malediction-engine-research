@@ -1,0 +1,1 @@
+p(C.ser(State.hand and State.hand.player1 or 'x')) card('Curse of Lethargy') card('Heartstab Blast')

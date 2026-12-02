@@ -1,0 +1,1 @@
+pick(1) send({target_id='deployed_thrice_murdered_12'}) go() show()

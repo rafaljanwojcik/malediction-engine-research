@@ -1,0 +1,1 @@
+sk('Energy Drain') sk('Phasing') card('Curse of Lethargy')

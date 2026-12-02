@@ -1,0 +1,1 @@
+act_("gorehorn_20") local g=U("gorehorn_20") for id,u in pairs(State.units) do if u.owner=="player1" then p(id, C.ser(Movement.validate_charge(g,id)), C.ser(Movement.charge_door_landing(g,id))) end end

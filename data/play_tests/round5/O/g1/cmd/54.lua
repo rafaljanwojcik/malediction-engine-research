@@ -1,0 +1,1 @@
+for i=1,#C.log do local s=C.log[i] if s:find('ecover') or s:find('egenerat') or s:find('heal') or s:find('Twin') or s:find('damage') then p(i,s) end end

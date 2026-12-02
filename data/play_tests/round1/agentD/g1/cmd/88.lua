@@ -1,0 +1,1 @@
+atk('corpse_13') C.buf={} show() ans()

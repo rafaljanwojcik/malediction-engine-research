@@ -1,0 +1,1 @@
+p(dist('auric','husk_1')) p(Movement.rim_distance_position and 'has rim fn')

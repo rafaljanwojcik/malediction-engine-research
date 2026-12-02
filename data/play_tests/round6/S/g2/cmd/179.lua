@@ -1,0 +1,1 @@
+act_("gorehorn_10") local g="deployed_paxos_gorehorn_10" for id,u in pairs(State.units) do if u.owner=="player1" then p(id, dist(g,id), C.ser(Movement.validate_charge(g,id)), C.ser(Movement.charge_door_landing(g,id))) end end

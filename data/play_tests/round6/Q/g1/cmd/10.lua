@@ -1,0 +1,1 @@
+pl("Sigrith") go() pl("Knight") go() pl("Warfront") go() pl("Priest") go() ans()

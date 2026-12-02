@@ -1,0 +1,1 @@
+pl('done staging') C.buf={} wh('deploy_equip_select') go()

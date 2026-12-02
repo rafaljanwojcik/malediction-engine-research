@@ -1,0 +1,1 @@
+show() map() card('Helm of Wrath') card('Everlasting Heart') card('Arcane Mirroring') card([[Sek'Takar, Scarred Arsonist]])

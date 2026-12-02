@@ -1,0 +1,1 @@
+for _,s in ipairs({'Warding Insight',"Ark's Vision","Hammerhaft's Heritage","Caldera's Fist",'Knockback','Wild Strike','Ironclad','Shield Wall','Onslaught','Hit and Run','Inspire','Rally','Rend','Cleave','Dash','Devastate','Regeneration','Boosting','Arcane'}) do sk(s) end

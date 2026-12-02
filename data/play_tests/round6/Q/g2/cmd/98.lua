@@ -1,0 +1,1 @@
+act_("griza") C.buf={} send({action="spell", card_name="Dilemma of Fate"}) ans()

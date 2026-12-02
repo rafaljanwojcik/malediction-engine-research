@@ -1,0 +1,1 @@
+atk('disgraced_kinship_8') fin() go() show()

@@ -1,0 +1,1 @@
+show() pl('activate deployed_armored') try({{12.6,-0.2},{12.0,-0.3},{11.4,-0.6},{12.9,0.0}})

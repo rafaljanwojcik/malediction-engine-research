@@ -1,0 +1,1 @@
+p(mv(8.2,-4.7)) p(mv(11.9,1.4)) p(C.ser(Endgame.can_claim_relic('deployed_bloodfrenzy_berserker_5','husk_3')))

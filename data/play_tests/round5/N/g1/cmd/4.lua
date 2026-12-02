@@ -1,0 +1,1 @@
+card('Sigrith Andravos') card('Andravon') card(State.players.player2.legacy_card) p(State.players.player2.seeker_card) local t={} for _,c in ipairs(State.players.player1.deck) do local n=type(c)=='table' and (c.name or c.card_name) or c t[n]=(t[n] or 0)+1 end p(C.ser(t))

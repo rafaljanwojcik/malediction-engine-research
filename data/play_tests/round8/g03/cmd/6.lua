@@ -1,0 +1,1 @@
+card('Vorendal, the Dreadheart') card('Dead-at-Arms') sk('Swarm') sk('Ambush') sk('Nimble') sk('Persist') sk('Ranged Only') sk('Deadly Shot') sk('Essence Binder') sk('Pull') sk('Dual Spell') sk('Pinpoint')

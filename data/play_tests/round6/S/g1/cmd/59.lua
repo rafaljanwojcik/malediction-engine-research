@@ -1,0 +1,1 @@
+p(State.units["deployed_dead-at-arms_3"].health, State.units["deployed_armored_revenant_6"].health) for i=#C.log-12,#C.log do p(C.log[i]) end

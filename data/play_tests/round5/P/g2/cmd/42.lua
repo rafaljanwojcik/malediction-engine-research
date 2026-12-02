@@ -1,0 +1,1 @@
+p(C.ser(State.players.player2.hand)) send('Adrenaline Rush') go()

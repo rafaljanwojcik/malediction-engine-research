@@ -1,0 +1,1 @@
+pick(2) atk('gargoyle')

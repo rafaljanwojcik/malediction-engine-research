@@ -1,0 +1,1 @@
+act_('duskwood_prowler_12') local v=Movement.validate_charge('deployed_duskwood_prowler_12','deployed_conclave_scholar_4') p(v.valid,v.reason) ans()

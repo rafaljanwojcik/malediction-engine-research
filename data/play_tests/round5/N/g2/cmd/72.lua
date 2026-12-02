@@ -1,0 +1,1 @@
+atk('dead-at-arms_2') fin() go()

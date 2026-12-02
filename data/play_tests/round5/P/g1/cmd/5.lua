@@ -1,0 +1,1 @@
+for _,n in ipairs({'Kar-Mamok','Dreadful Command','Undying Will'}) do card(n) sk(n) end pick(1) go()

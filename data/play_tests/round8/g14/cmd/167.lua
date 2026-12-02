@@ -1,0 +1,1 @@
+sk('Dash') sk('Nimble') try({{6.9,10.3},{7.0,10.0},{6.6,9.8}}) p(U('revenant').stats.def, U('revenant').hp)

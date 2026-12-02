@@ -1,0 +1,1 @@
+equip('Great Shield','warfront') go() show()

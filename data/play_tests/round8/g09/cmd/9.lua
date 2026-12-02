@@ -1,0 +1,1 @@
+card('Conclave Scholar') card('Momentum Weaver') card([[Spellbound Bahig'udjin]]) card('Spellbound Gargoyle') sk('Essence Binder') sk('Knockback') sk('Pull') sk('Protection') sk('Flying') sk('Resistance') card('Liastrum Stride')

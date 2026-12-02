@@ -1,0 +1,1 @@
+pick(2) C.buf={} pl("Disgraced") C.buf={} pl("done staging") C.buf={} ans()

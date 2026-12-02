@@ -1,0 +1,1 @@
+pick(1) C.buf={} send({action="skill", skill_name="Battle Cry"}) C.buf={} send({target_id="deployed_citadel_crossbowman_15"}) ans()

@@ -1,0 +1,1 @@
+send("Corpse Explosion") go()

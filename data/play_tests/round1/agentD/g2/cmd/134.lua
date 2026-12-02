@@ -1,0 +1,1 @@
+fin() go() LOS('rogarth',-0.8,-2.9,'kar-mamok') LOS('skirmisher',0.5,-1.6,'kar-mamok') LOS('rogarth',-0.8,-2.9,'nariev') LOS('rogarth',-0.8,-2.9,'sentinel') show()

@@ -1,0 +1,1 @@
+pl('activate deployed_valcarist_priest_17') pl('skill Pray') send({action='skill', skill_name='Heal'}) ans()

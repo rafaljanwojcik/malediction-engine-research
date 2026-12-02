@@ -1,0 +1,1 @@
+act_('muq') dec() ans()

@@ -1,0 +1,1 @@
+send({action='legacy', legacy_name='Runefold Acquisition'}) pick(2) send({targets={'deployed_boneclaw_raider_13','deployed_tarok_beast_12'}}) show() ans()

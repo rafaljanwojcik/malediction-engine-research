@@ -1,0 +1,1 @@
+act_('deadeye') C.buf={} send({action='spell', card_name='Brutal Outburst'}) C.buf={} send({target_id='deployed_paxos_gorehorn_14'}) go()

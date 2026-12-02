@@ -1,0 +1,1 @@
+show() card('Countess Morrida Umberland') card('Thundersteps') card([[Muq'Tovor, Bodybreaker]]) card('Boneclaw Raider') card('Persist') sk('Swarm') sk('Persist') sk('Deadly Shot') sk('Necromancy')

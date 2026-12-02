@@ -1,0 +1,1 @@
+turn('disciple',{{-8.5,11}}) go() C.buf={} hold('stitched') go()

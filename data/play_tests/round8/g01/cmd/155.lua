@@ -1,0 +1,1 @@
+local t=State.units['deployed_dead-at-arms_16'].position for _,o in ipairs({{-10.0,7.5},{-10.0,7.0},{-10.5,10.5},{-10.5,11.5},{-10.5,4.0},{-11.0,2.5}}) do local a=Movement.has_los_to_base({o[1],1.1,o[2]},t,0.6) p(o[1],o[2],a.clear, math.sqrt((o[1]-t[1])^2+(o[2]-t[3])^2)) end

@@ -1,0 +1,1 @@
+atk('penitent') C.buf={} atk('penitent') C.buf={} fin() go()

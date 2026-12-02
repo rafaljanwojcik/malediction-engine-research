@@ -1,0 +1,1 @@
+try({{-1.5,-6.8},{-1.6,-6.6},{-2.0,-6.0}}) p(C.ser(Movement.validate_charge('deployed_twinblades_skirmisher_2','deployed_paxos_gorehorn_18')))

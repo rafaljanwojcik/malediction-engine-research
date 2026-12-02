@@ -1,0 +1,1 @@
+pick(1) send('decline') atk('citadel_crossbowman_2') p(ans())

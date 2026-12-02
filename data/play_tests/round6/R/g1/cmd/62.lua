@@ -1,0 +1,1 @@
+act_('momentum_weaver_4') try({{0.5,-4},{-0.5,-4.5},{0,-3.8},{2.5,-4}}) p(dist({0,1.1,-3.8},'farsight_ambusher_8'))

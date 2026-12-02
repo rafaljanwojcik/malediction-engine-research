@@ -1,0 +1,1 @@
+act_('sigrith_andravos_4') p(ser(ans and 1)) try({{-9,-7.8},{-8.5,-8},{-10,-7.5}})

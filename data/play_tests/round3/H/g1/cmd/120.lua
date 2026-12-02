@@ -1,0 +1,1 @@
+show() act_('armored_revenant_22')

@@ -1,0 +1,1 @@
+p(C.ser({Movement.charge_door_landing('deployed_rogarth,_the_breaker_7','deployed_paxos_gorehorn_18')})) p(C.ser({Movement.charge_landing_point('deployed_rogarth,_the_breaker_7','deployed_paxos_gorehorn_18')})) p(C.ser({Movement.charge_door_landing('deployed_truestone_exemplar_12','deployed_paxos_gorehorn_18')}))

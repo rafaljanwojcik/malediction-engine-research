@@ -1,0 +1,1 @@
+act_("brighthold") C.buf={} local id,u=U("brighthold") p(Movement.base_radius_of(u)) grid(-15,-9,-6,-3,0.5,"husk_4")

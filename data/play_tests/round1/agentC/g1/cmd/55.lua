@@ -1,0 +1,1 @@
+send({card_name='Stitched Corpse'}) go() show()

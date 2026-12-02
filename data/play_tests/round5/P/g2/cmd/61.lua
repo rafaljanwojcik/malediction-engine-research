@@ -1,0 +1,1 @@
+act_('thundersteps') dec() try({{4.5,3.5},{5,4},{4.5,5}})

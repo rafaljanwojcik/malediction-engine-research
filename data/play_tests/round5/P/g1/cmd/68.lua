@@ -1,0 +1,1 @@
+local v='deployed_vorendal,_the_dreadheart_3' local t='deployed_paxos_gorehorn_14' p(C.ser({Movement.charge_door_landing(v,t)})) for _,q in ipairs({{-6.6,2.0},{-6.0,2.0},{-5.6,1.8},{-7.0,1.8}}) do p(q[1],q[2],C.ser(Movement.validate_charge_destination(v,t,{q[1],1.1,q[2]}))) end

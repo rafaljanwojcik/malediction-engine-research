@@ -1,0 +1,1 @@
+send({card_name='player2|Sestinar, the Silent'}) p(ans())

@@ -1,0 +1,1 @@
+p(State.units.deployed_thundersteps_1.health) act_('revenant') atk('thundersteps') go()

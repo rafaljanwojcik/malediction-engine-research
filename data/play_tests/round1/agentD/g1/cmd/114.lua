@@ -1,0 +1,1 @@
+mv(-8.1,10.6) C.buf={} atk('archer_14') C.buf={} show() ans()

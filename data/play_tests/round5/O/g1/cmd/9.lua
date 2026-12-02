@@ -1,0 +1,1 @@
+pick(1) C.buf={} pl('Momentum') C.buf={} pl('Scholar') C.buf={} pick(1) 

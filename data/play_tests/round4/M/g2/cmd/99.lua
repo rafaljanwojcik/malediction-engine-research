@@ -1,0 +1,1 @@
+act_('tarok_beast_7') go() dec() go() C.buf={} ans()

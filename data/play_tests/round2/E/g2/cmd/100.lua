@@ -1,0 +1,1 @@
+hold('cabra_mauler_5') go() show()

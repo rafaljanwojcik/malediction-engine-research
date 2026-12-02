@@ -1,0 +1,1 @@
+act_('thundersteps') dec() try({{10.5,9.0},{9.0,7.5},{8,6}}) ans()

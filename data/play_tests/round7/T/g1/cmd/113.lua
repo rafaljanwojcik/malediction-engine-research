@@ -1,0 +1,1 @@
+pick(3) send({action='skill', skill_name='Heal'})

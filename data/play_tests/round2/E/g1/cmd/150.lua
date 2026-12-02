@@ -1,0 +1,1 @@
+fin() go() hold('priest') go() hold('crossbow') go() hold('sigrith') go() show()

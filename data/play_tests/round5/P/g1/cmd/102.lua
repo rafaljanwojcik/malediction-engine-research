@@ -1,0 +1,1 @@
+card('Choice of Brutality') send({absorb=true}) go()

@@ -1,0 +1,1 @@
+card([[Reaper's Edge]]) card([[Martyr's Vexillum]]) sk('Teleport') sk('Counterattack')

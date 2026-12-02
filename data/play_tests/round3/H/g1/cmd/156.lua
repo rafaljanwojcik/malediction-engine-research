@@ -1,0 +1,1 @@
+act_('knight_of_astaris_12') atk('twinblades_skirmisher_19') go()

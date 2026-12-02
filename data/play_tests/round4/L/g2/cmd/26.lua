@@ -1,0 +1,1 @@
+pick(1) show() map() card('Disgraced Kinship') card('Tragedy of the Wronged') sk('Draining Presence') sk('Phasing') sk('Berserk')

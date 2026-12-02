@@ -1,0 +1,1 @@
+for _,q in ipairs({{3.33,-5.25},{2.89,-5.5},{2.68,-5.63},{3.09,-4.6},{2.24,-5.28}}) do local s=''; for _,e in ipairs({'akhenzan','scholar','bahig','spellbound_gargoyle_1'}) do local i,u=U(e); local r=Movement.has_los_to_base(u.position,{q[1],1.1,q[2]},1.182,{i},{}); s=s..e..'='..tostring(r.clear)..' ' end p(q[1],q[2],s) end

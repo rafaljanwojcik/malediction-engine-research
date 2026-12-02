@@ -1,0 +1,1 @@
+for i=1,5 do C.buf={} pick(1) go() end show()

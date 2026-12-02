@@ -1,0 +1,1 @@
+act_('nariev') C.buf={} dec() for _,q in ipairs({{-8.5,0.5},{-9,0},{-8,0},{-9.5,-0.5}}) do LOS('nariev',q[1],q[2],'mauler') end try({{-8.5,0.5},{-9,0},{-8,0},{-9.5,-0.5}})

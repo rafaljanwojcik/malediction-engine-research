@@ -1,0 +1,1 @@
+pl('Disciple') pick(1) go() ans()
